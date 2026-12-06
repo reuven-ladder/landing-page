@@ -1,6 +1,6 @@
 # Ladder
 
-> Ladder is a construction cost estimating firm working on projects in the United States and Israel. We deliver cost estimates from design to bid, quantity takeoffs, bills of quantities, bid management and cost control, from a project's drawings and specifications. AI tools we built read the documents; our cost professionals price the work and review every estimate before delivery.
+> Ladder is a quantity surveying and construction cost estimating firm (משרד כמאות) working on projects in Israel and the United States. We prepare and review bills of quantities (כתבי כמויות) for tenders, produce cost estimates from design to bid, and run tenders and bid leveling, from a project's drawings and specifications. Our quantity surveyors are responsible for every deliverable and review it before delivery; measurement software we built in-house lets them cover the full drawing set faster.
 
 - Markets: United States (square feet, USD, CSI MasterFormat / UniFormat) and Israel (square meters, ILS, Israeli general specification chapters, Dekel / Binarit price books)
 - Languages: English and Hebrew
@@ -17,6 +17,15 @@
 - [Why Ladder](https://getladder.ai/approach/): how cost professionals work with our AI agents
 - [Sample deliverable](https://getladder.ai/sample/): an illustrative US estimate excerpt and findings report (Excel and PDF)
 - [Company](https://getladder.ai/company/): team and careers
+
+## Israel (Hebrew pages)
+
+- [הכנת כתב כמויות למכרזי בנייה](https://getladder.ai/he/boq/): Bill of quantities preparation for building tenders: Excel by Israeli General Specification (Blue Book) chapters, a source reference for every quantity, clarification questions, QS review before delivery, optional pricing (Dekel, Binarit or client prices). Scope by trade and how fees and delivery dates are set.
+- [בדיקת כתב כמויות](https://getladder.ai/he/boq-review/): Review of an existing BOQ against drawings and specs, keeping its structure and numbering, with a findings sheet (item, finding, source, correction, status). For owners before issue and contractors before bidding.
+- [אומדני עלות](https://getladder.ai/he/cost-estimates/): Cost estimates by design stage (programme, permit, construction drawings, revisions), broken down by chapter, compared with budget, with a price source per line.
+- [ניהול מכרזים והשוואת הצעות](https://getladder.ai/he/tender-management/): Tender package, bidder questions, and bid leveling line by line against the estimate, including filling excluded scope, with a comparison report.
+- [כתב כמויות לדוגמה באקסל](https://getladder.ai/he/sample/): Illustrative sample BOQ (residential building) where each row shows its drawing, calculation and review result; Excel, PDF and a blank BOQ template.
+- [מדריכים](https://getladder.ai/he/guides/): Guides: what to send before a tender BOQ (interactive checklist), what a BOQ costs and how long it takes, and handling conflicts between drawings, specification and BOQ.
 
 ## Services
 
