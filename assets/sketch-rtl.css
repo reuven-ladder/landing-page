@@ -1,0 +1,3 @@
+/* RTL fixes for the sketch-style page (/he/approach/). */
+.why-sk svg{direction:ltr}
+.why-sk svg text{unicode-bidi:plaintext}

@@ -3,6 +3,20 @@
   document.documentElement.classList.add('js');
 
   /* 1. Tender-readiness checklist */
+  var EN = document.documentElement.lang === 'en';
+  var T = EN ? {
+    of: ' of ', items: ' items · ', req: ' required', reqTag: ' (required)',
+    ok: 'Enough to scope the work and set a delivery date. Anything still missing goes in as an assumption or an RFI.',
+    mid: 'Nearly there. We can start, but the missing items will become assumptions in the takeoff or push the delivery date.',
+    low: 'Required items are still missing. Collect them before ordering a takeoff, or ask for a design-stage estimate first.',
+    head: 'Missing before the takeoff:', all: 'Everything for the takeoff is in.', full: 'Full checklist: ', copied: 'Copied. Paste it into an email to the design team.', fail: 'Couldn’t copy.'
+  } : {
+    of: ' מתוך ', items: ' פריטים · ', req: ' חובה', reqTag: ' (חובה)',
+    ok: 'יש מספיק חומר כדי לתמחר את העבודה ולקבוע מועד מסירה. מה שחסר עוד יירשם כהנחה או כשאלת הבהרה.',
+    mid: 'כמעט שם. אפשר להתחיל, אבל הפריטים החסרים יהפכו להנחות בכתב או ידחו את המסירה.',
+    low: 'עוד חסרים פריטי חובה. כדאי להשלים אותם לפני שמזמינים כתב כמויות, או לבקש קודם אומדן לפי שלב התכנון.',
+    head: 'מה חסר לפני הכנת כתב הכמויות:', all: 'כל החומר להכנת כתב הכמויות מוכן.', full: 'הרשימה המלאה: ', copied: 'הרשימה הועתקה. אפשר להדביק במייל ליועצים.', fail: 'לא הצלחנו להעתיק.'
+  };
   var ck = document.querySelector('[data-ck]');
   if (ck) {
     var boxes = Array.prototype.slice.call(ck.querySelectorAll('input[type="checkbox"]'));
@@ -12,7 +26,7 @@
     var missing = ck.querySelector('.ck-missing');
     var copyBtn = ck.querySelector('[data-copy]');
     var copied = ck.querySelector('.ck-copied');
-    var KEY = 'ladder-ck-v1';
+    var KEY = 'ladder-ck-v1-' + (EN ? 'en' : 'he');
     try { var saved = JSON.parse(localStorage.getItem(KEY) || '[]'); boxes.forEach(function (b) { b.checked = saved.indexOf(b.value) > -1; }); } catch (e) {}
 
     function update() {
@@ -22,17 +36,13 @@
       var pct = Math.round(on / boxes.length * 100);
       meter.style.width = pct + '%';
       meter.style.background = reqOn === req.length ? 'var(--green)' : 'var(--blue)';
-      score.textContent = on + ' מתוך ' + boxes.length + ' פריטים · ' + reqOn + ' מתוך ' + req.length + ' חובה';
+      score.textContent = on + T.of + boxes.length + T.items + reqOn + T.of + req.length + T.req;
       verdict.className = 'ck-verdict ' + (reqOn === req.length ? 'ok' : reqOn >= req.length - 2 ? 'mid' : '');
-      verdict.textContent = reqOn === req.length
-        ? 'יש מספיק חומר כדי לתמחר את העבודה ולקבוע מועד מסירה. מה שחסר עוד יירשם כהנחה או כשאלת הבהרה.'
-        : reqOn >= req.length - 2
-          ? 'כמעט שם. אפשר להתחיל, אבל הפריטים החסרים יהפכו להנחות בכתב או ידחו את המסירה.'
-          : 'עוד חסרים פריטי חובה. כדאי להשלים אותם לפני שמזמינים כתב כמויות, או לבקש קודם אומדן לפי שלב התכנון.';
+      verdict.textContent = reqOn === req.length ? T.ok : reqOn >= req.length - 2 ? T.mid : T.low;
       missing.innerHTML = '';
       boxes.filter(function (b) { return !b.checked; }).forEach(function (b) {
         var li = document.createElement('li');
-        li.textContent = b.dataset.label + (b.dataset.req === '1' ? ' (חובה)' : '');
+        li.textContent = b.dataset.label + (b.dataset.req === '1' ? T.reqTag : '');
         missing.appendChild(li);
       });
       try { localStorage.setItem(KEY, JSON.stringify(boxes.filter(function (b) { return b.checked; }).map(function (b) { return b.value; }))); } catch (e) {}
@@ -41,13 +51,13 @@
     update();
 
     if (copyBtn) copyBtn.addEventListener('click', function () {
-      var lines = ['מה חסר לפני הכנת כתב הכמויות:'];
-      boxes.filter(function (b) { return !b.checked; }).forEach(function (b) { lines.push('- ' + b.dataset.label + (b.dataset.req === '1' ? ' (חובה)' : '') + ': ' + b.dataset.why); });
-      if (lines.length === 1) lines = ['כל החומר להכנת כתב הכמויות מוכן.'];
-      lines.push('', 'הרשימה המלאה: ' + location.href.split('#')[0]);
+      var lines = [T.head];
+      boxes.filter(function (b) { return !b.checked; }).forEach(function (b) { lines.push('- ' + b.dataset.label + (b.dataset.req === '1' ? T.reqTag : '') + ': ' + b.dataset.why); });
+      if (lines.length === 1) lines = [T.all];
+      lines.push('', T.full + location.href.split('#')[0]);
       var text = lines.join('\n');
-      var done = function () { copied.textContent = 'הרשימה הועתקה. אפשר להדביק במייל ליועצים.'; };
-      if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { copied.textContent = 'לא הצלחנו להעתיק.'; });
+      var done = function () { copied.textContent = T.copied; };
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { copied.textContent = T.fail; });
       if (window.gtag) window.gtag('event', 'checklist_copy', { missing: boxes.filter(function (b) { return !b.checked; }).length });
     });
   }
@@ -85,7 +95,8 @@
     tabs.forEach(function (t, i) {
       t.addEventListener('click', function () { sel(t); });
       t.addEventListener('keydown', function (e) {
-        var n = e.key === 'ArrowLeft' ? i + 1 : e.key === 'ArrowRight' ? i - 1 : null; // RTL
+        var fwd = EN ? 'ArrowRight' : 'ArrowLeft', back = EN ? 'ArrowLeft' : 'ArrowRight';
+        var n = e.key === fwd ? i + 1 : e.key === back ? i - 1 : null;
         if (n !== null && tabs[n]) { e.preventDefault(); tabs[n].focus(); sel(tabs[n]); }
       });
     });

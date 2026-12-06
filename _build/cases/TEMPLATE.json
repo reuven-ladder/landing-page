@@ -1,0 +1,21 @@
+{
+  "slug": "FILL-short-url-name",
+  "date": "FILL-2027-01-15",
+  "service_page": {"he": "he/boq/", "en": "quantity-takeoff/"},
+  "he": {
+    "title": "FILL כותרת: סוג פרויקט, עיר",
+    "summary": "FILL שני משפטים: מה הוזמן ומה נמסר.",
+    "client": "FILL סוג לקוח, או שם באישור",
+    "type": "FILL מגורים / משרדים / ...",
+    "phase": "FILL תכנון למכרז",
+    "size": "FILL שטח, קומות, תחומים",
+    "ordered": "FILL כתב כמויות ללא מחירים / מתומחר",
+    "excluded": "FILL מה לא נכלל",
+    "turnaround": "FILL ימי עבודה מקבלת סט מלא",
+    "changed": "FILL ממצא אמיתי ומאושר מהבדיקה ומה השתנה בגללו",
+    "rows": [["FILL 02.01.0010", "FILL תיאור", "FILL מ״ק", "FILL 512", "FILL S-102"]],
+    "quote": "FILL ציטוט מאושר, 2-3 משפטים",
+    "quote_by": "FILL שם, תפקיד, חברה"
+  },
+  "en": null
+}

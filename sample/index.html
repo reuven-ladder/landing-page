@@ -20,6 +20,9 @@
   <meta name="description" content="A sample Ladder cost estimate excerpt and findings report on a fictional project." />
   <meta name="theme-color" content="#fafaf7" />
   <link rel="canonical" href="https://getladder.ai/sample/" />
+  <link rel="alternate" hreflang="en" href="https://getladder.ai/sample/" />
+  <link rel="alternate" hreflang="he" href="https://getladder.ai/he/sample/" />
+  <link rel="alternate" hreflang="x-default" href="https://getladder.ai/sample/" />
   <meta property="og:title" content="Sample deliverable — Ladder" />
   <meta property="og:description" content="A sample Ladder cost estimate excerpt and findings report on a fictional project." />
   <meta property="og:type" content="website" />
@@ -32,6 +35,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../assets/he-pages.css?v=3" />
+  <script>document.documentElement.classList.add('js')</script>
   <style>.dl-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.25rem}@media print{.dl-row{display:none}}</style>
 </head>
 <body>
@@ -41,14 +46,15 @@
     <a class="brand" href="../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
+      <a href="../quantity-takeoff/">Takeoff & BOQ</a>
       <a href="../#services">Services</a>
-      <a href="../sample/">Sample work</a>
-      <a href="../#how">How we work</a>
-      <a href="../approach/">Why Ladder</a>
+      <a href="./" aria-current="page">Sample</a>
+      <a href="../approach/">How we work</a>
+      <a href="../guides/">Guides</a>
       <a href="../#about">About</a>
-      <span class="lang" aria-label="Language"><b aria-current="true">EN</b><a href="../he/" hreflang="he" lang="he">עברית</a></span>
+      <span class="lang" aria-label="Language"><b aria-current="true">EN</b><a href="../he/sample/" hreflang="he" lang="he">עברית</a></span>
       <span class="btns">
-        <a class="btn btn-dark btn-sm" href="../#start">Get a quote</a>
+        <a class="btn btn-dark btn-sm" href="../quantity-takeoff/#start">Get a quote</a>
       </span>
     </nav>
   </div>
@@ -71,21 +77,49 @@
         <div><small>Findings</small><b>7</b></div>
         <div><small>RFIs drafted</small><b>3</b></div>
       </div>
-      <div class="sheet">
+      <div class="smp"><div class="sheet">
         <div class="sheet-bar"><span>Estimate_Rev2.xlsx · Envelope &amp; MEP excerpt</span><span>Drawn by Ladder AI · Reviewed by cost professional ✓</span></div>
         <div class="sheet-scroll">
           <table class="boq">
             <thead><tr><th>Ref</th><th>Description</th><th class="n">Qty</th><th>Unit</th><th>Rate basis</th><th class="n">Total (range)</th><th>Conf.</th><th>Source</th></tr></thead>
             <tbody>
-              <tr><td class="n">07 54 23</td><td class="desc"><b>TPO roofing, 60 mil, fully adhered</b><span>Incl. tapered insulation &amp; flashings</span></td><td class="n">18,400</td><td>SF</td><td>Unit rate, regional bids</td><td class="n">$410k – $470k</td><td><span class="conf c3"><i></i><i></i><i></i></span></td><td class="src">Spec §2.2<br/>A-501, A-502</td></tr>
-              <tr><td class="n">08 71 00</td><td class="desc"><b>Door hardware sets</b><span>Per hardware schedule, 9 set types</span></td><td class="n">146</td><td>EA</td><td>Set rate by type</td><td class="n">$118k – $139k</td><td><span class="conf c3"><i></i><i></i><i></i></span></td><td class="src">08 71 00<br/>A-601 schedule</td></tr>
-              <tr class="rfi"><td class="n">08 44 13</td><td class="desc"><b>Curtain wall, thermally broken</b><span><span class="tag q">RFI #7</span>Head height not dimensioned</span></td><td class="n">6,900</td><td>SF</td><td>Range until height confirmed</td><td class="n">$0.96M – $1.22M</td><td><span class="conf c1"><i></i><i></i><i></i></span></td><td class="src">A-301<br/>Spec 08 44 13</td></tr>
-              <tr class="hl"><td class="n">23 74 13</td><td class="desc"><b>Packaged rooftop units, 25 ton</b><span><span class="tag al">Addendum 3</span>RTU-3 resized</span></td><td class="n">4</td><td>EA</td><td>Supplier quotes (2)</td><td class="n">$212k – $236k</td><td><span class="conf c2"><i></i><i></i><i></i></span></td><td class="src">M-401 schedule<br/>Add. 3 item 12</td></tr>
-              <tr><td class="n">02 41 19</td><td class="desc"><b>Selective demolition, interior partitions</b><span><span class="tag si">Allowance</span>Pending existing-conditions survey</span></td><td class="n">25,600</td><td>SF</td><td>Allowance</td><td class="n">$38k – $57k</td><td><span class="conf c1"><i></i><i></i><i></i></span></td><td class="src">D-101<br/>Note 4</td></tr>
+              <tr data-ev="r1"><td class="n">07 54 23</td><td class="desc"><b>TPO roofing, 60 mil, fully adhered</b><span>Incl. tapered insulation &amp; flashings</span></td><td class="n">18,400</td><td>SF</td><td>Unit rate, regional bids</td><td class="n">$410k – $470k</td><td><span class="conf c3"><i></i><i></i><i></i></span></td><td class="src">Spec §2.2<br/>A-501, A-502</td></tr>
+              <tr data-ev="r2"><td class="n">08 71 00</td><td class="desc"><b>Door hardware sets</b><span>Per hardware schedule, 9 set types</span></td><td class="n">146</td><td>EA</td><td>Set rate by type</td><td class="n">$118k – $139k</td><td><span class="conf c3"><i></i><i></i><i></i></span></td><td class="src">08 71 00<br/>A-601 schedule</td></tr>
+              <tr class="rfi" data-ev="r3"><td class="n">08 44 13</td><td class="desc"><b>Curtain wall, thermally broken</b><span><span class="tag q">RFI #7</span>Head height not dimensioned</span></td><td class="n">6,900</td><td>SF</td><td>Range until height confirmed</td><td class="n">$0.96M – $1.22M</td><td><span class="conf c1"><i></i><i></i><i></i></span></td><td class="src">A-301<br/>Spec 08 44 13</td></tr>
+              <tr class="hl" data-ev="r4"><td class="n">23 74 13</td><td class="desc"><b>Packaged rooftop units, 25 ton</b><span><span class="tag al">Addendum 3</span>RTU-3 resized</span></td><td class="n">4</td><td>EA</td><td>Supplier quotes (2)</td><td class="n">$212k – $236k</td><td><span class="conf c2"><i></i><i></i><i></i></span></td><td class="src">M-401 schedule<br/>Add. 3 item 12</td></tr>
+              <tr data-ev="r5"><td class="n">02 41 19</td><td class="desc"><b>Selective demolition, interior partitions</b><span><span class="tag si">Allowance</span>Pending existing-conditions survey</span></td><td class="n">25,600</td><td>SF</td><td>Allowance</td><td class="n">$38k – $57k</td><td><span class="conf c1"><i></i><i></i><i></i></span></td><td class="src">D-101<br/>Note 4</td></tr>
             </tbody>
           </table>
         </div>
         <div class="sheet-foot"><span>Excerpt subtotal <b>$1.74M – $2.12M</b></span><span>In this excerpt: 1 RFI open · 1 addendum change · 1 allowance</span></div>
+      </div>
+        <aside class="pane" id="pane" aria-live="polite" aria-label="Line detail">
+          <button class="pane-close" type="button">Close ✕</button>
+          <p class="pane-empty">Pick a line to see its drawing and calculation.</p>
+        </aside>
+      </div>
+      <div class="scrim" id="scrim"></div>
+      <p class="fine">Click a line to see the drawing, the measurement and what the review found.</p>
+    </div>
+
+    <div class="panel" id="evidence">
+      <div class="panel-head"><p class="eyebrow">Evidence</p><h2>Where every quantity <span class="accent">came from.</span></h2><p>For each line: the sheet, the measurement and the review result.</p></div>
+      <div class="evs" id="evs">
+<article class="ev" id="ev-r1"><div class="ev-head"><div><span class="code">07 54 23</span><h3>TPO roofing, 60 mil, fully adhered</h3></div><div class="hboq"><span class="num" style="font-size:1rem">18,400 SF</span></div></div><figure class="ev-sheet" style="margin:0"><svg class="dw" viewBox="0 0 420 270" role="img" aria-label="Roof plan with the roof area and parapet measured" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bbb" stroke-width="1"/></pattern></defs><rect class="sheet" x="3" y="3" width="414" height="264"/><path class="tb" d="M340 3v264M340 200h77M340 230h77"/><text class="tbt" x="347" y="20">ROOF</text><text class="tbt" x="347" y="32">PLAN</text><text class="tbt" x="347" y="218">SCALE 1:100</text><text class="sn" x="347" y="254">A-501</text><rect class="hit" x="30" y="40" width="250" height="140"/><rect class="hitl" x="30" y="40" width="250" height="140"/><path class="dim" d="M30 30H280M30 26v8M280 26v8"/><text class="dt" x="155.0" y="25" text-anchor="middle">184&#39;-0&quot;</text><path class="dim" d="M290 40V180M286 40h8M286 180h8"/><text class="dt" x="296" y="113.0">100&#39;</text><circle class="mk" cx="150" cy="110" r="9"/><text class="mkt" x="150" y="113" text-anchor="middle">1</text><text x="30" y="205">ROOF AREA 17,260 SF · PARAPET 1,140 LF</text><text x="30" y="222">TURN-UP 1&#39;-0&quot; (DETAIL 4/A-502)</text></svg><figcaption><span>A-501</span><span>Schematic drawing for illustration</span></figcaption></figure><div class="ev-body"><div><h4>How the quantity was measured</h4><div class="calc">roof area (A-501)          17,260 SF
+parapet 1,140 LF × 1.0 ft   1,140 SF
+total                      18,400 SF</div></div><div class="rv ok"><b>Reviewed</b>Roof area checked against A-501 and the tapered insulation plan; turn-up height per detail 4/A-502.</div><div><h4>Notes</h4><p>Tapered insulation and flashings included in the line.</p></div></div></article>
+<article class="ev" id="ev-r2"><div class="ev-head"><div><span class="code">08 71 00</span><h3>Door hardware sets</h3></div><div class="hboq"><span class="num" style="font-size:1rem">146 EA</span></div></div><figure class="ev-sheet" style="margin:0"><svg class="dw" viewBox="0 0 420 270" role="img" aria-label="Hardware schedule with the door count per set highlighted" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bbb" stroke-width="1"/></pattern></defs><rect class="sheet" x="3" y="3" width="414" height="264"/><path class="tb" d="M340 3v264M340 200h77M340 230h77"/><text class="tbt" x="347" y="20">DOOR</text><text class="tbt" x="347" y="32">SCHEDULE</text><text class="tbt" x="347" y="218">SCALE 1:100</text><text class="sn" x="347" y="254">A-601</text><text x="30" y="38">HARDWARE SCHEDULE · 9 SETS</text><rect class="ln" x="30" y="46" width="280" height="168"/><path class="ln th" d="M30 46H310"/><text x="40" y="64">SET</text><text x="110" y="64">TYPE</text><text x="260" y="64">DOORS</text><path class="ln th" d="M30 74H310"/><text x="40" y="92">1</text><text x="110" y="92">Passage</text><text x="260" y="92">38</text><path class="ln th" d="M30 102H310"/><text x="40" y="120">2</text><text x="110" y="120">Office</text><text x="260" y="120">52</text><path class="ln th" d="M30 130H310"/><text x="40" y="148">3</text><text x="110" y="148">Storeroom</text><text x="260" y="148">18</text><path class="ln th" d="M30 158H310"/><text x="40" y="176">4</text><text x="110" y="176">Rated / closer</text><text x="260" y="176">12</text><path class="ln th" d="M30 186H310"/><text x="40" y="204">5-9</text><text x="110" y="204">Other</text><text x="260" y="204">26</text><path class="ln th" d="M100 46V214M250 46V214"/><rect class="hit" x="250" y="74" width="60" height="140"/><circle class="mk" cx="300" cy="140" r="9"/><text class="mkt" x="300" y="143" text-anchor="middle">2</text><text x="30" y="240" class="dt">38+52+18+12+26 = 146 SETS</text></svg><figcaption><span>A-601</span><span>Schematic drawing for illustration</span></figcaption></figure><div class="ev-body"><div><h4>How the quantity was measured</h4><div class="calc">sets 1–9 per A-601 hardware schedule
+38 + 52 + 18 + 12 + 26 = 146 doors
+cross-check: door count on plans = 146</div></div><div class="rv ok"><b>Reviewed</b>Door count on the plans matches the hardware schedule. Set 4 closer question tracked separately (RFI #9).</div></div></article>
+<article class="ev" id="ev-r3"><div class="ev-head"><div><span class="code">08 44 13</span><h3>Curtain wall, thermally broken</h3></div><div class="hboq"><span class="num" style="font-size:1rem">6,900 SF</span></div></div><figure class="ev-sheet" style="margin:0"><svg class="dw" viewBox="0 0 420 270" role="img" aria-label="Curtain wall elevation with the undimensioned head height marked" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bbb" stroke-width="1"/></pattern></defs><rect class="sheet" x="3" y="3" width="414" height="264"/><path class="tb" d="M340 3v264M340 200h77M340 230h77"/><text class="tbt" x="347" y="20">EXTERIOR</text><text class="tbt" x="347" y="32">ELEVATIONS</text><text class="tbt" x="347" y="218">SCALE 1:100</text><text class="sn" x="347" y="254">A-301</text><rect class="ln" x="30" y="40" width="280" height="150"/><path class="ln th" d="M30 40V190"/><path class="ln th" d="M65 40V190"/><path class="ln th" d="M100 40V190"/><path class="ln th" d="M135 40V190"/><path class="ln th" d="M170 40V190"/><path class="ln th" d="M205 40V190"/><path class="ln th" d="M240 40V190"/><path class="ln th" d="M275 40V190"/><path class="ln th" d="M310 40V190"/><path class="ln th" d="M30 90H310"/><path class="ln th" d="M30 140H310"/><rect class="hit" x="30" y="40" width="280" height="150"/><path class="bad" d="M30 36H310"/><text x="40" y="30" class="bt">L3 HEAD HEIGHT NOT DIMENSIONED</text><circle class="mk" cx="170" cy="115" r="9"/><text class="mkt" x="170" y="118" text-anchor="middle">3</text><text x="30" y="215">CW-1 · NORTH + EAST ELEVATIONS</text><text x="30" y="232" class="dt">ASSUMED HEAD 14&#39;-0&quot; · RFI #7</text></svg><figcaption><span>A-301</span><span>Schematic drawing for illustration</span></figcaption></figure><div class="ev-body"><div><h4>How the quantity was measured</h4><div class="calc">north elevation 260 ft × 14.0 ft   3,640 SF
+east elevation  233 ft × 14.0 ft   3,262 SF
+total (head assumed 14&#x27;-0&quot;)       6,902 SF</div></div><div class="rv ask"><b>Open · RFI #7</b>Level 3 head height isn’t dimensioned on A-301. Area carried at 14&#x27;-0&quot;; the price range holds until the RFI is answered.</div></div></article>
+<article class="ev" id="ev-r4"><div class="ev-head"><div><span class="code">23 74 13</span><h3>Packaged rooftop units, 25 ton</h3></div><div class="hboq"><span class="num" style="font-size:1rem">4 EA</span></div></div><figure class="ev-sheet" style="margin:0"><svg class="dw" viewBox="0 0 420 270" role="img" aria-label="Rooftop unit schedule with RTU-3 resized by addendum 3" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bbb" stroke-width="1"/></pattern></defs><rect class="sheet" x="3" y="3" width="414" height="264"/><path class="tb" d="M340 3v264M340 200h77M340 230h77"/><text class="tbt" x="347" y="20">MECHANICAL</text><text class="tbt" x="347" y="32">SCHEDULES</text><text class="tbt" x="347" y="218">SCALE 1:100</text><text class="sn" x="347" y="254">M-401</text><text x="30" y="38">ROOFTOP UNIT SCHEDULE</text><rect class="ln" x="30" y="46" width="280" height="140"/><path class="ln th" d="M30 46H310"/><text x="40" y="64">TAG</text><text x="130" y="64">TONS</text><text x="230" y="64">NOTE</text><path class="ln th" d="M30 74H310"/><text x="40" y="92">RTU-1</text><text x="130" y="92">15</text><text x="230" y="92"></text><path class="ln th" d="M30 102H310"/><text x="40" y="120">RTU-2</text><text x="130" y="120">15</text><text x="230" y="120"></text><rect class="ded" x="31" y="130" width="278" height="28"/><path class="ln th" d="M30 130H310"/><text x="40" y="148">RTU-3</text><text x="130" y="148">20 → 25</text><text x="230" y="148">ADD. 3</text><path class="ln th" d="M30 158H310"/><text x="40" y="176">RTU-4</text><text x="130" y="176">10</text><text x="230" y="176"></text><circle class="mk" cx="300" cy="116" r="9"/><text class="mkt" x="300" y="119" text-anchor="middle">4</text><text x="30" y="215" class="bt">ADDENDUM 3, ITEM 12: RTU-3 RESIZED</text></svg><figcaption><span>M-401</span><span>Schematic drawing for illustration</span></figcaption></figure><div class="ev-body"><div><h4>How the quantity was measured</h4><div class="calc">RTU-1, -2, -4 per M-401 schedule
+RTU-3 resized 20 → 25 ton (Add. 3, item 12)
+4 units, priced at addendum sizes</div></div><div class="rv chg"><b>Updated for Addendum 3</b>Addie (addenda agent) flagged the resize; RTU-3 repriced at 25 ton from two supplier quotes.</div></div></article>
+<article class="ev" id="ev-r5"><div class="ev-head"><div><span class="code">02 41 19</span><h3>Selective demolition, interior partitions</h3></div><div class="hboq"><span class="num" style="font-size:1rem">25,600 SF</span></div></div><figure class="ev-sheet" style="margin:0"><svg class="dw" viewBox="0 0 420 270" role="img" aria-label="Demolition plan with partitions to remove marked" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bbb" stroke-width="1"/></pattern></defs><rect class="sheet" x="3" y="3" width="414" height="264"/><path class="tb" d="M340 3v264M340 200h77M340 230h77"/><text class="tbt" x="347" y="20">DEMOLITION</text><text class="tbt" x="347" y="32">PLAN</text><text class="tbt" x="347" y="218">SCALE 1:100</text><text class="sn" x="347" y="254">D-101</text><rect class="ln" x="30" y="40" width="260" height="150"/><path class="bad" d="M80 40V190M150 40V120M150 120H290M220 120V190"/><text x="40" y="60" class="bt">REMOVE PARTITIONS</text><circle class="mk" cx="115" cy="150" r="9"/><text class="mkt" x="115" y="153" text-anchor="middle">5</text><text x="30" y="215">NOTE 4: VERIFY EXISTING CONDITIONS</text><text x="30" y="232" class="dt">ALLOWANCE · 25,600 SF FLOOR AREA</text></svg><figcaption><span>D-101</span><span>Schematic drawing for illustration</span></figcaption></figure><div class="ev-body"><div><h4>How the quantity was measured</h4><div class="calc">affected floor area (D-101) 25,600 SF
+carried as an allowance per SF
+until the existing-conditions survey</div></div><div class="rv ask"><b>Allowance</b>No existing-conditions survey yet (D-101 note 4). Allowance listed in the assumption log.</div></div></article>
       </div>
     </div>
 
@@ -116,7 +150,7 @@
         </ol></div>
       </div>
       <div class="cta-row no-print">
-        <a class="btn btn-dark" href="../#start">Request a quote <span class="arr">→</span></a>
+        <a class="btn btn-dark" href="../quantity-takeoff/#start">Request a quote <span class="arr">→</span></a>
         <button class="btn btn-outline" type="button" onclick="window.print()">Print this sample</button>
       </div>
     </div>
@@ -125,46 +159,22 @@
 
 <footer class="site-footer">
   <div class="panel">
-    <div class="foot-grid">
+    <div class="foot-grid foot-he">
       <div class="foot-brand">
-        <a class="brand" href="../">Ladder<span class="accent">.</span></a>
-        <p>Construction cost estimates, quantity takeoffs and bills of quantities.</p>
-        <p>United States · Israel</p>
+        <a class="brand" href="../" dir="ltr">Ladder<span class="accent">.</span></a>
+        <p>A cost estimating firm with its own AI: quantity takeoffs, estimates and bid management.</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
       </div>
-      <div>
-        <h4>Ladder</h4>
-        <ul>
-          <li><a href="../#services">Services</a></li>
-          <li><a href="../sample/">Sample work</a></li>
-          <li><a href="../#how">How we work</a></li>
-          <li><a href="../approach/">Why Ladder</a></li>
-          <li><a href="../#about">About</a></li>
-          <li><a href="../company/#careers">Careers</a></li>
-          <li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Help</h4>
-        <ul>
-          <li><a href="../#faq">FAQ</a></li>
-          <li><a href="../#start">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <ul>
-          <li><a href="../privacy-policy/">Privacy Policy</a></li>
-          <li><a href="../terms-of-use/">Terms of Use</a></li>
-        </ul>
-      </div>
+      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../estimate-review/">Estimate & takeoff review</a></li><li><a href="../cost-estimates/">Cost estimates</a></li><li><a href="../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../guides/bid-set-checklist/">What to send for a takeoff</a></li><li><a href="../guides/estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../guides/drawing-spec-conflicts/">When drawings and specs disagree</a></li><li><a href="./">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">How we work with AI</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
+      <span><a href="../privacy-policy/">Privacy Policy</a> · <a href="../terms-of-use/">Terms of Use</a></span>
     </div>
   </div>
 </footer>
 
-<script src="../assets/site.js?v=2"></script>
+<script src="../assets/sample.js?v=2"></script>
+<script src="../assets/site.js?v=3"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
   var pane = document.getElementById('pane');
   var scrim = document.getElementById('scrim');
   if (!pane) return;
-  var rows = document.querySelectorAll('.hboq tr[data-ev]');
+  var rows = document.querySelectorAll('.hboq tr[data-ev], .boq tr[data-ev]');
   var small = window.matchMedia('(max-width:1080px)');
   var current = null;
 

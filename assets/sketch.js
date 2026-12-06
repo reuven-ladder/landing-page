@@ -1,4 +1,19 @@
 (() => {
+  // Image base follows this script's own URL, so the page works from any folder (/approach/ and /he/approach/).
+  const SKB=((document.currentScript&&document.currentScript.src)||'').replace(/sketch\.js[^/]*$/,'sketch/')||'../assets/sketch/';
+  // Hebrew labels for the drawings on /he/approach/.
+  const HE=document.documentElement.lang==='he';
+  const HEB={'See specification':'ראו מפרט','See drawings':'ראו תוכניות','Roof plan reissued':'תוכנית גג הוחלפה','bid day: Friday':'הגשה: יום שישי','RFI cutoff: passed':'מועד שאלות: עבר',
+    'DRAWINGS · 212 SHEETS':'תוכניות · 212 גיליונות','SPEC · 1,186 PAGES':'מפרט · 1,186 עמודים','ADDENDUM 4':'תיקון 4',
+    'Original layout':'תכנון מקורי','Revised layout':'תכנון מעודכן','DRAWING · REV A':'תוכנית · מהדורה A','DRAWING · REV B':'תוכנית · מהדורה B','affected scope → checked again':'מה שהושפע ← נבדק מחדש',
+    'Hardware set 4:':'סט פרזול 4:','hinges, lockset,':'צירים, מנעול,','closer, kick plate':'מחזיר שמן','SPEC 08 71 00 · §2.4':'מפרט 06 · סט פרזול',
+    'Dora: conflict!':'דורה: סתירה!','08 71 00 ↔ A-601':'מפרט 06 ↔ A-601','A-601 · DOOR SCHEDULE':'A-601 · רשימת דלתות','DOOR':'דלת','SET':'סט','CLOSER':'מחזיר שמן',
+    'Which set 4 doors are rated?':'אילו מהן דלתות אש?','Check G-101.':'בדקו את G-101.','Cost professional':'כמאית',
+    'ESTIMATE · 08 71 00 · LINE 12':'כתב כמויות · 06.03.0020','Closers · set 4':'סט 4','→ 8 EA':'→ 8','8 rated doors: priced':'8 דלתות אש: תומחרו','4 unclear: RFI #9':'שאלת הבהרה 9: עוד 4','the expert changed the number':'הכמאית שינתה את המספר',
+    'PROJECT LOG':'יומן פרויקט','Questions':'שאלות','Decisions':'החלטות','Assumptions':'הנחות','CHECKS · EVERY NEW SET':'בדיקות · בכל סט חדש',
+    'Spec sections ↔ drawing notes':'מפרט ↔ הערות בתוכניות','Addenda ↔ the set before':'תיקונים ↔ הסט הקודם','Equipment schedules ↔ plans':'רשימות ציוד ↔ תוכניות','Door hardware ↔ door schedule':'פרזול ↔ רשימת דלתות',
+    'Hardware sets ↔ rated doors':'סטי פרזול ↔ דלתות אש','on the life-safety plan':'בתוכנית הבטיחות','added from the last project':'נוסף מהפרויקט הקודם'};
+  const TR=s=>HE&&HEB[s]||s;
   const NS='http://www.w3.org/2000/svg', ink='#34382c', blue='#3F63D5', orange='#c2410c', green='#16733a', paper='#fafaf7';
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let busy=false, resizeTimer, lastW=innerWidth;
@@ -10,14 +25,14 @@
     const line=(x1,y1,x2,y2,color=ink,parent=svg,extra={})=>{const n=r.line(x1,y1,x2,y2,opts(color,extra));parent.appendChild(n);return n;};
     const path=(d,color=ink,parent=svg,extra={})=>{const n=r.path(d,opts(color,extra));parent.appendChild(n);return n;};
     const rect=(x,y,ww,hh,color=ink,parent=svg,extra={})=>{const n=r.rectangle(x,y,ww,hh,opts(color,extra));parent.appendChild(n);return n;};
-    const text=(x,y,s,size=20,color=ink,parent=svg,cls='hand')=>{const n=element('text',{x,y,fill:color,'font-size':size,class:cls},parent);n.textContent=s;return n;};
+    const text=(x,y,s,size=20,color=ink,parent=svg,cls='hand')=>{const n=element('text',{x,y,fill:color,'font-size':size,class:cls},parent);n.textContent=TR(s);return n;};
     const circle=(x,y,ww,hh,color=blue,parent=svg)=>{const n=r.ellipse(x,y,ww,hh,opts(color,{roughness:1.5,strokeWidth:1.6}));parent.appendChild(n);return n;};
     function doc(x,y,ww,hh,label,lines=[],angle=0){const group=g({transform:`rotate(${angle} ${x+ww/2} ${y+hh/2})`});path(`M${x} ${y} L${x+ww-15} ${y-2} L${x+ww} ${y+13} L${x+ww-1} ${y+hh} L${x-2} ${y+hh+1} Z`,ink,group,{fill:paper,fillStyle:'solid',roughness:.8});path(`M${x+ww-15} ${y-2} V${y+14} H${x+ww}`,ink,group);text(x+12,y+24,label,10,ink,group,'svg-label');lines.forEach((s,i)=>text(x+12,y+49+i*22,s,19,ink,group));for(let yy=y+57+lines.length*20;yy<y+hh-10;yy+=12)line(x+12,yy,x+ww-18,yy,'#a5a991',group,{strokeWidth:.55});return group;}
-    function person(x,y,scale=.23){const group=g({transform:`translate(${x} ${y}) scale(${scale}) translate(-460 -600)`});[['person',464.5,702.5,515,297.5],['head',643,602.5,194,165.5],['armr',875.5,711,214.5,174]].forEach(([name,xx,yy,ww,hh])=>element('image',{href:`../assets/sketch/${name}.webp`,x:xx,y:yy,width:ww,height:hh},group));return group;}
+    function person(x,y,scale=.23){const group=g({transform:`translate(${x} ${y}) scale(${scale}) translate(-460 -600)`});[['person',464.5,702.5,515,297.5],['head',643,602.5,194,165.5],['armr',875.5,711,214.5,174]].forEach(([name,xx,yy,ww,hh])=>element('image',{href:`${SKB}${name}.webp`,x:xx,y:yy,width:ww,height:hh},group));return group;}
     function reveal(n){n.classList.add('draw-ink');return n;}
     return{svg,mobile,w,h,g,line,path,rect,text,circle,doc,person,reveal};
   }
-  function desk(){const svg=document.getElementById('desk-sketch');svg.replaceChildren();svg.setAttribute('viewBox','0 90 1600 1010');const image=(name,x,y,width,height)=>element('image',{href:`../assets/sketch/${name}.webp`,x,y,width,height},svg);element('rect',{x:72,y:92,width:266,height:296,fill:'#e5edf1'},svg);element('circle',{cx:120,cy:140,r:18,fill:'#f7d66c',stroke:ink,'stroke-width':1.4},svg);image('room',35.5,85.5,1529.5,914.5);image('desk',127,443,1410.5,296.5);image('left-spec',312,342,376,246);image('xl',744,304,532,302);[['person',464.5,702.5,515,297.5],['head',643,602.5,194,165.5],['armr',875.5,711,214.5,174]].forEach(([n,x,y,w,h])=>image(n,x,y,w,h));}
+  function desk(){const svg=document.getElementById('desk-sketch');svg.replaceChildren();svg.setAttribute('viewBox','0 90 1600 1010');const image=(name,x,y,width,height)=>element('image',{href:`${SKB}${name}.webp`,x,y,width,height},svg);element('rect',{x:72,y:92,width:266,height:296,fill:'#e5edf1'},svg);element('circle',{cx:120,cy:140,r:18,fill:'#f7d66c',stroke:ink,'stroke-width':1.4},svg);image('room',35.5,85.5,1529.5,914.5);image('desk',127,443,1410.5,296.5);image('left-spec',312,342,376,246);image('xl',744,304,532,302);[['person',464.5,702.5,515,297.5],['head',643,602.5,194,165.5],['armr',875.5,711,214.5,174]].forEach(([n,x,y,w,h])=>image(n,x,y,w,h));}
   function papers(){const s=scene('papers-sketch',300,380),{mobile:m}=s;
     s.doc(m?6:25,m?40:45,m?151:190,m?177:218,'DRAWINGS · 212 SHEETS',['See specification'],-10);
     s.doc(m?177:290,m?12:23,m?165:190,m?194:225,'SPEC · 1,186 PAGES',['See drawings'],7);

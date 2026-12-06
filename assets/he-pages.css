@@ -330,3 +330,23 @@ table.hboq{width:100%;border-collapse:collapse;font-size:.88rem;min-width:760px}
 .flow li::after{content:"";position:absolute;right:12px;top:28px;bottom:2px;width:2px;background:var(--line)}
 .flow li:last-child::after{display:none}
 .flow b{display:block;color:var(--ink)}
+
+/* ===== v3: left-to-right (English) versions of the same components ===== */
+[dir="ltr"] .tldr,[dir="ltr"] .ck-out{box-shadow:5px 5px 0 var(--ink)}
+[dir="ltr"] .flow li{padding:0 0 1.2rem 2.4rem}
+[dir="ltr"] .flow li::before{right:auto;left:0}
+[dir="ltr"] .flow li::after{right:auto;left:12px}
+[dir="ltr"] .hboq tr.chg td:first-child{box-shadow:inset 3px 0 0 var(--yellow)}
+[dir="ltr"] .hboq tr.ask td:first-child{box-shadow:inset 3px 0 0 var(--blue)}
+[dir="ltr"] .js .smp .row-btn::after{content:"›"}
+[dir="ltr"] .rv b,[dir="ltr"] .ev p{text-align:left}
+.cols.why{background:var(--ink);border-color:var(--ink)}
+.cols.why>div{border-color:rgba(255,255,255,.14)}
+.cols.why h3{color:#fff}.cols.why p{color:rgba(255,255,255,.72)}.cols.why .k{color:#9fb4ff}
+
+/* English sample (/sample/): same evidence pane next to the original estimate table */
+.panel .smp{grid-template-columns:minmax(0,1fr) 20rem}
+@media (max-width:1080px){.panel .smp{grid-template-columns:minmax(0,1fr)}}
+.js .boq tbody tr[data-ev]{cursor:pointer}
+.js .boq tbody tr[data-ev]:hover td{background:#f7f9fe}
+.js .boq tbody tr.on td{background:var(--blue-50)}

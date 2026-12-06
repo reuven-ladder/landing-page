@@ -2,78 +2,178 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://getladder.ai/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/" />
     <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/approach/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/approach/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/approach/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/approach/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/sample/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/sample/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/sample/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/sample/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/company/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/company/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/company/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/company/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/privacy-policy/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://getladder.ai/terms-of-use/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://getladder.ai/quantity-takeoff/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/quantity-takeoff/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/boq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/quantity-takeoff/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/estimate-review/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/estimate-review/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/boq-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/estimate-review/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/cost-estimates/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/cost-estimates/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/cost-estimates/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/cost-estimates/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/bid-management/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/bid-management/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/tender-management/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/bid-management/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/guides/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/guides/bid-set-checklist/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/bid-set-checklist/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/tender-boq-checklist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/bid-set-checklist/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/guides/estimate-cost-and-timing/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/estimate-cost-and-timing/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/boq-cost-and-timing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/estimate-cost-and-timing/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/guides/drawing-spec-conflicts/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/plan-spec-boq-conflicts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/" />
     <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/boq/</loc>
     <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://getladder.ai/he/sample/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/quantity-takeoff/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/boq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/quantity-takeoff/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/boq-review/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/estimate-review/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/boq-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/estimate-review/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/cost-estimates/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/cost-estimates/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/cost-estimates/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/cost-estimates/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/tender-management/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/bid-management/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/tender-management/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/bid-management/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/he/sample/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/sample/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/sample/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/sample/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/guides/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/guides/tender-boq-checklist/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/bid-set-checklist/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/tender-boq-checklist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/bid-set-checklist/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/guides/boq-cost-and-timing/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/estimate-cost-and-timing/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/boq-cost-and-timing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/estimate-cost-and-timing/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/guides/plan-spec-boq-conflicts/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/plan-spec-boq-conflicts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
   </url>
   <url>
-    <loc>https://getladder.ai/company/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/company/" />
-    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/company/" />
+    <loc>https://getladder.ai/he/approach/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/approach/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/approach/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/approach/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/company/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/company/" />
     <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/company/" />
-  </url>
-  <url>
-    <loc>https://getladder.ai/approach/</loc>
-    <lastmod>2026-11-12</lastmod>
-  </url>
-  <url>
-    <loc>https://getladder.ai/sample/</loc>
-    <lastmod>2026-11-12</lastmod>
-  </url>
-  <url>
-    <loc>https://getladder.ai/privacy-policy/</loc>
-    <lastmod>2026-11-12</lastmod>
-  </url>
-  <url>
-    <loc>https://getladder.ai/terms-of-use/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/company/" />
   </url>
 </urlset>

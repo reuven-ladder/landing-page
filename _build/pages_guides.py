@@ -3,7 +3,7 @@ import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from site_gen import *
 
-SCRIPTS = ("intake.js?v=2", "he-interact.js?v=1")
+SCRIPTS = ("intake.js?v=2", "he-interact.js?v=2")
 HUB = "he/guides/"
 G1, G2, G3 = "he/guides/tender-boq-checklist/", "he/guides/boq-cost-and-timing/", "he/guides/plan-spec-boq-conflicts/"
 GUIDES = [

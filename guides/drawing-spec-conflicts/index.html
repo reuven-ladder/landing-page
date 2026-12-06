@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Analytics (GA4) -->
+  <script>
+    var GA_ID = 'G-2SN38LE7MF';
+    (function(){
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(s);
+    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+  </script>
+  <title>When the drawings and specs disagree: from conflict to RFI | Ladder</title>
+  <meta name="description" content="A worked example of a drawing–specification conflict in a bid set: door hardware closers in the spec but not the schedule, how the RFI was written, what changed in the estimate, and the conflicts worth looking for before bid day." />
+  <meta name="theme-color" content="#fafaf7" />
+  <link rel="canonical" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
+  <link rel="alternate" hreflang="en" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
+  <link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/plan-spec-boq-conflicts/" />
+  <link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
+  <meta property="og:title" content="When the drawings and specs disagree: from conflict to RFI | Ladder" />
+  <meta property="og:description" content="A worked example of a drawing–specification conflict in a bid set: door hardware closers in the spec but not the schedule, how the RFI was written, what changed in the estimate, and the conflicts worth looking for before bid day." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://getladder.ai/guides/drawing-spec-conflicts/" />
+  <meta property="og:image" content="https://getladder.ai/assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../../assets/world.css?v=21" />
+  <link rel="stylesheet" href="../../assets/he-pages.css?v=3" />
+
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://getladder.ai/guides/drawing-spec-conflicts/#article",
+   "headline": "When the drawings and specs disagree: from conflict to RFI",
+   "description": "A worked example of a drawing–specification conflict in a bid set: door hardware closers in the spec but not the schedule, how the RFI was written, what changed in the estimate, and the conflicts worth looking for before bid day.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "url": "https://getladder.ai/guides/drawing-spec-conflicts/",
+   "author": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "publisher": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "mainEntityOfPage": "https://getladder.ai/guides/drawing-spec-conflicts/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ladder",
+     "item": "https://getladder.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://getladder.ai/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Drawings vs specs",
+     "item": "https://getladder.ai/guides/drawing-spec-conflicts/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="topbar">
+    <a class="brand" href="../../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../../quantity-takeoff/">Takeoff & BOQ</a>
+      <a href="../../#services">Services</a>
+      <a href="../../sample/">Sample</a>
+      <a href="../../approach/">How we work</a>
+      <a href="../">Guides</a>
+      <a href="../../#about">About</a>
+      <span class="lang" aria-label="Language"><b aria-current="true">EN</b><a href="../../he/guides/plan-spec-boq-conflicts/" hreflang="he" lang="he">עברית</a></span>
+      <span class="btns">
+        <a class="btn btn-dark btn-sm" href="#start">Get a quote</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hp-hero">
+    <div class="wrap">
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../../">Ladder</a></li><li><a href="../">Guides</a></li><li aria-current="page">Drawings vs specs</li></ol>
+      <h1>When the drawings and specs disagree: <span class="accent">from conflict to RFI</span></h1>
+      <p class="lede">One conflict from start to finish: what we found, why it changes the bids, how the RFI was written, and what changed in the estimate.</p>
+      
+      <aside class="tldr"><h2>In short</h2><ul><li>A drawing–spec conflict usually changes unit price or scope, not just the count.</li><li>A line that goes out ambiguous invites different readings from bidders, and change orders later.</li><li>A good RFI quotes both sources, says what it affects and proposes a default.</li></ul></aside><p class="meta-line">Ladder · cost estimating firm · updated December 2026</p>
+    </div>
+  </section>  <section class="sec" id="content">
+    <div class="wrap art">
+      <div class="ph">
+<h2 id="case">The case</h2>
+<p>A three-story building going out to bid. In Division 08, hardware set 4 covers twelve doors. When our openings agent read the set, two documents said different things:</p>
+<div class="vs">
+<figure><svg viewBox="0 0 300 170" role="img" aria-label="Door schedule A-601: hardware set 4 doors with no closer" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="298" height="168" fill="#fff" stroke="#1a1a1a"/>
+<text x="16" y="24" font-family="monospace" font-size="11" fill="#333">A-601 · DOOR SCHEDULE</text>
+<g font-family="monospace" font-size="11" fill="#555"><text x="16" y="50">DOOR</text><text x="100" y="50">SET</text><text x="170" y="50">RATING</text><text x="240" y="50">CLOSER</text></g>
+<path d="M12 58H288" stroke="#999"/>
+<g font-family="monospace" font-size="12" fill="#1a1a1a"><text x="16" y="80">104</text><text x="100" y="80">4</text><text x="170" y="80">90 MIN</text>
+<text x="16" y="104">105</text><text x="100" y="104">4</text><text x="170" y="104">90 MIN</text>
+<text x="16" y="128">106</text><text x="100" y="128">4</text><text x="170" y="128">—</text></g>
+<rect x="232" y="66" width="52" height="70" fill="rgba(194,65,12,.08)" stroke="#c2410c" stroke-dasharray="5 3"/>
+<g font-family="monospace" font-size="13" fill="#c2410c" font-weight="700"><text x="250" y="80">—</text><text x="250" y="104">—</text><text x="250" y="128">—</text></g>
+<text x="16" y="156" font-family="monospace" font-size="11" fill="#c2410c" font-weight="700">NO CLOSER SHOWN FOR SET 4</text>
+</svg><figcaption><b>The drawings:</b> the door schedule on A-601 shows no closer for set 4.</figcaption></figure>
+<figure><div class="spec">08 71 00 Door Hardware, §2.4<br/><br/>Hardware set 4: hinges, lockset, <mark>closer</mark>, kick plate, silencers.</div><figcaption><b>The spec:</b> section 08 71 00 includes a closer in set 4.</figcaption></figure>
+</div>
+<h2 id="matters">Why it matters</h2>
+<p>Twelve closers is not a big number. But some of those doors are fire-rated, and a rated door needs a closer whatever the schedule says. If the estimate follows the schedule, the closers show up later as a change order. If it follows the spec on every door, it may carry closers the design didn’t intend.</p>
+<p>And if the line goes out ambiguous, each bidder picks the reading that suits them, and the bids no longer cover the same thing.</p>
+<h2 id="question">How to ask</h2>
+<p>A good RFI quotes both sources, says what it affects, and proposes a default. This is the one that went out:</p>
+<div class="callout"><b>RFI #9 · Closers, hardware set 4</b><br/>Spec 08 71 00 §2.4 includes a closer in hardware set 4. The door schedule on A-601 shows none. Eight of the twelve set 4 doors are fire-rated per the life-safety plan (G-101). Please confirm closers on the remaining four. Until answered, the estimate carries closers on the eight rated doors.</div>
+<h2 id="change">What changes in the estimate</h2>
+<ol class="flow">
+<li><b>Before the answer</b>Closers priced on the 8 rated doors. The other 4 are marked open, with the assumption written in the log.</li>
+<li><b>The answer</b>The architect confirms closers on all set 4 doors and updates the schedule in the next issue.</li>
+<li><b>The update</b>The line goes from 8 to 12, the RFI closes with its date and answer, and the source column points to the new revision.</li>
+</ol>
+<p>You can see this kind of line, with its sources, in the <a href="../../approach/#check">how we work</a> page and the <a href="../../sample/">sample estimate</a>.</p>
+<h2 id="types">Conflicts worth looking for</h2>
+<table><thead><tr><th>Conflict</th><th>Example</th><th>What usually changes</th></tr></thead><tbody>
+<tr><td>Drawing vs spec</td><td>Hardware in a set, roofing layers, insulation thickness</td><td>Unit price</td></tr>
+<tr><td>Plan vs schedule</td><td>Window count on a floor vs the window schedule</td><td>Quantity</td></tr>
+<tr><td>Architectural vs structural</td><td>Wall thickness or an opening that doesn’t match</td><td>Quantity, sometimes description</td></tr>
+<tr><td>Between revisions</td><td>A sheet reissued without updating the sheets that reference it</td><td>Quantity, description or both</td></tr>
+<tr><td>Addendum vs schedule</td><td>Equipment resized in an addendum but not in the schedule</td><td>Unit price</td></tr>
+</tbody></table>
+<div class="callout warn"><b>On order of precedence:</b> the contract or Division 01 usually says which document governs when they conflict. Even where it does, it’s cheaper to ask before bid day than to argue about it during construction.</div>
+      <div class="next"><a href="../../estimate-review/"><small>The service</small><b>Estimate and takeoff review</b></a><a href="../bid-set-checklist/"><small>Guide</small><b>What to send for a takeoff</b></a></div>
+      </div>
+      <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#case">The case</a></li><li><a href="#matters">Why it matters</a></li><li><a href="#question">How to ask</a></li><li><a href="#change">What changes</a></li><li><a href="#types">Conflicts to look for</a></li></ol></nav>
+    </div>
+  </section>
+  <section class="sec" id="start">
+    <div class="wrap">
+      <div class="lead">
+        <div>
+          <h2 class="sec-title">Want us to check <span class="accent">your set?</span></h2>
+          <p class="sec-sub">Tell us about the project and add a link to the drawings. We’ll come back with scope, fee and delivery date.</p>
+          <p class="alt-cta">Prefer to talk? <a class="btn btn-outline btn-sm" href="https://calendar.app.google/ddxDKCrxcTo2gX5bA" target="_blank" rel="noopener">Book a call <span class="arr">→</span></a></p>
+          <p class="contact-alt">You can also email <a href="mailto:office@getladder.ai">office@getladder.ai</a> or call <a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a>.</p>
+        </div>
+        <div class="form">
+          <form id="projectForm" data-formspree="https://formspree.io/f/xgobzrwq" novalidate>
+            <input type="hidden" name="_subject" value="Quote request from getladder.ai" />
+            <input type="hidden" name="language" value="en" />
+            <input type="hidden" name="page" class="f-page" value="" />
+            <div class="row">
+              <div class="field"><label for="f-name">Full name <em>*</em></label><input id="f-name" name="name" autocomplete="name" required /></div>
+              <div class="field"><label for="f-phone">Phone <em>*</em></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" required /></div>
+            </div>
+            <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
+            <div class="row">
+              <div class="field"><label for="f-role">Your role <em>*</em></label>
+                <select id="f-role" name="role" required>
+                  <option value="">Select</option>
+                  <option>General contractor</option>
+                  <option>Owner or developer</option>
+                  <option>Owner’s rep or project manager</option>
+                  <option>Architect or engineer</option>
+                  <option>Estimator or cost consultant</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-need">What do you need? <em>*</em></label>
+                <select id="f-need" name="need" required>
+                  <option value="">Select</option>
+                  <option>Quantity takeoff / bill of quantities</option>
+                  <option>Bid estimate (priced)</option>
+                  <option>Review of an existing estimate or takeoff</option>
+                  <option>Bid management and leveling</option>
+                  <option>Design-stage cost estimate</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="f-type">Project type</label>
+                <select id="f-type" name="project_type">
+                  <option value="">Select</option>
+                  <option>Multifamily residential</option>
+                  <option>Commercial or office</option>
+                  <option>K-12 or higher education</option>
+                  <option>Healthcare</option>
+                  <option>Industrial or warehouse</option>
+                  <option>Renovation or tenant fit-out</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-size">Approx. size <span>(SF)</span></label><input id="f-size" name="size_sf" inputmode="numeric" placeholder="48,000" /></div>
+            </div>
+            <div class="row">
+              <div class="field"><label for="f-deadline">Bid date</label><input id="f-deadline" type="date" name="deadline" /></div>
+              <div class="field"><label for="f-link">Link to the drawings</label><input id="f-link" type="text" inputmode="url" name="plans_link" placeholder="Drive / Dropbox / BuildingConnected" /></div>
+            </div>
+            <div class="field"><label for="f-msg">Anything else we should know <span>(optional)</span></label><textarea id="f-msg" name="message"></textarea></div>
+            <button type="submit" class="btn btn-dark">Send <span class="arr">→</span></button>
+            <p class="note"><em>*</em> Required. No drawings handy? Send without a link and we’ll ask by email.</p>
+            <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
+          </form>
+          <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="panel">
+    <div class="foot-grid foot-he">
+      <div class="foot-brand">
+        <a class="brand" href="../../" dir="ltr">Ladder<span class="accent">.</span></a>
+        <p>A cost estimating firm with its own AI: quantity takeoffs, estimates and bid management.</p>
+        <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../estimate-review/">Estimate & takeoff review</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../bid-set-checklist/">What to send for a takeoff</a></li><li><a href="../estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="./">When drawings and specs disagree</a></li><li><a href="../../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Ladder</span>
+      <span><a href="../../privacy-policy/">Privacy Policy</a> · <a href="../../terms-of-use/">Terms of Use</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/intake.js?v=2"></script>
+<script src="../../assets/he-interact.js?v=2"></script>
+<script src="../../assets/site.js?v=3"></script>
+</body>
+</html>

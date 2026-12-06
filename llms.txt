@@ -1,35 +1,38 @@
 # Ladder
 
-> Ladder is a quantity surveying and construction cost estimating firm (משרד כמאות) working on projects in Israel and the United States. We prepare and review bills of quantities (כתבי כמויות) for tenders, produce cost estimates from design to bid, and run tenders and bid leveling, from a project's drawings and specifications. Our quantity surveyors are responsible for every deliverable and review it before delivery; measurement software we built in-house lets them cover the full drawing set faster.
+> Ladder is a construction cost estimating and quantity surveying firm (משרד כמאות) with its own AI, working on projects in the United States, Canada and Israel. We prepare and review quantity takeoffs and bills of quantities for bidding, produce cost estimates from concept to bid, and run bid management and bid leveling, from a project's drawings and specifications. Our AI agents read every sheet, spec section and addendum and do the measuring; our cost professionals direct them, price the work, review every deliverable and are named in each proposal. Every quantity carries its source sheet, revision and calculation.
 
-- Markets: United States (square feet, USD, CSI MasterFormat / UniFormat) and Israel (square meters, ILS, Israeli general specification chapters, Dekel / Binarit price books)
+- Markets: United States and Canada (square feet, USD/CAD, CSI MasterFormat / UniFormat) and Israel (square meters, ILS, Israeli General Specification "Blue Book" chapters, Dekel / Binarit price books)
 - Languages: English and Hebrew
-- Clients: owners and developers, design teams, project managers and contractors
+- Clients: general contractors, owners and developers, owner's reps and project managers, architects
 - Contact: office@getladder.ai · US +1 (845) 570-0597 · Israel +972-52-473-2842
-- Fees and delivery dates are set per project after reviewing the documents and scope.
+- Fees and delivery dates are set per project after reviewing the drawings and scope, and agreed before work starts.
 
-## Pages
+## Services (English)
 
-- [Home (English)](https://getladder.ai/): services, how we work, team, FAQ, quote form
-- [Home (Hebrew)](https://getladder.ai/he/): כתבי כמויות, ניהול מכרזים ואומדני עלות
-- [Bill of quantities service (Hebrew)](https://getladder.ai/he/boq/): הכנת כתב כמויות למכרזי בנייה: what is delivered, scope by trade, who reviews, how fees and delivery dates are set
-- [Sample bill of quantities (Hebrew)](https://getladder.ai/he/sample/): כתב כמויות לדוגמה באקסל, illustrative residential building, each quantity with its drawing, calculation and review result (Excel and PDF)
-- [Why Ladder](https://getladder.ai/approach/): how cost professionals work with our AI agents
-- [Sample deliverable](https://getladder.ai/sample/): an illustrative US estimate excerpt and findings report (Excel and PDF)
-- [Company](https://getladder.ai/company/): team and careers
+- [Quantity takeoff and bill of quantities for bidding](https://getladder.ai/quantity-takeoff/): Excel takeoff by CSI division with the sheet, revision and calculation behind every line, draft RFIs, assumptions log, optional pricing. Scope by trade and how fees are set.
+- [Estimate and takeoff review](https://getladder.ai/estimate-review/): independent check of an existing estimate or takeoff against drawings and specs, keeping its structure, with a findings sheet.
+- [Construction cost estimates](https://getladder.ai/cost-estimates/): estimates at concept, schematic, DD/CD and after revisions; costs by division or system, variance to budget, basis of estimate.
+- [Bid management and bid leveling](https://getladder.ai/bid-management/): bid package, bidder questions, bids leveled line by line against the estimate including excluded scope, comparison report.
+- [How we work with AI](https://getladder.ai/approach/): how cost professionals direct specialist AI agents; every number traceable; people make the calls.
+- [Sample estimate](https://getladder.ai/sample/): illustrative US estimate excerpt where each line shows its drawing, calculation and review result; findings report; Excel and PDF.
+
+## Guides (English)
+
+- [What to send for a quantity takeoff or bid estimate](https://getladder.ai/guides/bid-set-checklist/): interactive bid-set checklist and what changes when something is missing.
+- [What a construction estimate costs, and how long it takes](https://getladder.ai/guides/estimate-cost-and-timing/): fee and timeline drivers, comparing estimating proposals.
+- [When the drawings and specs disagree](https://getladder.ai/guides/drawing-spec-conflicts/): worked example from conflict to RFI to estimate change.
 
 ## Israel (Hebrew pages)
 
-- [הכנת כתב כמויות למכרזי בנייה](https://getladder.ai/he/boq/): Bill of quantities preparation for building tenders: Excel by Israeli General Specification (Blue Book) chapters, a source reference for every quantity, clarification questions, QS review before delivery, optional pricing (Dekel, Binarit or client prices). Scope by trade and how fees and delivery dates are set.
-- [בדיקת כתב כמויות](https://getladder.ai/he/boq-review/): Review of an existing BOQ against drawings and specs, keeping its structure and numbering, with a findings sheet (item, finding, source, correction, status). For owners before issue and contractors before bidding.
-- [אומדני עלות](https://getladder.ai/he/cost-estimates/): Cost estimates by design stage (programme, permit, construction drawings, revisions), broken down by chapter, compared with budget, with a price source per line.
-- [ניהול מכרזים והשוואת הצעות](https://getladder.ai/he/tender-management/): Tender package, bidder questions, and bid leveling line by line against the estimate, including filling excluded scope, with a comparison report.
-- [כתב כמויות לדוגמה באקסל](https://getladder.ai/he/sample/): Illustrative sample BOQ (residential building) where each row shows its drawing, calculation and review result; Excel, PDF and a blank BOQ template.
-- [מדריכים](https://getladder.ai/he/guides/): Guides: what to send before a tender BOQ (interactive checklist), what a BOQ costs and how long it takes, and handling conflicts between drawings, specification and BOQ.
+- [הכנת כתב כמויות למכרזי בנייה](https://getladder.ai/he/boq/): Bill of quantities preparation for building tenders: Excel by Israeli General Specification (Blue Book) chapters, a source reference for every quantity, clarification questions, QS review before delivery, optional pricing (Dekel, Binarit or client prices).
+- [בדיקת כתב כמויות](https://getladder.ai/he/boq-review/): Review of an existing BOQ against drawings and specs, keeping its structure and numbering, with a findings sheet.
+- [אומדני עלות](https://getladder.ai/he/cost-estimates/): Cost estimates by design stage, by chapter, compared with budget, with a price source per line.
+- [ניהול מכרזים והשוואת הצעות](https://getladder.ai/he/tender-management/): Tender package, bidder questions, and bid leveling against the estimate, with a comparison report.
+- [איך אנחנו עובדים עם AI](https://getladder.ai/he/approach/): Hebrew version of how Ladder's quantity surveyors work with its AI agents.
+- [כתב כמויות לדוגמה באקסל](https://getladder.ai/he/sample/): Illustrative sample BOQ (residential building) with drawing, calculation and review result per row; Excel, PDF and a blank BOQ template.
+- [מדריכים](https://getladder.ai/he/guides/): What to send before a tender BOQ (interactive checklist), what a BOQ costs and how long it takes, and handling conflicts between drawings, specification and BOQ.
 
-## Services
+## Company
 
-- Cost estimates from design to bid: an estimate at each design stage, variance to budget, costed alternatives
-- Quantity takeoff and bill of quantities: quantities with sheet references; a bill of quantities ready for bidding, or a check and pricing of an existing one
-- Bid management: bid package, bidder questions, bids leveled line by line against the estimate, comparison report
-- Cost control: change orders priced and an updated forecast of final cost during construction
+- [Home (English)](https://getladder.ai/) · [Home (Hebrew)](https://getladder.ai/he/) · [Company and careers](https://getladder.ai/company/)
