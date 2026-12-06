@@ -59,7 +59,10 @@
       }).then(function (r) {
         if (!r.ok) throw new Error('bad status');
         if (box) { box.classList.add('sent'); var h = box.querySelector('.ok h3'); if (h) h.focus(); }
-        if (window.gtag) window.gtag('event', 'generate_lead', { form_id: form.id || 'form' });
+        if (window.gtag) {
+          var g = function (n) { var el = form.querySelector('[name="' + n + '"]'); return el ? el.value : ''; };
+          window.gtag('event', 'generate_lead', { form_id: form.id || 'form', need: g('need'), role: g('role'), project_type: g('project_type'), has_plans_link: g('plans_link') ? 'yes' : 'no', page_path: location.pathname });
+        }
       }).catch(function () {
         if (box) box.classList.add('failed');
       }).then(function () {

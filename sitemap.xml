@@ -8,9 +8,17 @@
   </url>
   <url>
     <loc>https://getladder.ai/he/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/" />
     <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/he/boq/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://getladder.ai/he/sample/</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://getladder.ai/company/</loc>

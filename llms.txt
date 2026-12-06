@@ -12,6 +12,8 @@
 
 - [Home (English)](https://getladder.ai/): services, how we work, team, FAQ, quote form
 - [Home (Hebrew)](https://getladder.ai/he/): כתבי כמויות, ניהול מכרזים ואומדני עלות
+- [Bill of quantities service (Hebrew)](https://getladder.ai/he/boq/): הכנת כתב כמויות למכרזי בנייה: what is delivered, scope by trade, who reviews, how fees and delivery dates are set
+- [Sample bill of quantities (Hebrew)](https://getladder.ai/he/sample/): כתב כמויות לדוגמה באקסל, illustrative residential building, each quantity with its drawing, calculation and review result (Excel and PDF)
 - [Why Ladder](https://getladder.ai/approach/): how cost professionals work with our AI agents
 - [Sample deliverable](https://getladder.ai/sample/): an illustrative US estimate excerpt and findings report (Excel and PDF)
 - [Company](https://getladder.ai/company/): team and careers
