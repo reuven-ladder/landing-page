@@ -10,7 +10,7 @@ s = p.read_text()
 s = re.sub(r'<header class="site-header">.*?</header>', lambda m: header("", "#start"), s, count=1, flags=re.S)
 s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda m: footer(""), s, count=1, flags=re.S)
 if "he-pages.css" not in s:
-    s = s.replace('<link rel="stylesheet" href="assets/world.css?v=21" />', '<link rel="stylesheet" href="assets/world.css?v=21" />\n  <link rel="stylesheet" href="assets/he-pages.css?v=3" />', 1)
+    s = s.replace('<link rel="stylesheet" href="assets/world.css?v=22" />', '<link rel="stylesheet" href="assets/world.css?v=22" />\n  <link rel="stylesheet" href="assets/he-pages.css?v=8" />', 1)
 for a, b in [('data-need="Takeoff &amp; bill of quantities"', 'data-need="Quantity takeoff / bill of quantities"'),
              ('data-need="Bid management"', 'data-need="Bid management and leveling"'),
              ('data-need="Cost estimate"', 'data-need="Design-stage cost estimate"')]:

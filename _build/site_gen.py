@@ -237,7 +237,7 @@ def page(p, title, desc, main, ld=(), og_title=None, scripts=("intake.js?v=2",),
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="{c['locale']}" />
   <meta property="og:url" content="{SITE}/{p}" />
-  <meta property="og:image" content="{SITE}/assets/og.png" />
+  <meta property="og:image" content="{SITE}/assets/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="32x32" href="{a('favicon-32.png')}" />
   <link rel="apple-touch-icon" sizes="180x180" href="{a('apple-touch-icon.png')}" />
@@ -245,8 +245,8 @@ def page(p, title, desc, main, ld=(), og_title=None, scripts=("intake.js?v=2",),
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{a('site.css?v=7')}" />
-  <link rel="stylesheet" href="{a('world.css?v=21')}" />{rtl}
-  <link rel="stylesheet" href="{a('he-pages.css?v=3')}" />
+  <link rel="stylesheet" href="{a('world.css?v=22')}" />{rtl}
+  <link rel="stylesheet" href="{a('he-pages.css?v=8')}" />
 {"  <script>document.documentElement.classList.add('js')</script>" if js_class else ""}{extra_head}
   <script type="application/ld+json">
 {json.dumps(graph, ensure_ascii=False, indent=1)}

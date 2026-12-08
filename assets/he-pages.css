@@ -350,3 +350,48 @@ table.hboq{width:100%;border-collapse:collapse;font-size:.88rem;min-width:760px}
 .js .boq tbody tr[data-ev]{cursor:pointer}
 .js .boq tbody tr[data-ev]:hover td{background:#f7f9fe}
 .js .boq tbody tr.on td{background:var(--blue-50)}
+
+
+/* ===== Homepage services: three open cards =====
+   Everything visible; the whole card links to the service page (stretched link).
+   Hover only adds emphasis (blue top line, border, arrow); nothing changes size. */
+.svks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.svk{position:relative;display:flex;flex-direction:column;padding:1.75rem 1.6rem 1.5rem;background:var(--card);border:1px solid var(--line-strong);border-radius:var(--r-lg);overflow:hidden;transition:border-color .25s var(--ease),box-shadow .25s var(--ease)}
+.svk::before{content:"";position:absolute;top:0;inset-inline:0;height:3px;background:var(--blue);transform:scaleX(0);transform-origin:var(--o,left);transition:transform .35s var(--ease)}
+[dir="rtl"] .svk::before{--o:right}
+.svk:hover,.svk:focus-within{border-color:rgba(63,99,213,.45);box-shadow:0 14px 34px -24px rgba(31,52,120,.45)}
+.svk:hover::before,.svk:focus-within::before{transform:scaleX(1)}
+.svk-who{margin:0 0 1rem;font:600 .6875rem/1.35 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+[dir="rtl"] .svk-who{font:600 .82rem/1.35 "Heebo",var(--sans);letter-spacing:0;text-transform:none}
+.svk-name{margin:0;font:700 1.45rem/1.15 var(--display);letter-spacing:-.025em;text-wrap:balance}
+[dir="rtl"] .svk-name{font-family:"Heebo",var(--display);letter-spacing:-.01em;line-height:1.2}
+.svk-a{color:var(--ink);text-decoration:none}
+.svk-a::after{content:"";position:absolute;inset:0;z-index:1}
+.svk-a:focus-visible{outline:none}
+.svk:has(.svk-a:focus-visible){outline:2px solid var(--blue);outline-offset:3px}
+.svk-ln{margin:.55rem 0 1.25rem;font-size:.95rem;color:var(--ink-2)}
+.svk .srv-inc{margin:0 0 1.25rem;flex:none;gap:.6rem;font-size:.9rem}
+.svk .svo{margin:auto 0 0}
+.svk-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line)}
+.svk-more{font-weight:600;font-size:.92rem;color:var(--blue-600)}
+.svk-more i{display:inline-block;font-style:normal;transition:transform .25s var(--ease)}
+.svk:hover .svk-more i{transform:translateX(4px)}
+[dir="rtl"] .svk:hover .svk-more i{transform:translateX(-4px)}
+.svk-x{position:relative;z-index:2;font-size:.85rem;color:var(--ink-2);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-strong)}
+.svk-x:hover{color:var(--blue-600);text-decoration-color:currentColor}
+/* output icons */
+.svo{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.7rem 1.4rem}
+.svo li{display:flex;align-items:center;gap:.6rem;font-size:.88rem;font-weight:600;color:var(--ink);max-width:22rem}
+.svo-ic{flex:none;width:24px;height:29px;overflow:visible}
+.svo-ic text{font:700 6.4px var(--mono);fill:#fff;letter-spacing:.02em}
+.svo-xlsx{color:var(--green)}
+.svo-pdf{color:var(--rfi)}
+@media (max-width:900px){
+  .svks{grid-template-columns:1fr;gap:.75rem}
+  .svk{padding:1.35rem 1.25rem 1.2rem}
+  .svk-name{font-size:1.3rem}
+  .svk-who{margin-bottom:.7rem}
+}
+@media (prefers-reduced-motion:reduce){.svk,.svk::before,.svk-more i{transition:none}}
+.svb-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+.svb-foot p{margin:0;color:var(--ink-2)}

@@ -26,7 +26,7 @@
   <meta property="og:locale:alternate" content="he_IL" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://getladder.ai/" />
-  <meta property="og:image" content="https://getladder.ai/assets/og.png" />
+  <meta property="og:image" content="https://getladder.ai/assets/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="alternate" hreflang="en" href="https://getladder.ai/" />
   <link rel="alternate" hreflang="he" href="https://getladder.ai/he/" />
@@ -37,8 +37,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/site.css?v=7" />
-  <link rel="stylesheet" href="assets/world.css?v=21" />
-  <link rel="stylesheet" href="assets/he-pages.css?v=3" />
+  <link rel="stylesheet" href="assets/world.css?v=22" />
+  <link rel="stylesheet" href="assets/he-pages.css?v=8" />
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" crossorigin />
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
   <script type="application/ld+json">
@@ -55,7 +55,7 @@
    "alternateName": "Ladder AI",
    "url": "https://getladder.ai/",
    "logo": "https://getladder.ai/assets/apple-touch-icon.png",
-   "image": "https://getladder.ai/assets/og.png",
+   "image": "https://getladder.ai/assets/og.jpg",
    "description": "Construction cost estimating firm serving the US and Israel: cost estimates from design to bid, quantity takeoffs, bills of quantities and bid management. AI tools read the documents; cost professionals review every estimate.",
    "email": "office@getladder.ai",
    "telephone": "+1-845-570-0597",
@@ -311,7 +311,7 @@
 <!-- Hero world: drawings become a priced estimate -->
 <div class="world" id="world" aria-hidden="true">
   <canvas></canvas>
-  <img class="fallback" src="assets/hero-art.svg" alt="" />
+  <picture><source media="(max-aspect-ratio:1/1)" srcset="assets/hero-m.webp" /><img class="fallback" src="assets/hero.webp" alt="" fetchpriority="high" /></picture>
   <div class="grain"></div>
   <div class="ov" id="ov">
     <div class="tag3" data-at="A.roof" data-dy="1.2" data-show="meas"><i>1</i><div><b>TPO roofing <em>18,400 SF</em></b><small>↗ A-501 · Spec 07 54 23</small></div></div>
@@ -383,51 +383,33 @@
         </div>
         <p class="sec-sub">Order a single service or combine several, as the project needs.</p>
       </div>
-      <div class="srv">
-        <article class="srv-c">
-          <span class="srv-stage">For owners, project managers and contractors</span>
-          <h3>Quantity takeoff &amp; bill of quantities for bidding</h3>
-          <p class="srv-who">Quantities measured from your drawings, and a bill of quantities ready to go out to bid.</p>
-          <ul class="srv-inc">
-            <li>Takeoff from the drawings and specifications, or a check of an existing bill of quantities</li>
-            <li>Work items with description, unit and quantity, by CSI division</li>
-            <li>Quantity calculations with sheet references</li>
-            <li>Excel file ready for bidders to price</li>
-            <li>Bill of quantities priced from the agreed pricing sources</li>
-            <li class="srv-more"><a class="link-arrow" href="quantity-takeoff/">What’s in our takeoff →</a></li>
-            <li class="srv-more"><a class="link-arrow" href="estimate-review/">Have an estimate? Get it reviewed →</a></li>
-          </ul>
-          <a class="btn btn-outline" href="#start" data-need="Quantity takeoff / bill of quantities">Get a quote for a takeoff &amp; BOQ</a>
+      <div class="svks">
+        <article class="svk">
+          <p class="svk-who">For owners, project managers and contractors</p>
+          <h3 class="svk-name"><a class="svk-a" href="quantity-takeoff/">Quantity takeoff & bill of quantities</a></h3>
+          <p class="svk-ln">A bill of quantities ready to go out to bid.</p>
+          <ul class="srv-inc"><li>Takeoff from the drawings and specs, or a check of an existing one</li><li>Line items by CSI division: description, unit and quantity</li><li>The calculation and sheet reference behind every quantity</li></ul>
+          <ul class="svo" aria-label="You get"><li><svg class="svo-ic svo-xlsx" viewBox="0 0 28 34" aria-hidden="true"><path d="M3 1h15l7 7v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M18 1v7h7" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="-1" y="17" width="24" height="10" rx="2" fill="currentColor"/><text x="11" y="24.6" text-anchor="middle">XLSX</text></svg><span>Excel BOQ, ready for bidders to price</span></li></ul>
+          <div class="svk-foot"><span class="svk-more" aria-hidden="true">Service details <i>→</i></span><a class="svk-x" href="estimate-review/">Have an estimate? Get it reviewed</a></div>
         </article>
-        <article class="srv-c">
-          <span class="srv-stage">For owners, developers and project managers</span>
-          <h3>Bid management</h3>
-          <p class="srv-who">We run the bid, from the bid package to comparing contractor bids.</p>
-          <ul class="srv-inc">
-            <li>Bid package assembled: drawings, specifications and bill of quantities</li>
-            <li>Bidder questions answered with the design team</li>
-            <li>Bids leveled line by line and against the estimate</li>
-            <li>Gaps, exclusions and outlier prices flagged</li>
-            <li>Bid comparison report with a recommendation</li>
-            <li class="srv-more"><a class="link-arrow" href="bid-management/">How we level bids →</a></li>
-          </ul>
-          <a class="btn btn-outline" href="#start" data-need="Bid management and leveling">Get a quote for bid management</a>
+        <article class="svk">
+          <p class="svk-who">For owners, developers and project managers</p>
+          <h3 class="svk-name"><a class="svk-a" href="bid-management/">Bid management and leveling</a></h3>
+          <p class="svk-ln">From the bid package to a recommended contractor.</p>
+          <ul class="srv-inc"><li>Bid package assembled and bidder questions answered</li><li>Bids leveled line by line and against the estimate</li><li>Gaps, exclusions and outlier prices flagged</li></ul>
+          <ul class="svo" aria-label="You get"><li><svg class="svo-ic svo-xlsx" viewBox="0 0 28 34" aria-hidden="true"><path d="M3 1h15l7 7v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M18 1v7h7" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="-1" y="17" width="24" height="10" rx="2" fill="currentColor"/><text x="11" y="24.6" text-anchor="middle">XLSX</text></svg><span>Bid leveling</span></li><li><svg class="svo-ic svo-pdf" viewBox="0 0 28 34" aria-hidden="true"><path d="M3 1h15l7 7v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M18 1v7h7" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="-1" y="17" width="24" height="10" rx="2" fill="currentColor"/><text x="11" y="24.6" text-anchor="middle">PDF</text></svg><span>Report with a recommendation</span></li></ul>
+          <div class="svk-foot"><span class="svk-more" aria-hidden="true">Service details <i>→</i></span></div>
         </article>
-        <article class="srv-c">
-          <span class="srv-stage">For owners, design teams and project managers</span>
-          <h3>Cost estimates from design to bid</h3>
-          <p class="srv-who">A cost estimate at each design stage, from concept to bid, to set the budget and check the design against it.</p>
-          <ul class="srv-inc">
-            <li>Early or detailed estimate in Excel, matched to the design stage</li>
-            <li>Costs by CSI MasterFormat or UniFormat</li>
-            <li>Variance to budget and costed alternatives</li>
-            <li>Basis of estimate: quantities, rates and assumptions</li>
-            <li class="srv-more"><a class="link-arrow" href="cost-estimates/">Estimates by design stage →</a></li>
-          </ul>
-          <a class="btn btn-outline" href="#start" data-need="Design-stage cost estimate">Get a quote for an estimate</a>
+        <article class="svk">
+          <p class="svk-who">For owners, design teams and project managers</p>
+          <h3 class="svk-name"><a class="svk-a" href="cost-estimates/">Cost estimates from design to bid</a></h3>
+          <p class="svk-ln">What the project will cost, at every design stage.</p>
+          <ul class="srv-inc"><li>Early or detailed estimate, matched to the design stage</li><li>Costs by division or system, against the budget</li><li>Basis of estimate: quantities, rates and assumptions</li></ul>
+          <ul class="svo" aria-label="You get"><li><svg class="svo-ic svo-xlsx" viewBox="0 0 28 34" aria-hidden="true"><path d="M3 1h15l7 7v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M18 1v7h7" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="-1" y="17" width="24" height="10" rx="2" fill="currentColor"/><text x="11" y="24.6" text-anchor="middle">XLSX</text></svg><span>Estimate by division, against budget</span></li></ul>
+          <div class="svk-foot"><span class="svk-more" aria-hidden="true">Service details <i>→</i></span></div>
         </article>
       </div>
-
+      <div class="svb-foot"><p>Not sure which one you need? Send what you have and we’ll tell you.</p><a class="btn btn-dark" href="#start">Send your drawings</a></div>
       <div class="sample-band" id="sample">
         <div>
           <h3>Sample estimate <small class="sb-tag">US project</small></h3>

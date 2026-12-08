@@ -26,7 +26,7 @@
   <meta property="og:locale" content="he_IL" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:url" content="https://getladder.ai/he/" />
-  <meta property="og:image" content="https://getladder.ai/assets/og.png" />
+  <meta property="og:image" content="https://getladder.ai/assets/og-he.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="alternate" hreflang="en" href="https://getladder.ai/" />
   <link rel="alternate" hreflang="he" href="https://getladder.ai/he/" />
@@ -37,9 +37,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=Heebo:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/site.css?v=7" />
-  <link rel="stylesheet" href="../assets/world.css?v=21" />
+  <link rel="stylesheet" href="../assets/world.css?v=22" />
   <link rel="stylesheet" href="../assets/rtl.css?v=8" />
-  <link rel="stylesheet" href="../assets/he-pages.css?v=3" />
+  <link rel="stylesheet" href="../assets/he-pages.css?v=8" />
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" crossorigin />
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
   <script type="application/ld+json">
@@ -56,7 +56,7 @@
    "alternateName": "Ladder AI",
    "url": "https://getladder.ai/",
    "logo": "https://getladder.ai/assets/apple-touch-icon.png",
-   "image": "https://getladder.ai/assets/og.png",
+   "image": "https://getladder.ai/assets/og-he.jpg",
    "description": "משרד כמאות ואומדני עלות לבנייה: הכנה ובדיקה של כתבי כמויות למכרז, אומדני עלות מתכנון ועד מכרז, וניהול מכרזים והשוואת הצעות. הכמאים אחראים לכל תוצר; כלי מדידה שפיתח המשרד מאיצים את העבודה.",
    "email": "office@getladder.ai",
    "telephone": "+972-52-473-2842",
@@ -312,7 +312,7 @@
 <!-- Hero world: drawings become a priced estimate (illustrative) -->
 <div class="world" id="world" aria-hidden="true">
   <canvas></canvas>
-  <img class="fallback" src="../assets/hero-art.svg" alt="" />
+  <picture><source media="(max-aspect-ratio:1/1)" srcset="../assets/hero-he-m.webp" /><img class="fallback" src="../assets/hero-he.webp" alt="" fetchpriority="high" /></picture>
   <div class="grain"></div>
   <div class="ov" id="ov">
     <div class="tag3" data-at="A.roof" data-dy="1.2" data-show="meas"><i>1</i><div><b>איטום גג <em>1,710 מ״ר</em></b><small>↗ A-501 · מפרט, פרק 05</small></div></div>
@@ -355,51 +355,33 @@
         </div>
         <p class="sec-sub">אפשר להזמין שירות נקודתי או לשלב כמה שירותים, בהתאם לצורכי הפרויקט.</p>
       </div>
-      <div class="srv">
-        <article class="srv-c">
-          <span class="srv-stage">ליזמים, למנהלי פרויקטים ולקבלנים</span>
-          <h3>חישוב כמויות והכנת כתב כמויות למכרז</h3>
-          <p class="srv-who">חישוב כמויות מהתוכניות וכתב כמויות מוכן ליציאה למכרז ולקבלת הצעות.</p>
-          <ul class="srv-inc">
-            <li>חישוב כמויות מהתוכניות והמפרטים, או בדיקת כתב כמויות קיים.</li>
-            <li>סעיפי עבודה עם תיאור, יחידת מידה וכמות, בחלוקה לפרקים.</li>
-            <li>פירוט חישובי הכמויות והפניות לתוכניות.</li>
-            <li>קובץ Excel מוכן לקבלת הצעות מחיר.</li>
-            <li>תמחור כתב הכמויות לפי מחירון דקל, בינארית או מקורות תמחור אחרים שסוכמו.</li>
-            <li class="srv-more"><a class="link-arrow" href="boq/">מה כולל כתב הכמויות שלנו ←</a></li>
-            <li class="srv-more"><a class="link-arrow" href="boq-review/">יש לכם כתב? בדיקת כתב כמויות ←</a></li>
-          </ul>
-          <a class="btn btn-outline" href="#start" data-need="כתב כמויות ללא מחירים">להצעת מחיר לחישוב כמויות וכתב כמויות</a>
+      <div class="svks">
+        <article class="svk">
+          <p class="svk-who">ליזמים, למנהלי פרויקטים ולקבלנים</p>
+          <h3 class="svk-name"><a class="svk-a" href="boq/">חישוב כמויות והכנת כתב כמויות למכרז</a></h3>
+          <p class="svk-ln">כתב כמויות מוכן ליציאה למכרז ולקבלת הצעות.</p>
+          <ul class="srv-inc"><li>חישוב כמויות מהתוכניות והמפרטים, או בדיקת כתב קיים.</li><li>סעיפים לפי פרקי המפרט הכללי: תיאור, יחידה וכמות.</li><li>לכל כמות: החישוב וההפניה לתוכנית.</li></ul>
+          <ul class="svo" aria-label="מקבלים"><li><svg class="svo-ic svo-xlsx" viewBox="0 0 28 34" aria-hidden="true"><path d="M3 1h15l7 7v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M18 1v7h7" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="-1" y="17" width="24" height="10" rx="2" fill="currentColor"/><text x="11" y="24.6" text-anchor="middle">XLSX</text></svg><span>כתב כמויות באקסל, מוכן לתמחור</span></li></ul>
+          <div class="svk-foot"><span class="svk-more" aria-hidden="true">לעמוד השירות <i>←</i></span><a class="svk-x" href="boq-review/">יש לכם כתב? בדיקת כתב כמויות</a></div>
         </article>
-        <article class="srv-c">
-          <span class="srv-stage">ליזמים, למזמיני עבודה ולמנהלי פרויקטים</span>
-          <h3>ניהול מכרזים</h3>
-          <p class="srv-who">ליווי המכרז, מריכוז מסמכי המכרז ועד השוואת ההצעות.</p>
-          <ul class="srv-inc">
-            <li>ריכוז מסמכי המכרז: תוכניות, מפרטים וכתב כמויות.</li>
-            <li>מענה לשאלות הבהרה של המציעים, בתיאום עם צוות התכנון.</li>
-            <li>השוואת הצעות הקבלנים, סעיף מול סעיף ומול האומדן.</li>
-            <li>סימון חוסרים, הסתייגויות ומחירים חריגים.</li>
-            <li>דוח השוואה עם המלצה.</li>
-            <li class="srv-more"><a class="link-arrow" href="tender-management/">איך משווים הצעות ←</a></li>
-          </ul>
-          <a class="btn btn-outline" href="#start" data-need="ניהול מכרז">להצעת מחיר לניהול מכרז</a>
+        <article class="svk">
+          <p class="svk-who">ליזמים, למזמיני עבודה ולמנהלי פרויקטים</p>
+          <h3 class="svk-name"><a class="svk-a" href="tender-management/">ניהול מכרזים והשוואת הצעות</a></h3>
+          <p class="svk-ln">מריכוז מסמכי המכרז ועד המלצה על קבלן.</p>
+          <ul class="srv-inc"><li>ריכוז מסמכי המכרז ומענה לשאלות הבהרה.</li><li>השוואת ההצעות סעיף מול סעיף ומול האומדן.</li><li>סימון חוסרים, הסתייגויות ומחירים חריגים.</li></ul>
+          <ul class="svo" aria-label="מקבלים"><li><svg class="svo-ic svo-xlsx" viewBox="0 0 28 34" aria-hidden="true"><path d="M3 1h15l7 7v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M18 1v7h7" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="-1" y="17" width="24" height="10" rx="2" fill="currentColor"/><text x="11" y="24.6" text-anchor="middle">XLSX</text></svg><span>השוואת הצעות</span></li><li><svg class="svo-ic svo-pdf" viewBox="0 0 28 34" aria-hidden="true"><path d="M3 1h15l7 7v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M18 1v7h7" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="-1" y="17" width="24" height="10" rx="2" fill="currentColor"/><text x="11" y="24.6" text-anchor="middle">PDF</text></svg><span>דוח עם המלצה</span></li></ul>
+          <div class="svk-foot"><span class="svk-more" aria-hidden="true">לעמוד השירות <i>←</i></span></div>
         </article>
-        <article class="srv-c">
-          <span class="srv-stage">ליזמים, למזמיני עבודה ולמנהלי פרויקטים</span>
-          <h3>אומדני עלויות מתכנון ועד מכרז</h3>
-          <p class="srv-who">אומדן עלות בכל שלב תכנון, מהייזום ועד המכרז, לקביעת תקציב ובדיקת התכנון מולו.</p>
-          <ul class="srv-inc">
-            <li>אומדן ראשוני או מפורט ב-Excel, לפי שלב התכנון.</li>
-            <li>חלוקת העלות לפי פרקים או מערכות.</li>
-            <li>השוואה לתקציב ובדיקת חלופות שסוכמו.</li>
-            <li>פירוט הנחות האומדן ובסיס התמחור.</li>
-            <li class="srv-more"><a class="link-arrow" href="cost-estimates/">אומדן לפי שלב תכנון ←</a></li>
-          </ul>
-          <a class="btn btn-outline" href="#start" data-need="אומדן בשלב תכנון">להצעת מחיר לאומדן</a>
+        <article class="svk">
+          <p class="svk-who">ליזמים, למזמיני עבודה ולמנהלי פרויקטים</p>
+          <h3 class="svk-name"><a class="svk-a" href="cost-estimates/">אומדני עלויות מתכנון ועד מכרז</a></h3>
+          <p class="svk-ln">כמה הפרויקט יעלה, בכל שלב תכנון.</p>
+          <ul class="srv-inc"><li>אומדן ראשוני או מפורט, לפי שלב התכנון.</li><li>חלוקה לפי פרקים או מערכות, מול התקציב.</li><li>הנחות האומדן ובסיס התמחור, בכתב.</li></ul>
+          <ul class="svo" aria-label="מקבלים"><li><svg class="svo-ic svo-xlsx" viewBox="0 0 28 34" aria-hidden="true"><path d="M3 1h15l7 7v23a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="currentColor" stroke-width="1.5"/><path d="M18 1v7h7" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="-1" y="17" width="24" height="10" rx="2" fill="currentColor"/><text x="11" y="24.6" text-anchor="middle">XLSX</text></svg><span>אומדן לפי פרקים, מול התקציב</span></li></ul>
+          <div class="svk-foot"><span class="svk-more" aria-hidden="true">לעמוד השירות <i>←</i></span></div>
         </article>
       </div>
-
+      <div class="svb-foot"><p>לא בטוחים מה אתם צריכים? שלחו את מה שיש, ונגיד לכם.</p><a class="btn btn-dark" href="#start">לשליחת תוכניות</a></div>
       <div class="sample-band" id="sample">
         <div>
           <h3>כתב כמויות לדוגמה <small class="sb-tag">בניין מגורים</small></h3>
