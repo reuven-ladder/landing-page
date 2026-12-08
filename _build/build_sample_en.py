@@ -68,7 +68,7 @@ EV = {
     "08 71 00": ("r2", hardware, "146 EA", "sets 1–9 per A-601 hardware schedule\n38 + 52 + 18 + 12 + 26 = 146 doors\ncross-check: door count on plans = 146",
                  "ok", "Reviewed", "Door count on the plans matches the hardware schedule. Set 4 closer question tracked separately (RFI #9).", ""),
     "08 44 13": ("r3", curtain, "6,900 SF", "north elevation 260 ft × 14.0 ft   3,640 SF\neast elevation  233 ft × 14.0 ft   3,262 SF\ntotal (head assumed 14'-0\")       6,902 SF",
-                 "ask", "Open · RFI #7", "Level 3 head height isn’t dimensioned on A-301. Area carried at 14'-0\"; the price range holds until the RFI is answered.", ""),
+                 "ask", "Open · RFI #7", "Level 3 head height isn’t dimensioned on A-301. Area carried at 14'-0\"; the line is repriced when the RFI is answered.", ""),
     "23 74 13": ("r4", rtu, "4 EA", "RTU-1, -2, -4 per M-401 schedule\nRTU-3 resized 20 → 25 ton (Add. 3, item 12)\n4 units, priced at addendum sizes",
                  "chg", "Updated for Addendum 3", "Addie (addenda agent) flagged the resize; RTU-3 repriced at 25 ton from two supplier quotes.", ""),
     "02 41 19": ("r5", demo, "25,600 SF", "affected floor area (D-101) 25,600 SF\ncarried as an allowance per SF\nuntil the existing-conditions survey",

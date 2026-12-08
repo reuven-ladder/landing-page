@@ -51,7 +51,7 @@ def link(frm, to):
 L = {
     "he": dict(dir="rtl", home="he/", nav=[("he/boq/", "כתב כמויות"), ("he/#services", "שירותים"), ("he/sample/", "דוגמה"), ("he/approach/", "איך אנחנו עובדים"), ("he/guides/", "מדריכים"), ("he/#about", "אודות")],
                cta="לקבלת הצעת מחיר", menu="תפריט", main="ראשי", lang_label="שפה", home_label="Ladder דף הבית",
-               foot_brand="משרד כמאות עם AI משלו: כתבי כמויות, אומדני עלות וניהול מכרזים לבנייה.", phone=("+972524732842", "+972-52-473-2842"),
+               loc="ישראל · ארה״ב", foot_brand="משרד כמאות עם AI משלו: כתבי כמויות, אומדני עלות וניהול מכרזים לבנייה.", phone=("+972524732842", "+972-52-473-2842"),
                foot=[("שירותים", [("he/boq/", "הכנת כתב כמויות"), ("he/boq-review/", "בדיקת כתב כמויות"), ("he/cost-estimates/", "אומדני עלות"), ("he/tender-management/", "ניהול מכרזים והשוואת הצעות")]),
                      ("מדריכים", [("he/guides/tender-boq-checklist/", "מה צריך להעביר להכנת כתב כמויות"), ("he/guides/boq-cost-and-timing/", "כמה עולה כתב כמויות"), ("he/guides/plan-spec-boq-conflicts/", "תוכנית, מפרט וכתב כמויות לא תואמים"), ("he/sample/", "כתב כמויות לדוגמה באקסל")]),
                      ("Ladder", [("he/approach/", "איך אנחנו עובדים עם AI"), ("he/#about", "אודות"), ("he/#faq", "שאלות נפוצות"), ("he/company/#careers", "קריירה"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
@@ -61,7 +61,7 @@ L = {
                faq_title='שאלות <span class="accent">נפוצות</span>'),
     "en": dict(dir="ltr", home="", nav=[("quantity-takeoff/", "Takeoff & BOQ"), ("#services", "Services"), ("sample/", "Sample"), ("approach/", "How we work"), ("guides/", "Guides"), ("#about", "About")],
                cta="Get a quote", menu="Menu", main="Main", lang_label="Language", home_label="Ladder home",
-               foot_brand="A cost estimating firm with its own AI: quantity takeoffs, estimates and bid management.", phone=("+18455700597", "+1 (845) 570-0597"),
+               loc="United States · Israel", foot_brand="A cost estimating firm with its own AI: quantity takeoffs, estimates and bid management.", phone=("+18455700597", "+1 (845) 570-0597"),
                foot=[("Services", [("quantity-takeoff/", "Quantity takeoff & BOQ"), ("estimate-review/", "Estimate & takeoff review"), ("cost-estimates/", "Cost estimates"), ("bid-management/", "Bid management & leveling")]),
                      ("Guides", [("guides/bid-set-checklist/", "What to send for a takeoff"), ("guides/estimate-cost-and-timing/", "What an estimate costs"), ("guides/drawing-spec-conflicts/", "When drawings and specs disagree"), ("sample/", "Sample estimate")]),
                      ("Ladder", [("approach/", "How we work with AI"), ("#about", "About"), ("faq/", "FAQ"), ("company/#careers", "Careers"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
@@ -124,6 +124,7 @@ def footer(p):
       <div class="foot-brand">
         <a class="brand" href="{link(p, c['home'])}" dir="ltr">Ladder<span class="accent">.</span></a>
         <p>{c['foot_brand']}</p>
+        <p>{c['loc']}</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:{tel}" dir="ltr">{tel_txt}</a></p>
       </div>
       {cols}
