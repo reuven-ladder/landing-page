@@ -395,3 +395,4 @@ table.hboq{width:100%;border-collapse:collapse;font-size:.88rem;min-width:760px}
 @media (prefers-reduced-motion:reduce){.svk,.svk::before,.svk-more i{transition:none}}
 .svb-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
 .svb-foot p{margin:0;color:var(--ink-2)}
+.svo-app{color:var(--blue);width:30px;height:25px}
