@@ -41,7 +41,7 @@ main += sec("deliverable", "What you get", 'A takeoff you can check <span class=
         <div><span class="k">03 · Gaps</span><h3>Draft RFIs and assumptions</h3><p>Conflicts and missing information between drawings and specs, written as RFIs, and the assumption each open line was measured on.</p></div>
         <div><span class="k">04 · Optional</span><h3>Pricing</h3><p>Unit rates from our cost database, supplier quotes or your rates, with the source noted on each line.</p></div>
       </div>''', tint=True)
-main += sec("scope", "What’s included", 'Which trades <span class="accent">go in.</span>', "Actual scope is set in the proposal, based on the drawings we receive. This is how we work by default.", '''      <div class="mx-wrap"><table class="mx">
+main += sec("scope", "What’s included", 'Which trades <span class="accent">go in.</span>', "These are our defaults. The proposal sets the final scope from the drawings we receive.", '''      <div class="mx-wrap"><table class="mx">
         <thead><tr><th scope="col">Trade</th><th scope="col">Status</th><th scope="col">Notes</th></tr></thead>
         <tbody>
           <tr><th scope="row">Demolition and existing conditions</th><td><span class="st in">Included</span></td><td>From demolition plans. <small>No site survey.</small></td></tr>
@@ -98,7 +98,7 @@ main += sec("checks", "What we check", 'Four checks, <span class="accent">on eve
         <div><span class="k">03</span><h3>Consistency</h3><p>Description, unit and spec reference of each line against what’s drawn and what Division 01 requires.</p></div>
         <div><span class="k">04</span><h3>Pricing</h3><p>If the estimate is priced: rates out of range for the scope, and allowances that should be measured.</p></div>
       </div>''', tint=True)
-main += sec("findings", "What a finding looks like", 'What it said, <span class="accent">what we found, and where.</span>', "Three example findings, to show the format. In the real report each finding links to its sheet and spec section.", f'''      <div class="diff">
+main += sec("findings", "What a finding looks like", 'What it said, <span class="accent">what we found, and where.</span>', "Three examples. In a real report, each finding links to its sheet and spec section.", f'''      <div class="diff">
 {diff("09 29 00", "Gypsum board partitions", "42,600 SF", "47,900 SF", "Level 3 corridor walls were left out of the measurement.", "A-103 · A-104", "Corrected", "ok")}
 {diff("—", "Overflow roof drains", "No line", "New line in 22 14 26", "Spec and plumbing roof plan call for overflow drains at every primary drain. The estimate has none.", "P-501 · Spec 22 14 26", "Line added", "ok")}
 {diff("08 71 00", "Door hardware · set 4", "No closers", "Pending answer", "Spec includes a closer in set 4; the door schedule leaves it out.", "Spec 08 71 00 · A-601", "RFI", "q")}
@@ -118,7 +118,7 @@ page(P, "Construction estimate and takeoff review | Ladder",
 P = "cost-estimates/"
 CR = [("", "Ladder"), (P, "Cost estimates")]
 FAQ = [
-    ("How accurate is an early-stage estimate?", "It depends on how much of the project is defined. So every estimate lists what was measured from drawings, what was carried as a parameter, and which decisions are still open, so you can see what could move the number."),
+    ("How accurate is an early-stage estimate?", "It depends on how much of the project is defined. Every estimate lists what was measured from drawings, what was carried as a parameter and which decisions are still open, and those open decisions are what could move the number."),
     ("What pricing do you use?", "Sources agreed for the project: our cost database, regional cost data, supplier and sub quotes, or your historicals. The source is noted on each line."),
     ("Can you follow AACE estimate classes?", "Yes, when you ask for it. We state the class, the design maturity it reflects and the basis of estimate."),
     ("Can you update the estimate as design develops?", "Yes. An update builds on the last one: what changed in the design, what it does to cost, and where the design is over budget."),
@@ -131,7 +131,7 @@ stage = lambda i, title, base, get, open_: f'''        <div class="stg" id="stg-
         </div>'''
 tabs = [("Concept", "A budget from day one"), ("Schematic design", "First check against the budget"), ("DD and CDs", "Detailed estimate before bid"), ("Revision", "Update after a design change")]
 main = hero(P, CR, 'Construction cost estimates, <span class="accent">at every design stage.</span>',
-            "An estimate that fits what’s on the table: a program and areas at concept, schematic drawings, or construction documents. At every stage you get costs by division or system, a comparison with budget and written assumptions, so you can see what could move the number as design develops.",
+            "We estimate from whatever exists: a program and areas at concept, schematic drawings, or construction documents. At every stage you get costs by division or system, a comparison with the budget, and written assumptions that show what could still change as design develops.",
             '<a class="btn btn-dark btn-lg" href="#start" data-need="Design-stage cost estimate">Get a quote for an estimate <span class="arr">→</span></a><a class="btn btn-outline btn-lg" href="#stages">What each stage includes</a>',
             ["CSI MasterFormat or UniFormat", "Variance to budget", "Price source on every line"])
 main += sec("stages", "By stage", 'What the estimate knows <span class="accent">at each stage.</span>', "Pick a design stage.", f'''      <div class="stg-tabs" role="tablist" aria-label="Design stage">
@@ -143,7 +143,7 @@ main += sec("stages", "By stage", 'What the estimate knows <span class="accent">
 {stage(3, tabs[3][1], ["The previous estimate", "The revised drawings"], ["What changed in design and quantities", "Cost impact by division", "Where design is over budget, with options to get back"], ["Changes not yet drawn"])}''')
 main += sec("inside", "In every estimate", 'A number you can <span class="accent">explain.</span>', "", '''      <div class="cols">
         <div><span class="k">01</span><h3>Costs by division</h3><p>UniFormat systems early, CSI MasterFormat divisions once there are construction documents.</p></div>
-        <div><span class="k">02</span><h3>Measured and parametric</h3><p>Measured quantities where drawn, marked parameters where not. You see what was measured and what was assumed.</p></div>
+        <div><span class="k">02</span><h3>Measured and parametric</h3><p>Measured quantities where drawn and marked parameters where not, so you can tell measured lines from assumed ones.</p></div>
         <div><span class="k">03</span><h3>Price source</h3><p>Cost database, regional data, quotes or your historicals, noted on every line.</p></div>
         <div><span class="k">04</span><h3>Budget and options</h3><p>Variance to budget, and costed alternatives where design is over it.</p></div>
       </div>''', tint=True)
@@ -199,7 +199,7 @@ main += sec("process", "What’s included", 'From bid package <span class="accen
       </ol>''')
 main += why_block(P, tint=True)
 main += sec("more", "", 'Keep <span class="accent">reading</span>', "", related(P, [
-    ("quantity-takeoff/", "Service", "Bill of quantities for bidding", "A common bill of quantities is what makes bids comparable."),
+    ("quantity-takeoff/", "Service", "Bill of quantities for bidding", "Bids compare cleanly when every bidder prices the same bill of quantities."),
     ("cost-estimates/", "Service", "Estimate before bid", "The basis every bid is checked against."),
     ("guides/bid-leveling/", "Worked example", "Why bids come in 30% apart", "Four bids on one package, and how leveling changed who was low.")]))
 main += faq_html(FAQ, 'Questions about <span class="accent">bid management</span>', lang=EN)

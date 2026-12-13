@@ -318,7 +318,7 @@ WHY = {
         ("כמאי אחראי", "כמאי/ת מוביל/ה כל פרויקט, מכריע/ה, בודק/ת לפני המסירה, ושמו/ה מופיע בהצעה."),
         ("מהר יותר, לא רזה יותר", "המדידה מהירה, אז הזמן הולך לבדיקה, לשאלות ההבהרה ולתמחור."),
     ], "he/approach/", "איך אנחנו עובדים עם AI"),
-    "en": ("Why Ladder", 'An estimating firm <span class="accent">with its own AI.</span>', "Our AI does what no one has time for in bid week. Our cost professionals do what software can’t.", [
+    "en": ("Why Ladder", 'An estimating firm <span class="accent">with its own AI.</span>', "Our AI reads and measures the whole set, which no one has time for in bid week. Our cost professionals make the judgment calls software can’t.", [
         ("Every sheet read", "Our AI agents read every drawing, spec section and addendum, and keep a list of what was read, used or set aside, and why."),
         ("Every quantity sourced", "Each line points to its sheet, revision and calculation. Check us without asking."),
         ("A professional owns it", "A cost professional leads each project, makes the calls, reviews before delivery, and is named in your proposal."),
