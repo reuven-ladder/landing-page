@@ -61,7 +61,7 @@ L = {
                faq_title='שאלות <span class="accent">נפוצות</span>'),
     "en": dict(dir="ltr", home="", nav=[("quantity-takeoff/", "Takeoff & BOQ"), ("#services", "Services"), ("sample/", "Sample"), ("approach/", "How we work"), ("guides/", "Guides"), ("#about", "About")],
                cta="Get a quote", menu="Menu", main="Main", lang_label="Language", home_label="Ladder home",
-               loc="United States · Israel", foot_brand="A cost estimating firm with its own AI: quantity takeoffs, estimates and bid management.", phone=("+18455700597", "+1 (845) 570-0597"),
+               loc="United States · Israel", foot_brand="Preconstruction cost services, from design to bid.", phone=("+18455700597", "+1 (845) 570-0597"),
                foot=[("Services", [("quantity-takeoff/", "Quantity takeoff & BOQ"), ("estimate-review/", "Estimate & takeoff review"), ("cost-estimates/", "Cost estimates"), ("bid-management/", "Bid management & leveling")]),
                      ("Guides", [("guides/drawing-spec-conflicts/", "When drawings and specs disagree"), ("guides/bid-leveling/", "Why bids come in 30% apart"), ("guides/estimate-cost-and-timing/", "What an estimate costs"), ("sample/", "Sample estimate")]),
                      ("Ladder", [("approach/", "How we work with AI"), ("#about", "About"), ("faq/", "FAQ"), ("company/#careers", "Careers"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
