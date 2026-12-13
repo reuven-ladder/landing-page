@@ -16,19 +16,19 @@
     gtag('js', new Date());
     gtag('config', GA_ID);
   </script>
-  <title>הכנת כתב כמויות למכרז ואומדן בנייה | Ladder</title>
-  <meta name="description" content="הכנת כתב כמויות למכרזי בנייה מתוכניות ומפרטים: קובץ Excel לפי פרקי המפרט הכללי, הפניה לתוכנית לכל כמות, בדיקת כמאי לפני המסירה ותמחור לפי בחירה. שלחו תוכניות וקבלו הצעה עם היקף, שכר טרחה ומועד מסירה." />
+  <title>הכנת כתב כמויות למכרזי בנייה | Ladder</title>
+  <meta name="description" content="הכנת כתב כמויות למכרז: אקסל לפי פרקי המפרט הכללי, הפניה למקור וחישוב לכל כמות, שאלות הבהרה ותמחור לפי בחירה. כל תוצר עובר בדיקה של כמאי לפני המסירה." />
   <meta name="theme-color" content="#fafaf7" />
   <link rel="canonical" href="https://getladder.ai/he/boq/" />
   <link rel="alternate" hreflang="en" href="https://getladder.ai/quantity-takeoff/" />
   <link rel="alternate" hreflang="he" href="https://getladder.ai/he/boq/" />
   <link rel="alternate" hreflang="x-default" href="https://getladder.ai/quantity-takeoff/" />
   <meta property="og:title" content="הכנת כתב כמויות למכרזי בנייה | Ladder" />
-  <meta property="og:description" content="כתב כמויות באקסל לפי פרקי המפרט הכללי, עם הפניה לתוכנית לכל כמות ובדיקת כמאי לפני המסירה." />
+  <meta property="og:description" content="הכנת כתב כמויות למכרז: אקסל לפי פרקי המפרט הכללי, הפניה למקור וחישוב לכל כמות, שאלות הבהרה ותמחור לפי בחירה. כל תוצר עובר בדיקה של כמאי לפני המסירה." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:url" content="https://getladder.ai/he/boq/" />
-  <meta property="og:image" content="https://getladder.ai/assets/og-he.jpg" />
+  <meta property="og:image" content="https://getladder.ai/assets/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png" />
@@ -39,6 +39,7 @@
   <link rel="stylesheet" href="../../assets/world.css?v=23" />
   <link rel="stylesheet" href="../../assets/rtl.css?v=8" />
   <link rel="stylesheet" href="../../assets/he-pages.css?v=13" />
+
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -46,9 +47,9 @@
   {
    "@type": "Service",
    "@id": "https://getladder.ai/he/boq/#service",
-   "name": "הכנת כתב כמויות למכרזי בנייה",
-   "serviceType": "הכנת כתב כמויות (BOQ) וחישוב כמויות",
-   "description": "כתב כמויות באקסל לפי פרקי המפרט הכללי, מתוכניות ומפרטים של הפרויקט, עם הפניה לתוכנית לכל כמות, שאלות הבהרה, בדיקת כמאי לפני המסירה ותמחור לפי בחירה.",
+   "name": "הכנת כתב כמויות",
+   "serviceType": "כתב כמויות",
+   "description": "כתב כמויות לפי פרקי המפרט הכללי עם מקור לכל כמות, שאלות הבהרה ותמחור לפי בחירה.",
    "provider": {
     "@id": "https://getladder.ai/#org"
    },
@@ -93,10 +94,10 @@
     },
     {
      "@type": "Question",
-     "name": "באיזה פורמט מקבלים את כתב הכמויות?",
+     "name": "מה עושים עם סתירות בין התוכניות למפרט?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "קובץ Excel בחלוקה לפרקי המפרט הכללי, עם מספור סעיפים, תיאור, יחידה וכמות, ועמודה שמפנה לתוכנית או לסעיף המפרט של כל כמות. לצדו רשימת שאלות הבהרה והנחות."
+      "text": "כל סתירה נכתבת כשאלת הבהרה, והסעיף הפתוח נמדד לפי הנחה כתובה, כך שרואים מה נכלל ולמה."
      }
     },
     {
@@ -104,23 +105,7 @@
      "name": "יש לנו כבר כתב כמויות. אפשר לבדוק אותו?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "כן. בודקים כמויות וסעיפים מול התוכניות והמפרט, שומרים על מבנה הכתב ומספור הסעיפים, ומציגים את הפערים בנפרד."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "כמה זה עולה וכמה זמן זה לוקח?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "שכר הטרחה ומועד המסירה תלויים במספר התחומים, בגודל הפרויקט ובחזרתיות שלו, בשלמות התוכניות ובתמחור. שלחו קישור לתוכניות ונחזור עם הצעה שכוללת היקף, שכר טרחה ומועד מסירה, לפני שמתחילים."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "מה צריך לשלוח?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "את הסט המלא (תוכניות, מפרטים, תוספות), מועד המכרז, והאם צריך תמחור."
+      "text": "כן. ראו בדיקת כתב כמויות: שומרים על המבנה והמספור שלכם ומציגים את הממצאים, עם מקור לכל אחד."
      }
     },
     {
@@ -128,14 +113,22 @@
      "name": "ומה אם התוכניות לא שלמות?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "מודדים את מה שמשורטט, את השאר מכניסים כסעיפים אומדניים מסומנים ומפרטים כל אחד."
+      "text": "מודדים את מה שמשורטט, ואת השאר מכניסים כסעיפים אומדניים מסומנים, עם פירוט לכל אחד."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "כמה זה עולה וכמה זמן זה לוקח?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "תלוי במספר התחומים, בגודל הפרויקט ובחזרתיות שלו, בשלמות התוכניות ובתמחור. שלחו קישור לתוכניות ונחזור עם היקף, שכר טרחה ומועד מסירה, לפני שמתחילים."
      }
     }
    ]
   }
  ]
 }
-</script>
+  </script>
 </head>
 <body>
 
@@ -144,7 +137,6 @@
     <a class="brand" href="../" aria-label="Ladder דף הבית" dir="ltr">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="תפריט" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="ראשי">
-      <a href="./" aria-current="page">כתב כמויות</a>
       <a href="../#services">שירותים</a>
       <a href="../sample/">דוגמה</a>
       <a href="../approach/">איך אנחנו עובדים</a>
@@ -159,311 +151,97 @@
 </header>
 
 <main id="top">
-
-  <!-- ============ HERO ============ -->
   <section class="hp-hero">
     <div class="wrap">
-      <ol class="crumbs" aria-label="פירורי לחם">
-        <li><a href="../">Ladder</a></li>
-        <li aria-current="page">כתב כמויות</li>
-      </ol>
-      <h1>הכנת כתב כמויות <span class="accent">למכרזי בנייה</span></h1>
-      <p class="lede">שלחו תוכניות ומפרטים. תקבלו כתב כמויות באקסל לפי פרקי המפרט הכללי, כל סעיף עם התוכנית והחישוב שלו, ופערים כשאלות הבהרה. מתומחר או לא.</p>
-      <div class="cta-row">
-        <a class="btn btn-dark btn-lg" href="#start" data-need="כתב כמויות ללא מחירים">שלחו תוכניות להצעת מחיר <span class="arr">←</span></a>
-        <a class="btn btn-outline btn-lg" href="../sample/">כתב כמויות לדוגמה</a>
-      </div>
-      <ul class="hp-facts">
-        <li>פרקי המפרט הכללי (הספר הכחול)</li>
-        <li>מ״ר, מ״ק, יח׳ ו-₪</li>
-        <li>מחירון דקל, בינארית או מחירים שלכם</li>
-        <li>עברית</li>
-      </ul>
+      <ol class="crumbs" aria-label="פירורי לחם"><li><a href="../">Ladder</a></li><li aria-current="page">כתב כמויות</li></ol>
+      <h1>הכנת כתב כמויות <span class="accent">למכרז</span></h1>
+      <p class="lede">משרד הכמאות של Ladder מכין כתב כמויות באקסל על בסיס תוכניות ומפרטים, בחלוקה לפי פרקי המפרט הכללי. לכל סעיף מצורפת הפניה למסמך המקור, ולכמויות שנמדדו מצורף החישוב. פערים בין מסמכי התכנון מרוכזים כשאלות הבהרה. אפשר להזמין כתב כמויות להפצה למציעים או גרסה מתומחרת לצורך אומדן והשוואת הצעות.</p>
+      <div class="cta-row"><a class="btn btn-dark btn-lg" href="#start" data-need="הכנת כתב כמויות">שלחו תוכניות לקבלת הצעת מחיר <span class="arr">←</span></a><a class="btn btn-outline btn-lg" href="../sample/">כתב כמויות לדוגמה</a></div>
+      
     </div>
-  </section>
-
-  <!-- ============ WHAT YOU GET ============ -->
-  <section class="sec tint" id="deliverable">
+  </section>  <section class="svc-logos" aria-label="לקוחות">
+    <div class="wrap"><p class="sec-label">לקוחות שעבדו איתנו</p><div class="logo-row"><img src="../../assets/logos/yorke-construction-corporation.png" alt="Yorke Construction Corporation" loading="lazy" /><img src="../../assets/logos/glynn-group.png" alt="Glynn Group" loading="lazy" /><img src="../../assets/logos/lema-construction.png" alt="LEMA Construction" loading="lazy" /><img src="../../assets/logos/romsdahl-companies.png" alt="Romsdahl Companies" loading="lazy" /><img src="../../assets/logos/ador-builders.png" alt="ADOR Builders" loading="lazy" /><img src="../../assets/logos/ice-group-of-companies.png" alt="ICE Group of Companies" loading="lazy" /><img src="../../assets/logos/matotah.png" alt="Matotah" loading="lazy" /><img src="../../assets/logos/central-valley-hardware.png" alt="Central Valley Hardware" loading="lazy" /><img src="../../assets/logos/artisan-design.png" alt="Artisan Design" loading="lazy" /><img src="../../assets/logos/elysium.png" alt="Elysium" loading="lazy" /></div></div>
+  </section>  <section class="sec tint" id="deliverable">
     <div class="wrap">
       <div class="sec-head">
-        <div>
-          <p class="sec-label">מה מקבלים</p>
-          <h2 class="sec-title">כתב כמויות שאפשר <span class="accent">לבדוק שורה אחרי שורה.</span></h2>
-        </div>
-        <p class="sec-sub">כל כמות בקובץ מפנה לגיליון או לסעיף המפרט שממנו נמדדה, כך שמי שבודק את הכתב, אצלכם או אצל המציעים, יכול לחזור למקור.</p>
+        <div><p class="sec-label">איך זה נראה</p><h2 class="sec-title">כך נראה <span class="accent">כתב הכמויות.</span></h2></div>
+        <p class="sec-sub">בקובץ האקסל אפשר לעבור מכל סעיף לתוכנית או למסמך שעליהם הוא מבוסס ולבדוק כיצד חושבה הכמות.</p>
       </div>
-      <div class="cols">
-        <div>
-          <span class="k">01 · הקובץ</span>
-          <h3>כתב כמויות באקסל</h3>
-          <p>פרקים ותתי-פרקים לפי המפרט הכללי, מספור סעיפים, תיאור, יחידת מידה וכמות. מוכן להפצה למציעים.</p>
-        </div>
-        <div>
-          <span class="k">02 · מקורות</span>
-          <h3>הפניה לכל כמות</h3>
-          <p>גיליון, מהדורה וסעיף מפרט לכל שורה, וחישוב הכמות. לפי ההזמנה: תוכניות PDF עם סימון המדידות.</p>
-        </div>
-        <div>
-          <span class="k">03 · פערים</span>
-          <h3>שאלות הבהרה והנחות</h3>
-          <p>רשימה של סתירות וחוסרים בין התוכניות למפרט, מנוסחת כשאלות לצוות התכנון, וההנחות שבהן כומת כל סעיף פתוח.</p>
-        </div>
-        <div>
-          <span class="k">04 · לפי בחירה</span>
-          <h3>תמחור ואומדן</h3>
-          <p>מחירי יחידה לפי מחירון דקל, בינארית או מחירים שתעבירו, וסיכום לפי פרקים. אפשר גם בלי מחירים.</p>
-        </div>
-      </div>
-      <p class="note-box"><b>כתב כמויות למכרז או הערכה ראשונית?</b> כתב כמויות למכרז נמדד מתוכניות לביצוע או למכרז ונבדק לפני המסירה. כשהתכנון מוקדם יותר, אנחנו מסמנים את זה בהצעה ובקובץ, והתוצר הוא אומדן לפי שלב התכנון ולא כתב להפצה למציעים.</p>
+      <div class="evs"><article class="ev" id="ev-r1"><div class="ev-head"><div><span class="code">01.01.0010</span><h3>חפירה כללית בשטח המרתף, כולל העמסה וסילוק לאתר מורשה</h3></div><div class="hboq"><span class="num" style="font-size:1rem">4,224</span> מ״ק</div></div><figure class="ev-sheet" style="margin:0"><svg class="dw" viewBox="0 0 420 270" role="img" aria-label="תוכנית חפירה וחתך A-A עם שטח ועומק החפירה מסומנים" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bbb" stroke-width="1"/></pattern></defs><rect class="sheet" x="3" y="3" width="414" height="264"/><path class="tb" d="M340 3v264M340 200h77M340 230h77"/><text class="tbt" x="347" y="20">EXCAVATION</text><text class="tbt" x="347" y="32">PLAN + SEC.</text><text class="tbt" x="347" y="218">SCALE 1:100</text><text class="sn" x="347" y="254">S-101</text><rect class="ln" x="30" y="40" width="160" height="100"/><rect class="hit" x="30" y="40" width="160" height="100"/><path class="dim" d="M30 30H190M30 26v8M190 26v8"/><text class="dt" x="110.0" y="25" text-anchor="middle">32.00</text><path class="dim" d="M198 40V140M194 40h8M194 140h8"/><text class="dt" x="204" y="93.0">20.00</text><circle class="mk" cx="110" cy="90" r="9"/><text class="mkt" x="110" y="93" text-anchor="middle">1</text><text x="30" y="170">SECTION A-A</text><path class="ln" d="M30 185H320"/><path class="ln th" d="M30 182H320"/><rect class="hit" x="70" y="185" width="200" height="60"/><path class="dim" d="M280 185V245M276 185h8M276 245h8"/><text class="dt" x="286" y="218.0">6.60</text><text x="40" y="181" class="tbt">±0.00</text><text x="70" y="258" class="tbt">-6.60 FORMATION</text></svg><figcaption><span dir="ltr">S-101 · מהדורה 3</span><span>שרטוט סכמטי להמחשה</span></figcaption></figure><div class="ev-body"><div><h4>חישוב הכמות</h4><div class="calc">footprint 32.00 × 20.00 = 640.0 m²
+depth to formation (Section A-A) 6.60 m
+640.0 × 6.60 = 4,224.0 m³</div></div><div class="rv ok"><b>אושר בבדיקה</b>אושר. עומק החפירה נבדק מול חתך A-A ומפלס תחתית הרפסודה ב-S-102.</div><div><h4>הערות והנחות</h4><p>ללא דיפון ושאיבת מי תהום. אלה בסעיפים נפרדים בפרק 01.</p></div></div></article>
+<article class="ev" id="ev-r4"><div class="ev-head"><div><span class="code">02.05.0010</span><h3>תקרות בטון ב-30, עובי 22 ס״מ</h3></div><div class="hboq"><span class="num" style="font-size:1rem"><s>3,120</s> 3,074</span> מ״ר</div></div><figure class="ev-sheet" style="margin:0"><svg class="dw" viewBox="0 0 420 270" role="img" aria-label="תקרה טיפוסית עם פתחי פירים שקוזזו מסומנים בצהוב" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#bbb" stroke-width="1"/></pattern></defs><rect class="sheet" x="3" y="3" width="414" height="264"/><path class="tb" d="M340 3v264M340 200h77M340 230h77"/><text class="tbt" x="347" y="20">TYPICAL</text><text class="tbt" x="347" y="32">SLAB</text><text class="tbt" x="347" y="218">SCALE 1:100</text><text class="sn" x="347" y="254">S-205</text><path class="hit" d="M40 50H270V200H40Z"/><rect class="ded" x="130" y="95" width="34" height="26"/><rect class="ded" x="180" y="100" width="12" height="16"/><rect class="ded" x="200" y="100" width="12" height="16"/><text x="125" y="90" class="bt">LIFT 2.60×2.00</text><text x="178" y="132" class="bt">RISERS 0.70×1.00</text><circle class="mk" cx="80" cy="160" r="9"/><text class="mkt" x="80" y="163" text-anchor="middle">4</text><text x="40" y="230">TYPICAL SLAB t=22cm · 413.3 m² GROSS</text><text x="40" y="245" class="bt">OPENINGS −6.6 m² PER FLOOR (×7)</text></svg><figcaption><span dir="ltr">S-205 · מהדורה 2</span><span>שרטוט סכמטי להמחשה</span></figcaption></figure><div class="ev-body"><div><h4>חישוב הכמות</h4><div class="calc">slab over basement            640.0 m²
+floors 1–6: 6 × 413.33    = 2,480.0 m²
+gross                      = 3,120.0 m²
+shaft openings: 7 × 6.6   =   −46.2 m²
+  (lift 2.60 × 2.00 + 2 risers 0.70 × 1.00)
+net                        = 3,073.8 m²</div></div><div class="rv chg"><b>תוקן בבדיקה</b>תוקן בבדיקה: 3,120 → 3,074 מ״ר. המדידה הראשונה לא קיזזה את פיר המעלית ושני פירי הצנרת בכל תקרה.</div></div></article></div>
+      <p class="fig-cap">הדוגמה מבוססת על פרויקט להמחשה. <a href="../sample/">לכתב כמויות לדוגמה</a></p>
     </div>
-  </section>
-
-  <!-- ============ SCOPE MATRIX ============ -->
-  <section class="sec" id="process">
+  </section>  <section class="sec" id="who">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">תהליך</p><h2 class="sec-title">איך נבנה <span class="accent">כתב כמויות.</span></h2></div>
+        <div><p class="sec-label">למי זה מתאים</p><h2 class="sec-title">למי השירות <span class="accent">מתאים?</span></h2></div>
+        
       </div>
-      <ol class="hproc four steps-ico"><li><svg class="step-ico" viewBox="0 0 60 52" aria-hidden="true"><rect x="10" y="6" width="30" height="38"/><rect x="16" y="10" width="30" height="38" fill="#fff"/><path class="b" d="M22 24l5 5 10-11"/></svg><span class="k">01</span><h3>קוראים את הסט</h3><p>כל תוכנית, מפרט ותוספת. היומן מראה מה שימש, מה נדחה ולמה.</p></li><li><svg class="step-ico" viewBox="0 0 60 52" aria-hidden="true"><rect x="8" y="8" width="44" height="34"/><path class="fillb" d="M14 14h22v22H14z"/><path d="M14 46h22M14 44v4M36 44v4"/></svg><span class="k">02</span><h3>מודדים</h3><p>שטחים, אורכים וכמויות, כל אחד עם התוכנית והמהדורה שלו.</p></li><li><svg class="step-ico" viewBox="0 0 60 52" aria-hidden="true"><rect x="4" y="10" width="24" height="32"/><rect x="32" y="10" width="24" height="32"/><path d="M9 18h14M37 18h14M9 25h14M37 25h14"/><circle class="o" cx="30" cy="34" r="6"/><path class="o" d="M30 31v3M30 36.5v.5"/></svg><span class="k">03</span><h3>בודקים</h3><p>כמאי בכיר מודד מחדש מדגם, משווה תוכניות מול מפרט והופך סתירות לשאלות הבהרה.</p></li><li><svg class="step-ico" viewBox="0 0 60 52" aria-hidden="true"><rect x="8" y="8" width="44" height="34"/><path d="M8 16h44M8 24h44M8 32h44M22 8v34M40 8v34"/><path class="fillb" d="M22 16h18v8H22z"/></svg><span class="k">04</span><h3>מוסרים</h3><p>קובץ אקסל ורשימת שאלות הבהרה, ושיחה שעוברת על הכתב סעיף אחרי סעיף.</p></li></ol>
+      <div class="uc uc-4"><article><span class="who">מנהלי פרויקטים ומפקחים</span><h3>לקראת מכרז קבלנים</h3><p>כתב כמויות ללא מחירים להפצה, שאלות לצוות התכנון לפני הפרסום ואפשרות לקבל אומדן להשוואת ההצעות.</p></article><article><span class="who">יזמים ומזמיני עבודה</span><h3>לקראת החלטת תקציב</h3><p>כתב כמויות מתומחר, סיכום עלויות לפי פרקים וריכוז ההנחות ששימשו לתמחור.</p></article><article><span class="who">אדריכלים ומתכננים</span><h3>משלימים את מסמכי המכרז</h3><p>כתב כמויות המבוסס על התוכניות והמפרט, עם ריכוז פערים לבירור לפני ההפצה.</p></article><article><span class="who">קבלנים</span><h3>מכינים הצעה</h3><p>מדידת כמויות מהתוכניות לפי היקף העבודה ומועד ההגשה. הקבלן קובע את התקורה והרווח בהצעתו.</p></article></div>
     </div>
-  </section>
-  <section class="sec tint" id="line">
+  </section>  <section class="sec tint" id="options">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">מבנה סעיף</p><h2 class="sec-title">סעיף <span class="accent">מתוך הכתב.</span></h2></div><p class="sec-sub">כל עמודה עונה על שאלה שבודק היה שואל.</p>
+        <div><p class="sec-label">אפשרויות</p><h2 class="sec-title">מה אפשר <span class="accent">להזמין?</span></h2></div>
+        
       </div>
-      <div class="anat"><div class="anat-row" role="table" aria-label="סעיף לדוגמה">
-          <div role="cell"><b dir="ltr">05.012.0010</b><small>מספר סעיף</small></div>
-          <div role="cell"><b>איטום גגות ביריעות ביטומניות</b><small>תיאור</small></div>
-          <div role="cell"><b>1,710 מ"ר</b><small>כמות</small></div>
-          <div role="cell"><b>A-501 מהדורה 2</b><small>תוכנית</small></div>
-          <div role="cell"><b>48×36 פחות פתחים</b><small>חישוב</small></div>
-          <div role="cell"><b>מחירון דקל</b><small>מקור מחיר</small></div>
-        </div><ol class="anat-notes"><li><b>מספר סעיף.</b> לפי פרקי המפרט הכללי.</li><li><b>תיאור.</b> בנוסח שתואם למפרט.</li><li><b>כמות.</b> מדודה, ביחידה שבה המקצוע מתמחר.</li><li><b>תוכנית.</b> הגיליון והמהדורה שממנו נמדדה.</li><li><b>חישוב.</b> איך הגענו למספר, כדי שאפשר יהיה לבדוק.</li><li><b>מקור מחיר.</b> כשמתומחר, מאיפה הגיע מחיר היחידה.</li></ol></div>
+      <div class="opts opts-3"><div class="opt"><span class="k">ללא מחירים</span><h3>כתב כמויות ללא מחירים</h3><ul><li>קובץ אקסל בחלוקה לפי פרקי המפרט הכללי</li><li>הפניה למסמכי המקור, ציון מהדורת התוכנית וחישובי כמויות</li><li>ריכוז שאלות הבהרה והנחות המדידה</li></ul></div><div class="opt opt-main"><span class="k">מתומחר</span><h3>כתב כמויות מתומחר</h3><ul><li>כתב הכמויות המלא, בתוספת מחירי יחידה וסיכום עלויות לפי פרקים</li><li>תמחור לפי דקל, בינארית או מחירי יחידה שתעבירו, בהתאם להצעה</li><li>ציון מקור המחיר בכל סעיף מתומחר</li></ul></div><div class="opt"><span class="k">תוספות</span><h3>תוצרים נוספים</h3><ul><li>תוכניות PDF שעליהן מסומנות המדידות</li><li>חישוב מפורט של ברזל זיון לפי קוטר ואלמנט, בהצעה נפרדת</li></ul></div></div>
+      <details class="more-box"><summary>תחומי העבודה</summary>
+      <div class="mx-wrap fit"><table class="mx">
+        <thead><tr><th scope="col">תחום</th><th scope="col">היקף העבודה המקובל</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">עבודות עפר והריסה</th><td>חישוב לפי תוכניות החפירה וההריסה. השירות מבוסס על מסמכי התכנון ואינו כולל מדידה באתר.</td></tr>
+          <tr><th scope="row">שלד ובטון</th><td>יסודות, רצפות, קירות, תקרות ומדרגות.</td></tr>
+          <tr><th scope="row">ברזל זיון</th><td>אומדן לפי יחס לקוב בטון. חישוב מפורט לפי קוטר ואלמנט מתוכניות הזיון מתומחר בנפרד.</td></tr>
+          <tr><th scope="row">בנייה, טיח ואיטום</th><td>בלוקים, מחיצות, טיח ואיטום במרתפים, בגגות ובחדרים רטובים.</td></tr>
+          <tr><th scope="row">אלומיניום, נגרות ומסגרות</th><td>לפי רשימות החלונות, הדלתות והמסגרות.</td></tr>
+          <tr><th scope="row">ריצוף, חיפוי וצבע</th><td>לפי טבלאות הגמר ותוכניות הריצוף.</td></tr>
+          <tr><th scope="row">אינסטלציה, חשמל ומיזוג</th><td>מדידה לפי תוכניות המערכות. כשחסרות תוכניות, ניתן לכלול סעיף קומפלט או אומדן על בסיס הנחה שתצוין בקובץ.</td></tr>
+          <tr><th scope="row">מעליות</th><td>סעיף קומפלט לפי מפרט היועץ.</td></tr>
+          <tr><th scope="row">פיתוח בתחום המגרש</th><td>ריצוף חוץ, גינון, גדרות וקירות פיתוח.</td></tr>
+          <tr><th scope="row">תשתיות ועבודות ציבוריות</th><td>כבישים, קווי מים וביוב מחוץ למגרש ופרויקטי תשתית אינם כלולים בשירות בשלב זה.</td></tr>
+        </tbody></table></div>
+      <p class="fig-cap">היקף העבודה הסופי נקבע בהצעת המחיר לפי מסמכי הפרויקט.</p></details>
     </div>
-  </section>
-  <section class="sec" id="scope">
+  </section>  <section class="sec" id="process">
     <div class="wrap">
       <div class="sec-head">
-        <div>
-          <p class="sec-label">מה כלול</p>
-          <h2 class="sec-title">אילו תחומים <span class="accent">נכנסים לכתב.</span></h2>
-        </div>
-        <p class="sec-sub">ההיקף בפועל נקבע בהצעה לפי התוכניות שהתקבלו. כך אנחנו עובדים כברירת מחדל.</p>
+        <div><p class="sec-label">איך זה עובד</p><h2 class="sec-title">תהליך <span class="accent">העבודה.</span></h2></div>
+        
       </div>
-      <div class="mx-wrap">
-        <table class="mx">
-          <thead><tr><th scope="col">תחום</th><th scope="col">סטטוס</th><th scope="col">הערות</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">עבודות עפר וחפירה</th><td><span class="st in">כלול</span></td><td>לפי תוכניות חפירה וחתכים. <small>בלי מדידה בשטח.</small></td></tr>
-            <tr><th scope="row">שלד ובטון</th><td><span class="st in">כלול</span></td><td>יסודות, רפסודות, קירות, עמודים, תקרות ומדרגות.</td></tr>
-            <tr><th scope="row">ברזל זיון</th><td><span class="st sep">בהצעה נפרדת</span></td><td>ברירת המחדל: לפי טון למ״ק ברמת סעיף. <small>פירוט לפי קוטר ואלמנט מתוכניות זיון בהצעה נפרדת.</small></td></tr>
-            <tr><th scope="row">בנייה, טיח ואיטום</th><td><span class="st in">כלול</span></td><td>בלוקים, מחיצות, טיח, איטום מרתפים, גגות וחדרים רטובים.</td></tr>
-            <tr><th scope="row">אלומיניום, נגרות ומסגרות</th><td><span class="st in">כלול</span></td><td>לפי רשימות חלונות, דלתות ומסגרות.</td></tr>
-            <tr><th scope="row">ריצוף, חיפוי וצבע</th><td><span class="st in">כלול</span></td><td>לפי טבלאות גמר ותוכניות ריצוף.</td></tr>
-            <tr><th scope="row">אינסטלציה, חשמל ומיזוג</th><td><span class="st in">כלול</span></td><td>כשיש תוכניות מערכות. <small>בלי תוכניות: סעיף קומפלט או הנחה, מסומן בקובץ.</small></td></tr>
-            <tr><th scope="row">מעליות</th><td><span class="st in">כלול</span></td><td>כקומפלט לפי מפרט היועץ.</td></tr>
-            <tr><th scope="row">פיתוח בתחום המגרש</th><td><span class="st in">כלול</span></td><td>ריצוף חוץ, גינון, גדרות וקירות פיתוח לפי תוכנית הפיתוח.</td></tr>
-            <tr><th scope="row">תשתיות ועבודות ציבוריות</th><td><span class="st out">לא כלול כרגע</span></td><td>כבישים, קווי מים וביוב מחוץ למגרש ופרויקטי תשתית.</td></tr>
-          </tbody>
-        </table>
+      <div class="how">
+        <ol class="hproc"><li><h3>שולחים את מסמכי הפרויקט</h3><p>מציינים את מועד המכרז או ההגשה ואת התוצרים המבוקשים.</p></li><li><h3>מקבלים הצעת מחיר</h3><p>ההצעה מפרטת את תחומי העבודה, שכר הטרחה ומועד המסירה. אם חסר חומר, נפרט כיצד הדבר משפיע על היקף העבודה.</p></li><li><h3>מקבלים את כתב הכמויות</h3><p>קובץ האקסל נמסר עם שאלות ההבהרה והנחות המדידה, ולפי ההזמנה גם עם תמחור ותוכניות מסומנות.</p></li></ol>
+        <aside class="send"><h3>מה לשלוח לקבלת הצעה?</h3><ul><li>קישור לתוכניות, למפרט המיוחד ולמסמכי העדכון</li><li>מועד הפצת המכרז או הגשת ההצעה</li><li>תחומי העבודה שתרצו לכלול והאם נדרש תמחור</li><li>כתב כמויות קיים, כמויות מיועצים או מחירים מפרויקטים קודמים, אם יש</li></ul></aside>
       </div>
-      <div class="mx-legend"><span class="st in">כלול</span><span class="st sep">בהצעה נפרדת</span><span class="st out">לא כלול כרגע</span></div>
-
-      <div class="inputs">
-        <div class="card">
-          <h3>מה צריך לשלוח</h3>
-          <ul>
-            <li>תוכניות PDF במהדורה העדכנית: אדריכלות, קונסטרוקציה ומערכות.</li>
-            <li>מפרט מיוחד ורשימת פרקי המפרט הכללי שבתוקף.</li>
-            <li>מועד ההגשה או היציאה למכרז.</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>מה עוזר, אם קיים</h3>
-          <ul>
-            <li>כתב כמויות קיים או חלקי, לבדיקה או להשלמה.</li>
-            <li>כמויות שכבר הגיעו מיועצים.</li>
-            <li>מחירים מפרויקטים קודמים או מחירון שאתם עובדים לפיו.</li>
-          </ul>
-        </div>
-      </div>
+      <p class="checked">כל תוצר עובר בדיקה של כמאי לפני המסירה. <a class="link-arrow" href="../approach/">איך אנחנו עובדים עם AI ←</a></p>
     </div>
-  </section>
-
-  <!-- ============ USE CASES ============ -->
-  <section class="sec tint" id="who">
+  </section>  <section class="sec tint" id="example">
     <div class="wrap">
       <div class="sec-head">
-        <div>
-          <p class="sec-label">למי זה מתאים</p>
-          <h2 class="sec-title">אותו כתב, <span class="accent">ארבעה שימושים.</span></h2>
-        </div>
+        <div><p class="sec-label">דוגמה מעשית</p><h2 class="sec-title">שלוש סתירות <span class="accent">בסט אחד.</span></h2></div>
+        
       </div>
-      <div class="uc">
-        <article>
-          <span class="who">מנהלי פרויקטים ומפקחים</span>
-          <h3>יוצאים למכרז קבלנים</h3>
-          <dl>
-            <dt>השאלה</dt><dd>יש סט תוכניות למכרז ואין מי שיכין את כתב הכמויות בזמן.</dd>
-            <dt>התוצר</dt><dd>כתב כמויות ללא מחירים להפצה, שאלות הבהרה לצוות התכנון לפני ההפצה, ואומדן לבחירתכם להשוואת ההצעות.</dd>
-          </dl>
-          <a class="btn btn-outline btn-sm" href="#start" data-need="כתב כמויות ללא מחירים" data-role="מנהל פרויקט או מפקח">להצעת מחיר</a>
-        </article>
-        <article>
-          <span class="who">יזמים ומזמיני עבודה</span>
-          <h3>צריכים מספר לפני החלטה</h3>
-          <dl>
-            <dt>השאלה</dt><dd>כמה הפרויקט יעלה לפי התוכניות שיש היום.</dd>
-            <dt>התוצר</dt><dd>כתב כמויות מתומחר עם סיכום לפי פרקים וההנחות שעליהן הוא נשען.</dd>
-          </dl>
-          <a class="btn btn-outline btn-sm" href="#start" data-need="כתב כמויות מתומחר / אומדן" data-role="יזם או מזמין עבודה">להצעת מחיר</a>
-        </article>
-        <article>
-          <span class="who">אדריכלים ומתכננים</span>
-          <h3>משלימים את סט המכרז</h3>
-          <dl>
-            <dt>השאלה</dt><dd>המזמין ביקש כתב כמויות כחלק ממסמכי המכרז.</dd>
-            <dt>התוצר</dt><dd>כתב כמויות שמתאים לתוכניות ולמפרט, ורשימת הסתירות ביניהם לתיקון לפני ההפצה.</dd>
-          </dl>
-          <a class="btn btn-outline btn-sm" href="#start" data-need="כתב כמויות ללא מחירים" data-role="אדריכל או מתכנן">להצעת מחיר</a>
-        </article>
-        <article>
-          <span class="who">קבלנים</span>
-          <h3>מגישים הצעה למכרז</h3>
-          <dl>
-            <dt>השאלה</dt><dd>צריך כמויות או כתב מתומחר עד מועד ההגשה, או לבדוק את הכמויות בכתב של המזמין.</dd>
-            <dt>התוצר</dt><dd>כמויות מהתוכניות או בדיקת הכתב הקיים, עם הפערים שנמצאו. ההתאמות לתקורה ולרווח נשארות אצלכם.</dd>
-          </dl>
-          <a class="btn btn-outline btn-sm" href="#start" data-need="בדיקה או תמחור של כתב כמויות קיים" data-role="קבלן">להצעת מחיר</a>
-        </article>
-      </div>
+      <a class="case" href="../guides/plan-spec-boq-conflicts/"><span class="k">דוגמה מעשית</span><h3>תוכנית, מפרט וכתב כמויות לא תואמים</h3><p>איטום גג, רשימת אלומיניום והודעה למציעים: מה נכנס לכתב, מה מתגלה בביצוע, ואיך מנסחים שאלת הבהרה.</p><span class="go">לקריאת הדוגמה ←</span></a>
     </div>
-  </section>
-
-  <!-- ============ SAMPLE TEASER ============ -->
-  <section class="sec" id="sample">
-    <div class="wrap">
-      <div class="teaser">
-        <div class="teaser-head">
-          <div>
-            <h3>כתב כמויות לדוגמה באקסל</h3>
-            <p>שורות לדוגמה מבניין מגורים, עם התוכנית והמדידה מאחורי כל כמות ומה השתנה בבדיקה.</p>
-          </div>
-          <a class="btn btn-dark" href="../sample/">לצפייה בדוגמה <span class="arr">←</span></a>
-        </div>
-        <div class="sheet-scroll">
-          <table class="hboq">
-            <thead><tr><th>סעיף</th><th>תיאור</th><th>יח׳</th><th class="num">כמות</th><th>מקור</th></tr></thead>
-            <tbody>
-              <tr><td class="code">02.01.0020</td><td class="desc"><b>רפסודת יסוד מבטון ב-30, עובי 80 ס״מ</b></td><td>מ״ק</td><td class="num">512</td><td class="ref">S-102 · מפרט 02</td></tr>
-              <tr class="chg"><td class="code">02.05.0010</td><td class="desc"><b>תקרות בטון ב-30, עובי 22 ס״מ</b><span><span class="tag al">תוקן בבדיקה</span>קוזזו פתחי פירים</span></td><td>מ״ר</td><td class="num"><s>3,120</s> 3,074</td><td class="ref">S-201–S-207</td></tr>
-              <tr class="ask"><td class="code">05.04.0010</td><td class="desc"><b>איטום גג ביריעות ביטומניות</b><span><span class="tag q">שאלת הבהרה 4</span>שכבה אחת או שתיים</span></td><td>מ״ר</td><td class="num">520</td><td class="ref">A-512 · מפרט 05</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CASE (fill when a client approves publication) ============
-  <section class="sec tint" id="case">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="sec-label">מהעבודה שלנו</p><h2 class="sec-title">[סוג פרויקט], [עיר]</h2></div></div>
-      <dl class="kv">
-        <dt>הלקוח</dt><dd>[סוג לקוח / שם באישור]</dd>
-        <dt>שלב</dt><dd>[תכנון למכרז / לביצוע]</dd>
-        <dt>היקף</dt><dd>[שטח, קומות, תחומים]</dd>
-        <dt>מה הוזמן</dt><dd>[כתב כמויות ללא מחירים / מתומחר]</dd>
-        <dt>מה לא נכלל</dt><dd>[...]</dd>
-        <dt>מה השתנה בבדיקה</dt><dd>[ממצא מאושר]</dd>
-        <dt>זמן אספקה בפועל</dt><dd>[ימים, מקבלת סט מלא]</dd>
-      </dl>
-      <blockquote>[ציטוט מאושר של הלקוח, 2-3 משפטים], [שם, תפקיד, חברה]</blockquote>
-      <a class="btn btn-outline" href="../projects/[slug]/">לפרויקט המלא ←</a>
-    </div>
-  </section>
-  ===================================================================== -->
-
-  <!-- ============ ACCOUNTABILITY ============ -->
-  <section class="sec tint" id="review">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="sec-label">מי עושה מה</p>
-          <h2 class="sec-title">הכמאי אחראי. <span class="accent">הכלים מאיצים.</span></h2>
-        </div>
-        <p class="sec-sub">כלי מדידה שפיתחנו קוראים את כל הגיליונות ומודדים מהתוכניות. הכמאי אחראי על הכתב, ובודק אותו לפני שהוא יוצא אליכם.</p>
-      </div>
-      <div class="acc">
-        <div class="card">
-          <h3>לפני העבודה</h3>
-          <p>אנחנו עוברים על הסט, מגדירים איתכם את ההיקף, התחומים והפורמט, ורושמים בהצעה מה כלול ומה לא.</p>
-        </div>
-        <div class="card">
-          <h3>בבדיקה</h3>
-          <p>הכמאי בודק את הכמויות מול התוכניות, את חלוקת הפרקים והמספור, סעיפים חסרים או כפולים, ואת ניסוח שאלות ההבהרה. שם הבודק ותחום הבדיקה מופיעים בהצעה.</p>
-        </div>
-        <div class="card">
-          <h3>אחרי המסירה</h3>
-          <p>שאלות על הקובץ עוברות לאותו צוות. מהדורה חדשה של התוכניות נבדקת מול הכתב שנמסר, ועדכון מתומחר בנפרד לפני ביצועו.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- ============ FEES AND TIMING ============ -->
-  <section class="sec" id="fees">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="sec-label">שכר טרחה ומועד מסירה</p>
-          <h2 class="sec-title">הצעה לפי הפרויקט, <span class="accent">לפני שמתחילים.</span></h2>
-        </div>
-        <p class="sec-sub">אין לנו מחירון כללי. אנחנו מסתכלים על התוכניות ומחזירים מספר ותאריך שמתאימים להן.</p>
-      </div>
-      <ol class="hproc">
-        <li><h3>שולחים קישור לתוכניות</h3><p>תיקייה ב-Drive, Dropbox או WeTransfer, עם מועד ההגשה ומה צריך: עם או בלי מחירים.</p></li>
-        <li><h3>מקבלים הצעה</h3><p>היקף ותחומים, מה לא כלול, שכר טרחה ומועד מסירה. אם חסר חומר, נגיד מה ואיך זה משפיע.</p></li>
-        <li><h3>מאשרים ומקבלים את הכתב</h3><p>קובץ Excel, רשימת שאלות הבהרה והנחות, ולפי ההזמנה תוכניות מסומנות ותמחור.</p></li>
-      </ol>
-      <ul class="drivers" aria-label="מה קובע את שכר הטרחה והזמן">
-        <li>מספר התחומים</li>
-        <li>שטח, קומות וחזרתיות</li>
-        <li>שלמות התוכניות והמפרט</li>
-        <li>כתב קיים או חדש</li>
-        <li>עם או בלי תמחור</li>
-        <li>מועד ההגשה</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ FAQ ============ -->
-  <section class="sec tint" id="faq">
+  </section>  <section class="sec tint" id="faq">
     <div class="wrap split top">
-      <div>
-        <h2 class="sec-title">שאלות <span class="accent">על כתב כמויות</span></h2>
-        <p class="sec-sub">עוד: <a href="../guides/plan-spec-boq-conflicts/">סתירות בין תוכנית למפרט</a> · <a href="../guides/boq-cost-and-timing/">כמה זה עולה</a> · <a href="../#faq">שאלות נפוצות</a></p>
-      </div>
-      <div class="faq" style="background:#fff;border:1px solid var(--line-strong);border-radius:12px;overflow:hidden">
-        <details><summary>אפשר להזמין כתב כמויות בלי מחירים?</summary><div class="a">כן. כתב כמויות ללא מחירים הוא התוצר הרגיל ליציאה למכרז. תמחור לפי מחירון דקל, בינארית או מחירים שתעבירו הוא תוספת לפי בחירה.</div></details>
-        <details><summary>באיזה פורמט מקבלים את כתב הכמויות?</summary><div class="a">קובץ Excel בחלוקה לפרקי המפרט הכללי, עם מספור סעיפים, תיאור, יחידה וכמות, ועמודה שמפנה לתוכנית או לסעיף המפרט של כל כמות. לצדו רשימת שאלות הבהרה והנחות. <a href="../sample/">ראו דוגמה</a>.</div></details>
-        <details><summary>יש לנו כבר כתב כמויות. אפשר לבדוק אותו?</summary><div class="a">כן. בודקים כמויות וסעיפים מול התוכניות והמפרט, שומרים על מבנה הכתב ומספור הסעיפים, ומציגים את הפערים בנפרד.</div></details>
-        <details><summary>כמה זה עולה וכמה זמן זה לוקח?</summary><div class="a">שכר הטרחה ומועד המסירה תלויים במספר התחומים, בגודל הפרויקט ובחזרתיות שלו, בשלמות התוכניות ובתמחור. שלחו קישור לתוכניות ונחזור עם הצעה שכוללת היקף, שכר טרחה ומועד מסירה, לפני שמתחילים.</div></details><details><summary>מה צריך לשלוח?</summary><div class="a">את הסט המלא (תוכניות, מפרטים, תוספות), מועד המכרז, והאם צריך תמחור.</div></details><details><summary>ומה אם התוכניות לא שלמות?</summary><div class="a">מודדים את מה שמשורטט, את השאר מכניסים כסעיפים אומדניים מסומנים ומפרטים כל אחד.</div></details>
-      </div>
+      <div><h2 class="sec-title">שאלות <span class="accent">על כתב כמויות</span></h2></div>
+      <div class="faq faq-card"><details><summary>אפשר להזמין כתב כמויות בלי מחירים?</summary><div class="a">כן. כתב כמויות ללא מחירים הוא התוצר הרגיל ליציאה למכרז. תמחור לפי מחירון דקל, בינארית או מחירים שתעבירו הוא תוספת לפי בחירה.</div></details><details><summary>מה עושים עם סתירות בין התוכניות למפרט?</summary><div class="a">כל סתירה נכתבת כשאלת הבהרה, והסעיף הפתוח נמדד לפי הנחה כתובה, כך שרואים מה נכלל ולמה.</div></details><details><summary>יש לנו כבר כתב כמויות. אפשר לבדוק אותו?</summary><div class="a">כן. ראו <a href="../boq-review/">בדיקת כתב כמויות</a>: שומרים על המבנה והמספור שלכם ומציגים את הממצאים, עם מקור לכל אחד.</div></details><details><summary>ומה אם התוכניות לא שלמות?</summary><div class="a">מודדים את מה שמשורטט, ואת השאר מכניסים כסעיפים אומדניים מסומנים, עם פירוט לכל אחד.</div></details><details><summary>כמה זה עולה וכמה זמן זה לוקח?</summary><div class="a">תלוי במספר התחומים, בגודל הפרויקט ובחזרתיות שלו, בשלמות התוכניות ובתמחור. שלחו קישור לתוכניות ונחזור עם היקף, שכר טרחה ומועד מסירה, לפני שמתחילים.</div></details></div>
     </div>
-  </section>
-
-  <!-- ============ INTAKE ============ -->
-  <section class="sec" id="start">
+  </section>  <section class="sec" id="start">
     <div class="wrap">
       <div class="lead">
         <div>
           <h2 class="sec-title">שלחו תוכניות, <span class="accent">קבלו הצעה.</span></h2>
           <p class="sec-sub">ספרו לנו על הפרויקט והוסיפו קישור לתיקיית התוכניות. נחזור עם היקף, שכר טרחה ומועד מסירה.</p>
-          <p class="alt-cta">מעדיפים לדבר? <a class="btn btn-outline btn-sm" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1A8wCoji27XQ3AMxSgYDevQwPH2HzG6zT1Or4OlBdBZmfpil96p88L4pXM7vdZhGJRWsS8faw_" target="_blank" rel="noopener">לתיאום שיחה <span class="arr">←</span></a></p>
+          <p class="alt-cta">מעדיפים לדבר? <a class="btn btn-outline btn-sm" href="https://calendar.app.google/ddxDKCrxcTo2gX5bA" target="_blank" rel="noopener">לתיאום שיחה <span class="arr">←</span></a></p>
           <p class="contact-alt">אפשר גם לכתוב ל-<a href="mailto:office@getladder.ai">office@getladder.ai</a> או להתקשר ל-<a href="tel:+972524732842" dir="ltr">+972-52-473-2842</a>.</p>
         </div>
         <div class="form">
@@ -484,11 +262,11 @@
             <p class="err" role="alert">לא הצלחנו לשלוח את הפרטים. אפשר לנסות שוב או לכתוב ל-<a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
           <div class="ok" role="status"><h3 tabindex="-1">תודה, קיבלנו.</h3><p>נעבור על הפרטים ונחזור אליכם עם היקף, שכר טרחה ומועד מסירה. אם צירפתם קישור, נבדוק קודם את התוכניות.</p></div>
+
         </div>
       </div>
     </div>
   </section>
-
 </main>
 
 <footer class="site-footer">
@@ -496,11 +274,11 @@
     <div class="foot-grid foot-he">
       <div class="foot-brand">
         <a class="brand" href="../" dir="ltr">Ladder<span class="accent">.</span></a>
-        <p>שירותי הנדסת עלויות, מהתכנון ועד המכרז.</p>
+        <p>חברה להנדסה כלכלית מודרנית: שירותי כמאות וניהול מכרזים, עם טובי הכמאים בארץ וסוכני AI.</p>
         <p>ישראל · ארה״ב</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+972524732842" dir="ltr">+972-52-473-2842</a></p>
       </div>
-      <div><h4>שירותים</h4><ul><li><a href="./">הכנת כתב כמויות</a></li><li><a href="../boq-review/">בדיקת כתב כמויות</a></li><li><a href="../cost-estimates/">אומדני עלות</a></li><li><a href="../tender-management/">ניהול מכרזים</a></li></ul></div><div><h4>מדריכים</h4><ul><li><a href="../guides/plan-spec-boq-conflicts/">תוכנית, מפרט וכתב כמויות לא תואמים</a></li><li><a href="../guides/tender-bid-comparison/">למה הצעות במכרז רחוקות זו מזו</a></li><li><a href="../guides/boq-cost-and-timing/">כמה עולה כתב כמויות</a></li><li><a href="../sample/">כתב כמויות לדוגמה באקסל</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">איך אנחנו עובדים עם AI</a></li><li><a href="../#about">אודות</a></li><li><a href="../#faq">שאלות נפוצות</a></li><li><a href="../company/#careers">קריירה</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>שירותים</h4><ul><li><a href="./">הכנת כתב כמויות</a></li><li><a href="../boq-review/">בדיקת כתב כמויות</a></li><li><a href="../cost-estimates/">אומדני עלות</a></li><li><a href="../tender-management/">ניהול מכרזים והשוואת הצעות</a></li></ul></div><div><h4>מדריכים</h4><ul><li><a href="../guides/plan-spec-boq-conflicts/">תוכנית, מפרט וכתב כמויות לא תואמים</a></li><li><a href="../guides/tender-bid-comparison/">למה הצעות במכרז רחוקות זו מזו</a></li><li><a href="../guides/boq-cost-and-timing/">כמה עולה כתב כמויות</a></li><li><a href="../sample/">כתב כמויות לדוגמה באקסל</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">איך אנחנו עובדים עם AI</a></li><li><a href="../#about">אודות</a></li><li><a href="../#faq">שאלות נפוצות</a></li><li><a href="../company/#careers">קריירה</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
@@ -510,6 +288,7 @@
 </footer>
 
 <script src="../../assets/intake.js?v=2"></script>
-<script src="../../assets/site.js?v=4"></script>
+<script src="../../assets/he-interact.js?v=2"></script>
+<script src="../../assets/site.js?v=3"></script>
 </body>
 </html>

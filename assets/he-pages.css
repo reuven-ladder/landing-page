@@ -540,3 +540,36 @@ table.hboq{width:100%;border-collapse:collapse;font-size:.88rem;min-width:760px}
   .lev.fit th,.lev.fit td{padding:.5rem .35rem}
   .lev.fit .adj{white-space:normal}
 }
+/* EN service pages v2: logos, who, options, how + send, worked example */
+.svc-logos{padding:1.6rem 0;border-bottom:1px solid var(--line)}
+.svc-logos .sec-label{margin-bottom:.9rem}
+.logo-row{display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem 2.4rem}
+.logo-row img{height:28px;width:auto;filter:grayscale(1);opacity:.6;mix-blend-mode:multiply}
+.uc.uc-3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.uc.uc-3{grid-template-columns:1fr}}
+.opts{display:grid;gap:1rem}
+.opts-2{grid-template-columns:repeat(2,1fr)}.opts-3{grid-template-columns:repeat(3,1fr)}.opts-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.opts-3,.opts-4{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.opts{grid-template-columns:1fr!important}}
+.opt{background:#fff;border:1px solid var(--line-strong);border-radius:var(--r-lg);padding:1.2rem 1.3rem}
+.opt-main{border:2px solid var(--ink)}
+.opt .k{font:600 .72rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--blue)}
+.opt h3{margin:.55rem 0 .6rem;font-size:1.15rem}
+.opt ul{margin:0;padding-inline-start:1.1rem;font-size:.92rem;color:var(--ink-2)}
+.opt li+li{margin-top:.35rem}
+.how{display:grid;grid-template-columns:2fr 1fr;gap:2rem;align-items:start}
+.how .hproc{grid-template-columns:1fr}
+@media (max-width:860px){.how{grid-template-columns:1fr}}
+.send{background:var(--paper);border:1px solid var(--line-strong);border-radius:var(--r-lg);padding:1.2rem 1.3rem}
+.send h3{font-size:1rem;margin-bottom:.6rem}
+.send ul{margin:0;padding-inline-start:1.1rem;font-size:.92rem;color:var(--ink-2)}
+.send li+li{margin-top:.4rem}
+.checked{margin-top:1.6rem;font-size:.95rem;color:var(--ink-2)}
+.case{display:block;background:#fff;border:1px solid var(--line-strong);border-radius:var(--r-lg);padding:1.4rem 1.5rem;color:inherit;text-decoration:none;max-width:46rem}
+.case:hover{border-color:var(--ink)}
+.case .k{font:600 .72rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--blue)}
+.case h3{margin:.55rem 0 .4rem;font-size:1.3rem}
+.case p{color:var(--ink-2)}
+.case .go{display:inline-block;margin-top:.7rem;font-weight:600}
+.smp-static{display:block}
+.smp-static tr[data-ev]{cursor:default}

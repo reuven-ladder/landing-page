@@ -49,7 +49,7 @@ def link(frm, to):
 
 
 L = {
-    "he": dict(dir="rtl", home="he/", nav=[("he/boq/", "כתב כמויות"), ("he/#services", "שירותים"), ("he/sample/", "דוגמה"), ("he/approach/", "איך אנחנו עובדים"), ("he/guides/", "מדריכים"), ("he/#about", "אודות")],
+    "he": dict(dir="rtl", home="he/", nav=[("he/#services", "שירותים"), ("he/sample/", "דוגמה"), ("he/approach/", "איך אנחנו עובדים"), ("he/guides/", "מדריכים"), ("he/#about", "אודות")],
                cta="לקבלת הצעת מחיר", menu="תפריט", main="ראשי", lang_label="שפה", home_label="Ladder דף הבית",
                loc="ישראל · ארה״ב", foot_brand="חברה להנדסה כלכלית מודרנית: שירותי כמאות וניהול מכרזים, עם טובי הכמאים בארץ וסוכני AI.", phone=("+972524732842", "+972-52-473-2842"),
                foot=[("שירותים", [("he/boq/", "הכנת כתב כמויות"), ("he/boq-review/", "בדיקת כתב כמויות"), ("he/cost-estimates/", "אומדני עלות"), ("he/tender-management/", "ניהול מכרזים והשוואת הצעות")]),
