@@ -59,7 +59,7 @@ L = {
                write="אפשר גם לכתוב ל-", call="או להתקשר ל-", toc="בעמוד הזה", tldr="בקצרה", read="לקריאה", updated="Ladder · משרד כמאות · עודכן בדצמבר 2026",
                intake_title='שלחו תוכניות, <span class="accent">קבלו הצעה.</span>', intake_sub="ספרו לנו על הפרויקט והוסיפו קישור לתיקיית התוכניות. נחזור עם היקף, שכר טרחה ומועד מסירה.",
                faq_title='שאלות <span class="accent">נפוצות</span>'),
-    "en": dict(dir="ltr", home="", nav=[("quantity-takeoff/", "Takeoff & BOQ"), ("#services", "Services"), ("sample/", "Sample"), ("approach/", "How we work"), ("guides/", "Guides"), ("#about", "About")],
+    "en": dict(dir="ltr", home="", nav=[("#services", "Services"), ("sample/", "Sample"), ("approach/", "How we work"), ("guides/", "Guides"), ("#about", "About")],
                cta="Get a quote", menu="Menu", main="Main", lang_label="Language", home_label="Ladder home",
                loc="United States · Israel", foot_brand="Preconstruction cost services, from design to bid.", phone=("+18455700597", "+1 (845) 570-0597"),
                foot=[("Services", [("quantity-takeoff/", "Quantity takeoff & BOQ"), ("estimate-review/", "Estimate & takeoff review"), ("cost-estimates/", "Cost estimates"), ("bid-management/", "Bid management & leveling")]),

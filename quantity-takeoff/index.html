@@ -91,18 +91,18 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Can I get quantities without pricing?",
+     "name": "Who uses it?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. An unpriced takeoff or bill of quantities is the standard deliverable for bidding. Pricing from our cost database, supplier quotes or your own rates is an option."
+      "text": "General contractors bidding a job, owner’s reps issuing a bill of quantities so bids come back comparable, owners who need a number from today’s drawings, and architects asked for quantities with the bid documents."
      }
     },
     {
      "@type": "Question",
-     "name": "What format is the takeoff in?",
+     "name": "Can I get quantities without pricing?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "An Excel workbook organized by CSI MasterFormat division, with item, unit, quantity and a source column pointing to the sheet, revision and spec section behind every line. Open questions come as draft RFIs, and assumptions in their own log."
+      "text": "Yes. An unpriced takeoff or bill of quantities is the standard deliverable for bidding. Pricing from our cost database, supplier quotes or your own rates is an option."
      }
     },
     {
@@ -118,7 +118,7 @@
      "name": "What does it cost and how long does it take?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "It depends on the trades in scope, size and repetition, how complete the set is, and whether you need pricing. Send a link to the set and we come back with scope, fee and a delivery date before any work starts."
+      "text": "It depends on the trades in scope, size and repetition, how complete the set is, whether you need pricing, and the bid date. Send a link to the set and we come back with scope, fee and a delivery date before any work starts."
      }
     }
    ]
@@ -134,7 +134,6 @@
     <a class="brand" href="../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="./" aria-current="page">Takeoff & BOQ</a>
       <a href="../#services">Services</a>
       <a href="../sample/">Sample</a>
       <a href="../approach/">How we work</a>
@@ -153,30 +152,27 @@
     <div class="wrap">
       <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Ladder</a></li><li aria-current="page">Quantity takeoff & BOQ</li></ol>
       <h1>Quantity takeoff and bill of quantities <span class="accent">for bidding</span></h1>
-      <p class="lede">Send the drawings and specs. Our AI agents read every sheet and measure; a cost professional checks every number and owns the result. You get an Excel takeoff by CSI division with the sheet and calculation behind every line, open questions written as RFIs, and optional pricing.</p>
+      <p class="lede">An Excel takeoff by CSI division, with the sheet and calculation behind every line, open questions written as RFIs, and optional pricing. Fee and delivery date confirmed before any work starts.</p>
       <div class="cta-row"><a class="btn btn-dark btn-lg" href="#start" data-need="Quantity takeoff / bill of quantities">Send the set for a quote <span class="arr">→</span></a><a class="btn btn-outline btn-lg" href="../sample/">See a sample estimate</a></div>
-      <ul class="hp-facts"><li>CSI MasterFormat</li><li>Sheet reference on every line</li><li>Draft RFIs</li><li>Reviewed before delivery</li></ul>
+      
     </div>
   </section>  <section class="sec tint" id="deliverable">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">What you get</p><h2 class="sec-title">A takeoff you can check <span class="accent">line by line.</span></h2></div>
-        <p class="sec-sub">Every quantity points to the sheet or spec section it was measured from, so anyone reviewing it, you or your subs, can go back to the source.</p>
+        <div><h2 class="sec-title">What you get</h2></div>
+        
       </div>
-      <div class="cols">
-        <div><span class="k">01 · The workbook</span><h3>Takeoff in Excel</h3><p>Divisions and sections by CSI MasterFormat, item descriptions, units and quantities. Ready to send to subs or price in-house.</p></div>
-        <div><span class="k">02 · Sources</span><h3>A reference on every line</h3><p>Sheet, revision and spec section for each line, with the calculation. Marked-up drawings on request.</p></div>
-        <div><span class="k">03 · Gaps</span><h3>Draft RFIs and assumptions</h3><p>Conflicts and missing information between drawings and specs, written as RFIs, and the assumption each open line was measured on.</p></div>
-        <div><span class="k">04 · Optional</span><h3>Pricing</h3><p>Unit rates from our cost database, supplier quotes or your rates, with the source noted on each line.</p></div>
-      </div>
-    </div>
-  </section>  <section class="sec" id="scope">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">What’s included</p><h2 class="sec-title">Which trades <span class="accent">go in.</span></h2></div>
-        <p class="sec-sub">These are our defaults. The proposal sets the final scope from the drawings we receive.</p>
-      </div>
-      <div class="mx-wrap"><table class="mx">
+      <div class="cols cols-4"><div><span class="k">01</span><h3>Takeoff in Excel</h3><p>Divisions and sections by CSI MasterFormat, item descriptions, units and quantities. Ready to send to subs or price in-house.</p></div><div><span class="k">02</span><h3>A source on every line</h3><p>Sheet, revision and spec section for each line, with the calculation. Marked-up drawings on request.</p></div><div><span class="k">03</span><h3>Draft RFIs and assumptions</h3><p>Conflicts and missing information between drawings and specs, written as RFIs, and the assumption each open line was measured on.</p></div><div><span class="k">04</span><h3>Optional pricing</h3><p>Unit rates from our cost database, supplier quotes or your rates, with the source noted on each line.</p></div></div>
+      <div class="mx-wrap fit"><table class="mx">
+        <thead><tr><th scope="col">Code</th><th scope="col">Item</th><th scope="col">Qty</th><th scope="col">Source</th><th scope="col">Note</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">07 54 23</th><td>TPO roofing, 60 mil, fully adhered</td><td>18,400 SF</td><td>A-501, A-502 · Spec §2.2</td><td>Incl. tapered insulation and flashings</td></tr>
+          <tr><th scope="row">08 71 00</th><td>Door hardware sets</td><td>146 EA</td><td>A-601 schedule</td><td>9 set types</td></tr>
+          <tr><th scope="row">08 44 13</th><td>Curtain wall, thermally broken</td><td>6,900 SF</td><td>A-301 · Spec 08 44 13</td><td><span class="st sep">RFI #7</span> Head height not dimensioned, assumed 14′-0″</td></tr>
+        </tbody></table></div>
+      <p class="fig-cap">Three lines from our <a href="../sample/">sample estimate</a>.</p>
+      <details class="more-box"><summary>Which trades are included</summary>
+      <div class="mx-wrap fit"><table class="mx">
         <thead><tr><th scope="col">Trade</th><th scope="col">Status</th><th scope="col">Notes</th></tr></thead>
         <tbody>
           <tr><th scope="row">Demolition and existing conditions</th><td><span class="st in">Included</span></td><td>From demolition plans. <small>No site survey.</small></td></tr>
@@ -190,50 +186,28 @@
           <tr><th scope="row">Sitework within the property line</th><td><span class="st in">Included</span></td><td>Paving, landscaping, site utilities to the building.</td></tr>
           <tr><th scope="row">Heavy civil and off-site utilities</th><td><span class="st out">Not currently</span></td><td>Roads, off-site utilities and infrastructure projects.</td></tr>
         </tbody></table></div>
-      <div class="mx-legend"><span class="st in">Included</span><span class="st sep">Quoted separately</span><span class="st out">Not currently</span></div>
+      <p class="fig-cap">These are our defaults. The proposal sets the final scope from the drawings we receive.</p></details>
     </div>
-  </section>  <section class="sec tint" id="who">
+  </section>  <section class="sec" id="process">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">Who it’s for</p><h2 class="sec-title">One takeoff, <span class="accent">four uses.</span></h2></div>
+        <div><h2 class="sec-title">How it works</h2></div>
         
       </div>
-<div class="uc"><article><span class="who">General contractors</span><h3>Bidding a job</h3><dl><dt>The question</dt><dd>Bid day is close and your estimators are tied up on three other bids.</dd><dt>What you get</dt><dd>Quantities by division with draft RFIs before the RFI cutoff, priced or ready for your sub numbers.</dd></dl><a class="btn btn-outline btn-sm" href="#start" data-need="Quantity takeoff / bill of quantities" data-role="General contractor">Get a quote</a></article><article><span class="who">Owner’s reps and project managers</span><h3>Issuing a bid</h3><dl><dt>The question</dt><dd>You need a bill of quantities so bids come back comparable.</dd><dt>What you get</dt><dd>An unpriced BOQ for bidders and an independent estimate to level bids against.</dd></dl><a class="btn btn-outline btn-sm" href="#start" data-need="Quantity takeoff / bill of quantities" data-role="Owner’s rep or project manager">Get a quote</a></article><article><span class="who">Owners and developers</span><h3>Need a number before deciding</h3><dl><dt>The question</dt><dd>What will this cost, based on the drawings you have today?</dd><dt>What you get</dt><dd>A priced takeoff with totals by division and the assumptions behind them.</dd></dl><a class="btn btn-outline btn-sm" href="#start" data-need="Bid estimate (priced)" data-role="Owner or developer">Get a quote</a></article><article><span class="who">Architects</span><h3>Completing the bid set</h3><dl><dt>The question</dt><dd>The owner asked for quantities with the bid documents.</dd><dt>What you get</dt><dd>A takeoff that matches drawings and specs, plus the conflicts found between them.</dd></dl><a class="btn btn-outline btn-sm" href="#start" data-need="Quantity takeoff / bill of quantities" data-role="Architect or engineer">Get a quote</a></article></div>
+      <ol class="hproc"><li><h3>Send a link to the set</h3><p>Drive, Dropbox or BuildingConnected, with the bid date and whether you need it priced.</p></li><li><h3>Get a proposal</h3><p>Scope by trade, what’s excluded, fee and delivery date. If something’s missing from the set, we say what and how it affects the work.</p></li><li><h3>Receive the takeoff</h3><p>Excel workbook, draft RFIs and assumptions log, plus marked-up drawings or pricing if ordered.</p></li></ol>
     </div>
-  </section>  <section class="sec" id="why">
+  </section>  <section class="sec tint" id="different">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">Why Ladder</p><h2 class="sec-title">An estimating firm <span class="accent">with its own AI.</span></h2></div>
-        <p class="sec-sub">Our AI reads and measures the whole set, which no one has time for in bid week. Our cost professionals make the judgment calls software can’t.</p>
-      </div>
-      <div class="cols why"><div><span class="k">01</span><h3>Every sheet read</h3><p>Our AI agents read every drawing, spec section and addendum, and keep a list of what was read, used or set aside, and why.</p></div><div><span class="k">02</span><h3>Every quantity sourced</h3><p>Each line points to its sheet, revision and calculation. Check us without asking.</p></div><div><span class="k">03</span><h3>A professional owns it</h3><p>A cost professional leads each project, makes the calls, reviews before delivery, and is named in your proposal.</p></div><div><span class="k">04</span><h3>Faster, not thinner</h3><p>Measuring is fast, so the time goes into review, RFIs and pricing.</p></div></div>
-      <p style="margin-top:1.2rem"><a class="link-arrow" href="../approach/">How we work with AI →</a></p>
-    </div>
-  </section>  <section class="sec" id="fees">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">Fee and delivery</p><h2 class="sec-title">A proposal for your project, <span class="accent">before we start.</span></h2></div>
-        <p class="sec-sub">We don’t use a price list. We look at your set and come back with a fee and a date that fit it.</p>
-      </div>
-      <ol class="hproc">
-        <li><h3>Send a link to the set</h3><p>Drive, Dropbox or BuildingConnected, with the bid date and what you need: priced or unpriced.</p></li>
-        <li><h3>Get a proposal</h3><p>Scope by trade, what’s excluded, fee and delivery date. If something’s missing, we say what and how it affects the work.</p></li>
-        <li><h3>Approve and receive the takeoff</h3><p>Excel workbook, draft RFIs and assumptions log, and marked-up drawings or pricing if ordered.</p></li>
-      </ol>
-      <ul class="drivers"><li>Number of trades</li><li>Size, floors and repetition</li><li>How complete the set is</li><li>New takeoff or review</li><li>Priced or unpriced</li><li>Bid date</li></ul>
-    </div>
-  </section>  <section class="sec tint" id="more">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><h2 class="sec-title">Keep <span class="accent">reading</span></h2></div>
+        <div><h2 class="sec-title">What makes it different</h2></div>
         
       </div>
-<div class="gcards"><a class="gcard" href="../sample/"><span class="k">Sample</span><h3>Sample estimate</h3><p>Lines with the drawing, calculation and review result behind each quantity.</p><span class="go">Read →</span></a><a class="gcard" href="../guides/drawing-spec-conflicts/"><span class="k">Worked example</span><h3>When drawings and specs disagree</h3><p>Three conflicts, $121,000 of scope, and what to carry after the RFI deadline.</p><span class="go">Read →</span></a><a class="gcard" href="../guides/estimate-cost-and-timing/"><span class="k">Guide</span><h3>What an estimate costs</h3><p>What drives the fee and the delivery date.</p><span class="go">Read →</span></a></div>
+      <div class="cols cols-3"><div><span class="k">01</span><h3>Every sheet read</h3><p>Our AI agents read every drawing, spec section and addendum, and keep a list of what was read, used or set aside.</p></div><div><span class="k">02</span><h3>Every line checkable</h3><p>You, your team or your subs can trace any quantity back to its sheet without asking us.</p></div><div><span class="k">03</span><h3>A cost professional owns it</h3><p>A named cost professional reviews every number before delivery.</p></div></div><p style="margin-top:1.2rem"><a class="link-arrow" href="../approach/">How we work with AI →</a></p>
     </div>
   </section>  <section class="sec tint" id="faq">
     <div class="wrap split top">
-      <div><h2 class="sec-title">Questions about <span class="accent">takeoffs</span></h2></div>
-      <div class="faq faq-card"><details><summary>Can I get quantities without pricing?</summary><div class="a">Yes. An unpriced takeoff or bill of quantities is the standard deliverable for bidding. Pricing from our cost database, supplier quotes or your own rates is an option.</div></details><details><summary>What format is the takeoff in?</summary><div class="a">An Excel workbook organized by CSI MasterFormat division, with item, unit, quantity and a source column pointing to the sheet, revision and spec section behind every line. Open questions come as draft RFIs, and assumptions in their own log.</div></details><details><summary>We already have a takeoff. Can you check it?</summary><div class="a">Yes. See <a href="../estimate-review/">estimate and takeoff review</a>: we keep your structure and numbering and list what we found, with the source for each finding.</div></details><details><summary>What does it cost and how long does it take?</summary><div class="a">It depends on the trades in scope, size and repetition, how complete the set is, and whether you need pricing. Send a link to the set and we come back with scope, fee and a delivery date before any work starts.</div></details></div>
+      <div><h2 class="sec-title">Questions about takeoffs</h2></div>
+      <div class="faq faq-card"><details><summary>Who uses it?</summary><div class="a">General contractors bidding a job, owner’s reps issuing a bill of quantities so bids come back comparable, owners who need a number from today’s drawings, and architects asked for quantities with the bid documents.</div></details><details><summary>Can I get quantities without pricing?</summary><div class="a">Yes. An unpriced takeoff or bill of quantities is the standard deliverable for bidding. Pricing from our cost database, supplier quotes or your own rates is an option.</div></details><details><summary>We already have a takeoff. Can you check it?</summary><div class="a">Yes. See <a href="../estimate-review/">estimate and takeoff review</a>: we keep your structure and numbering and list what we found, with the source for each finding.</div></details><details><summary>What does it cost and how long does it take?</summary><div class="a">It depends on the trades in scope, size and repetition, how complete the set is, whether you need pricing, and the bid date. Send a link to the set and we come back with scope, fee and a delivery date before any work starts.</div></details></div>
     </div>
   </section>  <section class="sec" id="start">
     <div class="wrap">

@@ -91,18 +91,10 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "What does bid management include?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The bid package (bill of quantities, specs and drawings), distribution to the bidders you approve, bidder questions collected and answered with the design team, and bids checked and leveled line by line and against the estimate."
-     }
-    },
-    {
-     "@type": "Question",
      "name": "What is bid leveling?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Contractor bids rarely cover exactly the same scope. Leveling fills excluded or unpriced scope from the estimate so you compare the same scope. The low bid as submitted is not always low once that’s done."
+      "text": "Contractor bids rarely cover exactly the same scope. Leveling fills excluded or unpriced scope from the estimate so you compare the same scope. The low bid as submitted is not always low once that’s done. See a worked example with four bids."
      }
     },
     {
@@ -120,6 +112,14 @@
       "@type": "Answer",
       "text": "Yes. If you already have bids, we check and level them against the bill of quantities and an estimate, and return a comparison report."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "What does it cost and how long does it take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the size of the package, the number of bidders and the bid schedule. We send a proposal with fee and schedule before any work starts."
+     }
     }
    ]
   }
@@ -134,7 +134,6 @@
     <a class="brand" href="../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="../quantity-takeoff/">Takeoff & BOQ</a>
       <a href="../#services">Services</a>
       <a href="../sample/">Sample</a>
       <a href="../approach/">How we work</a>
@@ -153,17 +152,33 @@
     <div class="wrap">
       <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Ladder</a></li><li aria-current="page">Bid management</li></ol>
       <h1>Bid management <span class="accent">and bid leveling</span></h1>
-      <p class="lede">From bill of quantities to recommendation: we assemble the bid package, collect bidder questions and answer them with the design team, and level bids line by line and against the estimate. The report shows where bids that look alike cover different scope.</p>
-      <div class="cta-row"><a class="btn btn-dark btn-lg" href="#start" data-need="Bid management and leveling">Get a quote for bid management <span class="arr">→</span></a><a class="btn btn-outline btn-lg" href="#leveling">How we level bids</a></div>
-      <ul class="hp-facts"><li>Bid package</li><li>Bidder questions</li><li>Line-by-line leveling</li><li>Report and recommendation</li></ul>
+      <p class="lede">We assemble the bid package, run bidder questions with the design team, and level the bids line by line against the estimate, so you see where bids that look alike cover different scope. Fee and delivery date confirmed before any work starts.</p>
+      <div class="cta-row"><a class="btn btn-dark btn-lg" href="#start" data-need="Bid management and leveling">Get a quote for bid management <span class="arr">→</span></a><a class="btn btn-outline btn-lg" href="#leveling">See how leveling works</a></div>
+      
+    </div>
+  </section>  <section class="sec tint" id="deliverable">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2 class="sec-title">What you get</h2></div>
+        
+      </div>
+      <div class="cols cols-3"><div><span class="k">01</span><h3>Bid package</h3><p>Bill of quantities, specs and drawings in one organized issue, with bidder instructions and a single bid form.</p></div><div><span class="k">02</span><h3>Bidder questions answered</h3><p>Questions from all bidders collected, answered with the design team, and issued to everyone.</p></div><div><span class="k">03</span><h3>Comparison report</h3><p>Bids checked for completeness, exclusions and qualifications, leveled against the estimate, with outliers flagged and our recommendation.</p></div></div>
+    </div>
+  </section>  <section class="sec" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2 class="sec-title">How it works</h2></div>
+        
+      </div>
+      <ol class="hproc"><li><h3>Tell us about the bid</h3><p>Where the drawings are, which bidders you want, and the bid date.</p></li><li><h3>Get a proposal</h3><p>What we’ll manage, fee and schedule.</p></li><li><h3>We run the bid</h3><p>Package out, questions answered, bids leveled, and the report in your hands before you award.</p></li></ol>
     </div>
   </section>  <section class="sec tint" id="leveling">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">Bid leveling</p><h2 class="sec-title">The low bid <span class="accent">isn’t always low.</span></h2></div>
-        
+        <div><h2 class="sec-title">Why we level against the estimate</h2></div>
+        <p class="sec-sub">The low bid as submitted isn’t always the low bid for the same scope.</p>
       </div>
-      <div class="lev" id="lev">
+      <div class="lev fit" id="lev">
         <div class="lev-top"><p>Three bids for the same job, in $ thousands. Switch between the bids as submitted and leveled for exclusions. Illustrative example.</p>
           <div class="seg" data-seg="lev" data-cls="levelled" role="group" aria-label="View"><button type="button" data-val="0" aria-pressed="true">As submitted</button><button type="button" data-val="1" aria-pressed="false">Leveled</button></div></div>
         <div class="sheet-scroll"><table>
@@ -182,40 +197,12 @@
         </table></div>
         <p class="lev-note">Once excluded scope is filled in from the estimate, the low bid as submitted becomes the highest.</p>
       </div>
-    </div>
-  </section>  <section class="sec" id="process">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">What’s included</p><h2 class="sec-title">From bid package <span class="accent">to recommendation.</span></h2></div>
-        
-      </div>
-      <ol class="hproc">
-        <li><h3>Bid package</h3><p>Bill of quantities, specs and drawings in one organized issue, with bidder instructions and a single bid form.</p></li>
-        <li><h3>Bidder questions</h3><p>Questions from all bidders collected, answered with the design team, and issued to everyone.</p></li>
-        <li><h3>Leveling and report</h3><p>Completeness, exclusions and qualifications checked, bids leveled against the estimate, outliers flagged, report with a recommendation.</p></li>
-      </ol>
-    </div>
-  </section>  <section class="sec tint" id="why">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">Why Ladder</p><h2 class="sec-title">An estimating firm <span class="accent">with its own AI.</span></h2></div>
-        <p class="sec-sub">Our AI reads and measures the whole set, which no one has time for in bid week. Our cost professionals make the judgment calls software can’t.</p>
-      </div>
-      <div class="cols why"><div><span class="k">01</span><h3>Every sheet read</h3><p>Our AI agents read every drawing, spec section and addendum, and keep a list of what was read, used or set aside, and why.</p></div><div><span class="k">02</span><h3>Every quantity sourced</h3><p>Each line points to its sheet, revision and calculation. Check us without asking.</p></div><div><span class="k">03</span><h3>A professional owns it</h3><p>A cost professional leads each project, makes the calls, reviews before delivery, and is named in your proposal.</p></div><div><span class="k">04</span><h3>Faster, not thinner</h3><p>Measuring is fast, so the time goes into review, RFIs and pricing.</p></div></div>
       <p style="margin-top:1.2rem"><a class="link-arrow" href="../approach/">How we work with AI →</a></p>
-    </div>
-  </section>  <section class="sec" id="more">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><h2 class="sec-title">Keep <span class="accent">reading</span></h2></div>
-        
-      </div>
-<div class="gcards"><a class="gcard" href="../quantity-takeoff/"><span class="k">Service</span><h3>Bill of quantities for bidding</h3><p>Bids compare cleanly when every bidder prices the same bill of quantities.</p><span class="go">Read →</span></a><a class="gcard" href="../cost-estimates/"><span class="k">Service</span><h3>Estimate before bid</h3><p>The basis every bid is checked against.</p><span class="go">Read →</span></a><a class="gcard" href="../guides/bid-leveling/"><span class="k">Worked example</span><h3>Why bids come in 30% apart</h3><p>Four bids on one package, and how leveling changed who was low.</p><span class="go">Read →</span></a></div>
     </div>
   </section>  <section class="sec tint" id="faq">
     <div class="wrap split top">
-      <div><h2 class="sec-title">Questions about <span class="accent">bid management</span></h2></div>
-      <div class="faq faq-card"><details><summary>What does bid management include?</summary><div class="a">The bid package (bill of quantities, specs and drawings), distribution to the bidders you approve, bidder questions collected and answered with the design team, and bids checked and leveled line by line and against the estimate.</div></details><details><summary>What is bid leveling?</summary><div class="a">Contractor bids rarely cover exactly the same scope. Leveling fills excluded or unpriced scope from the estimate so you compare the same scope. The low bid as submitted is not always low once that’s done.</div></details><details><summary>Who picks the winner?</summary><div class="a">You do. The report shows the comparison, the gaps, the qualifications and our recommendation; the decision stays with the owner.</div></details><details><summary>Can we order leveling only?</summary><div class="a">Yes. If you already have bids, we check and level them against the bill of quantities and an estimate, and return a comparison report.</div></details></div>
+      <div><h2 class="sec-title">Questions about bid management</h2></div>
+      <div class="faq faq-card"><details><summary>What is bid leveling?</summary><div class="a">Contractor bids rarely cover exactly the same scope. Leveling fills excluded or unpriced scope from the estimate so you compare the same scope. The low bid as submitted is not always low once that’s done. See a <a href="../guides/bid-leveling/">worked example with four bids</a>.</div></details><details><summary>Who picks the winner?</summary><div class="a">You do. The report shows the comparison, the gaps, the qualifications and our recommendation; the decision stays with the owner.</div></details><details><summary>Can we order leveling only?</summary><div class="a">Yes. If you already have bids, we check and level them against the bill of quantities and an estimate, and return a comparison report.</div></details><details><summary>What does it cost and how long does it take?</summary><div class="a">It depends on the size of the package, the number of bidders and the bid schedule. We send a proposal with fee and schedule before any work starts.</div></details></div>
     </div>
   </section>  <section class="sec" id="start">
     <div class="wrap">

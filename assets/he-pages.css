@@ -523,3 +523,20 @@ table.hboq{width:100%;border-collapse:collapse;font-size:.88rem;min-width:760px}
 .hc .lv-bar{background:var(--blue)}
 .hc .lv-val{color:var(--ink)}
 @media (max-width:640px){.cf-gs,.hc-in{grid-template-columns:1fr}.cf-out b{font-size:1.1rem}}
+/* EN service pages: 3-col points, captions, fold-out, tables that fit phones */
+.cols.cols-3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.cols.cols-3{grid-template-columns:1fr}.cols.cols-3>div{border-inline-start:0!important}.cols.cols-3>div+div{border-top:1px solid var(--line)}}
+.fit{margin-top:1.4rem}
+.fit table.mx{min-width:0}
+.fig-cap{font-size:.85rem;color:var(--ink-3);margin-top:.6rem}
+.more-box{margin-top:1.4rem}
+.more-box>summary{cursor:pointer;font-weight:600;padding:.6rem 0}
+@media (max-width:640px){
+  .fit table.mx,.fit table.mx tbody,.fit table.mx tr,.fit table.mx th,.fit table.mx td{display:block;width:auto}
+  .fit table.mx thead{display:none}
+  .fit table.mx tr{padding:.7rem .9rem;border-bottom:1px solid var(--line)}
+  .fit table.mx th,.fit table.mx td{border:0;padding:.1rem 0;text-align:start}
+  .lev.fit table{min-width:0;font-size:.74rem}
+  .lev.fit th,.lev.fit td{padding:.5rem .35rem}
+  .lev.fit .adj{white-space:normal}
+}

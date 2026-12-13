@@ -79,7 +79,7 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Takeoff & BOQ",
+     "name": "Quantity takeoff",
      "item": "https://getladder.ai/quantity-takeoff/"
     },
     {
@@ -100,7 +100,7 @@
      "name": "How is a review different from a new takeoff?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A review works on the estimate or takeoff you already have: we keep its structure, numbering and wording and mark what to fix, add or ask. If the existing document is too thin to review, we say so in the proposal and suggest the cheaper route."
+      "text": "A review works on the estimate or takeoff you already have: we keep its structure, numbering and wording and mark what to fix, add or ask. If the existing document is too thin to review, we say so in the proposal and suggest a new takeoff instead."
      }
     },
     {
@@ -121,10 +121,10 @@
     },
     {
      "@type": "Question",
-     "name": "What do we get back?",
+     "name": "What does it cost and how long does it take?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Your workbook with changes marked, and a findings sheet: line, finding, source, proposed correction and status. Questions are written as RFIs you can send as they are."
+      "text": "It depends on the size of the estimate, how much of it we re-measure, and how complete the set is. We send scope, fee and delivery date before any work starts."
      }
     }
    ]
@@ -140,7 +140,6 @@
     <a class="brand" href="../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="../quantity-takeoff/">Takeoff & BOQ</a>
       <a href="../#services">Services</a>
       <a href="../sample/">Sample</a>
       <a href="../approach/">How we work</a>
@@ -157,30 +156,17 @@
 <main id="top">
   <section class="hp-hero">
     <div class="wrap">
-      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Ladder</a></li><li><a href="../quantity-takeoff/">Takeoff & BOQ</a></li><li aria-current="page">Estimate & takeoff review</li></ol>
-      <h1>Estimate and takeoff review, <span class="accent">before bid day.</span></h1>
-      <p class="lede">Have an estimate or takeoff from a consultant, a sub or last month’s version of the set? Our cost professionals check it against the drawings and specs: quantities, missing or duplicated scope, and units and descriptions that don’t match the design. You get it back in its original structure, with a finding and a source for every change.</p>
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Ladder</a></li><li><a href="../quantity-takeoff/">Quantity takeoff</a></li><li aria-current="page">Estimate & takeoff review</li></ol>
+      <h1>Estimate and takeoff review, <span class="accent">before bid day</span></h1>
+      <p class="lede">We check an existing estimate or takeoff against the drawings and specs, and return it in its original structure with a finding and a source for every change. Fee and delivery date confirmed before any work starts.</p>
       <div class="cta-row"><a class="btn btn-dark btn-lg" href="#start" data-need="Review of an existing estimate or takeoff">Send it for review <span class="arr">→</span></a><a class="btn btn-outline btn-lg" href="../sample/">See a sample estimate</a></div>
-      <ul class="hp-facts"><li>Keeps your structure</li><li>Source for every finding</li><li>For owners before issue, GCs before bid</li></ul>
+      
     </div>
-  </section>  <section class="sec tint" id="checks">
+  </section>  <section class="sec tint" id="deliverable">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">What we check</p><h2 class="sec-title">Four checks, <span class="accent">on every review.</span></h2></div>
-        
-      </div>
-      <div class="cols">
-        <div><span class="k">01</span><h3>Quantities</h3><p>Lines that carry most of the cost, re-measured from the drawings and compared with what’s in the estimate.</p></div>
-        <div><span class="k">02</span><h3>Completeness</h3><p>Work shown in the drawings or specs with no line in the estimate, and lines that appear twice.</p></div>
-        <div><span class="k">03</span><h3>Consistency</h3><p>Description, unit and spec reference of each line against what’s drawn and what Division 01 requires.</p></div>
-        <div><span class="k">04</span><h3>Pricing</h3><p>If the estimate is priced: rates out of range for the scope, and allowances that should be measured.</p></div>
-      </div>
-    </div>
-  </section>  <section class="sec" id="findings">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">What a finding looks like</p><h2 class="sec-title">What it said, <span class="accent">what we found, and where.</span></h2></div>
-        <p class="sec-sub">Three examples. In a real report, each finding links to its sheet and spec section.</p>
+        <div><h2 class="sec-title">What you get</h2></div>
+        <p class="sec-sub">Your workbook with changes marked, and a findings sheet: line, finding, source, proposed correction and status. Questions come as RFIs you can send as they are. Three example findings:</p>
       </div>
       <div class="diff">
 <article class="dcard"><div class="dcard-h"><b><span class="hboq"><span class="code">09 29 00</span></span> Gypsum board partitions</b><span class="pill ok">Corrected</span></div>
@@ -191,27 +177,26 @@
 <div class="dgrid"><div><h4>In the original</h4><span class="was">No closers</span></div><div><h4>Finding</h4>Spec includes a closer in set 4; the door schedule leaves it out.</div><div><h4>Source</h4><span class="hboq"><span class="ref">Spec 08 71 00 · A-601</span></span></div><div><h4>After review</h4><span class="now">Pending answer</span></div></div></article>
       </div>
     </div>
-  </section>  <section class="sec tint" id="why">
+  </section>  <section class="sec" id="process">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">Why Ladder</p><h2 class="sec-title">An estimating firm <span class="accent">with its own AI.</span></h2></div>
-        <p class="sec-sub">Our AI reads and measures the whole set, which no one has time for in bid week. Our cost professionals make the judgment calls software can’t.</p>
-      </div>
-      <div class="cols why"><div><span class="k">01</span><h3>Every sheet read</h3><p>Our AI agents read every drawing, spec section and addendum, and keep a list of what was read, used or set aside, and why.</p></div><div><span class="k">02</span><h3>Every quantity sourced</h3><p>Each line points to its sheet, revision and calculation. Check us without asking.</p></div><div><span class="k">03</span><h3>A professional owns it</h3><p>A cost professional leads each project, makes the calls, reviews before delivery, and is named in your proposal.</p></div><div><span class="k">04</span><h3>Faster, not thinner</h3><p>Measuring is fast, so the time goes into review, RFIs and pricing.</p></div></div>
-      <p style="margin-top:1.2rem"><a class="link-arrow" href="../approach/">How we work with AI →</a></p>
-    </div>
-  </section>  <section class="sec" id="more">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><h2 class="sec-title">Keep <span class="accent">reading</span></h2></div>
+        <div><h2 class="sec-title">How it works</h2></div>
         
       </div>
-<div class="gcards"><a class="gcard" href="../guides/drawing-spec-conflicts/"><span class="k">Guide</span><h3>When drawings and specs disagree</h3><p>One conflict from start to finish: how we found it, the RFI, and what changed.</p><span class="go">Read →</span></a><a class="gcard" href="../quantity-takeoff/"><span class="k">Service</span><h3>New quantity takeoff</h3><p>When there’s no takeoff yet, or the existing one is too thin to review.</p><span class="go">Read →</span></a><a class="gcard" href="../sample/"><span class="k">Sample</span><h3>Sample estimate</h3><p>Lines with the drawing and calculation behind each quantity.</p><span class="go">Read →</span></a></div>
+      <ol class="hproc"><li><h3>Send the estimate and the set</h3><p>A link to a folder with the existing estimate or takeoff and the drawings and specs it was based on.</p></li><li><h3>Get a proposal</h3><p>Review depth, fee and delivery date. If the estimate is too thin to review, we tell you here.</p></li><li><h3>Receive the marked workbook</h3><p>Your file in its original structure, with the findings sheet and RFIs.</p></li></ol>
+    </div>
+  </section>  <section class="sec tint" id="different">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2 class="sec-title">What we check</h2></div>
+        
+      </div>
+      <div class="cols cols-4"><div><span class="k">01</span><h3>Quantities</h3><p>Lines that carry most of the cost, re-measured from the drawings and compared with what’s in the estimate.</p></div><div><span class="k">02</span><h3>Completeness</h3><p>Work shown in the drawings or specs with no line in the estimate, and lines that appear twice.</p></div><div><span class="k">03</span><h3>Consistency</h3><p>Description, unit and spec reference of each line against what’s drawn and what Division 01 requires.</p></div><div><span class="k">04</span><h3>Pricing</h3><p>If the estimate is priced: rates out of range for the scope, and allowances that should be measured.</p></div></div><p style="margin-top:1.2rem"><a class="link-arrow" href="../approach/">How we work with AI →</a></p>
     </div>
   </section>  <section class="sec tint" id="faq">
     <div class="wrap split top">
-      <div><h2 class="sec-title">Questions about <span class="accent">reviews</span></h2></div>
-      <div class="faq faq-card"><details><summary>How is a review different from a new takeoff?</summary><div class="a">A review works on the estimate or takeoff you already have: we keep its structure, numbering and wording and mark what to fix, add or ask. If the existing document is too thin to review, we say so in the proposal and suggest the cheaper route.</div></details><details><summary>Do you check every line or a sample?</summary><div class="a">Depth is set in the proposal. Typically we re-measure the lines that carry most of the cost, check completeness against the full set, and check structure, units and descriptions throughout.</div></details><details><summary>We’re a GC. Is this useful before we bid?</summary><div class="a">Yes. When the owner’s quantities are off, it affects your number and your pay applications. The review shows where quantities are high or low against the drawings, and what’s missing, before bid day.</div></details><details><summary>What do we get back?</summary><div class="a">Your workbook with changes marked, and a findings sheet: line, finding, source, proposed correction and status. Questions are written as RFIs you can send as they are.</div></details></div>
+      <div><h2 class="sec-title">Questions about reviews</h2></div>
+      <div class="faq faq-card"><details><summary>How is a review different from a new takeoff?</summary><div class="a">A review works on the estimate or takeoff you already have: we keep its structure, numbering and wording and mark what to fix, add or ask. If the existing document is too thin to review, we say so in the proposal and suggest a <a href="../quantity-takeoff/">new takeoff</a> instead.</div></details><details><summary>Do you check every line or a sample?</summary><div class="a">Depth is set in the proposal. Typically we re-measure the lines that carry most of the cost, check completeness against the full set, and check structure, units and descriptions throughout.</div></details><details><summary>We’re a GC. Is this useful before we bid?</summary><div class="a">Yes. When the owner’s quantities are off, it affects your number and your pay applications. The review shows where quantities are high or low against the drawings, and what’s missing, before bid day.</div></details><details><summary>What does it cost and how long does it take?</summary><div class="a">It depends on the size of the estimate, how much of it we re-measure, and how complete the set is. We send scope, fee and delivery date before any work starts.</div></details></div>
     </div>
   </section>  <section class="sec" id="start">
     <div class="wrap">
