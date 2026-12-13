@@ -57,12 +57,12 @@ main += sec("scope", "What’s included", 'Which trades <span class="accent">go 
         </tbody></table></div>
       <div class="mx-legend"><span class="st in">Included</span><span class="st sep">Quoted separately</span><span class="st out">Not currently</span></div>''')
 main += sec("who", "Who it’s for", 'One takeoff, <span class="accent">four uses.</span>', "", '<div class="uc">' +
-            uc("General contractors", "Bidding a job", "Bid day is close and your estimators are on three other bids.", "Quantities by division with draft RFIs before the RFI cutoff, priced or ready for your sub numbers.", "Quantity takeoff / bill of quantities", "General contractor") +
+            uc("General contractors", "Bidding a job", "Bid day is close and your estimators are tied up on three other bids.", "Quantities by division with draft RFIs before the RFI cutoff, priced or ready for your sub numbers.", "Quantity takeoff / bill of quantities", "General contractor") +
             uc("Owner’s reps and project managers", "Issuing a bid", "You need a bill of quantities so bids come back comparable.", "An unpriced BOQ for bidders and an independent estimate to level bids against.", "Quantity takeoff / bill of quantities", "Owner’s rep or project manager") +
             uc("Owners and developers", "Need a number before deciding", "What will this cost, based on the drawings you have today?", "A priced takeoff with totals by division and the assumptions behind them.", "Bid estimate (priced)", "Owner or developer") +
             uc("Architects", "Completing the bid set", "The owner asked for quantities with the bid documents.", "A takeoff that matches drawings and specs, plus the conflicts found between them.", "Quantity takeoff / bill of quantities", "Architect or engineer") + '</div>', tint=True)
 main += why_block(P)
-main += sec("fees", "Fee and delivery", 'A proposal for your project, <span class="accent">before we start.</span>', "No generic price list. We look at the set and come back with a number and a date that fit it.", '''      <ol class="hproc">
+main += sec("fees", "Fee and delivery", 'A proposal for your project, <span class="accent">before we start.</span>', "We don’t use a price list. We look at your set and come back with a fee and a date that fit it.", '''      <ol class="hproc">
         <li><h3>Send a link to the set</h3><p>Drive, Dropbox or BuildingConnected, with the bid date and what you need: priced or unpriced.</p></li>
         <li><h3>Get a proposal</h3><p>Scope by trade, what’s excluded, fee and delivery date. If something’s missing, we say what and how it affects the work.</p></li>
         <li><h3>Approve and receive the takeoff</h3><p>Excel workbook, draft RFIs and assumptions log, and marked-up drawings or pricing if ordered.</p></li>
@@ -70,7 +70,7 @@ main += sec("fees", "Fee and delivery", 'A proposal for your project, <span clas
       <ul class="drivers"><li>Number of trades</li><li>Size, floors and repetition</li><li>How complete the set is</li><li>New takeoff or review</li><li>Priced or unpriced</li><li>Bid date</li></ul>''')
 main += sec("more", "", 'Keep <span class="accent">reading</span>', "", related(P, [
     ("sample/", "Sample", "Sample estimate", "Lines with the drawing, calculation and review result behind each quantity."),
-    ("guides/bid-set-checklist/", "Checklist", "What to send for a takeoff", "An interactive checklist for the bid set."),
+    ("guides/drawing-spec-conflicts/", "Worked example", "When drawings and specs disagree", "Three conflicts, $121,000 of scope, and what to carry after the RFI deadline."),
     ("guides/estimate-cost-and-timing/", "Guide", "What an estimate costs", "What drives the fee and the delivery date.")]), tint=True)
 main += faq_html(FAQ, 'Questions about <span class="accent">takeoffs</span>', lang=EN)
 main += intake(lang=EN)
@@ -118,7 +118,7 @@ page(P, "Construction estimate and takeoff review | Ladder",
 P = "cost-estimates/"
 CR = [("", "Ladder"), (P, "Cost estimates")]
 FAQ = [
-    ("How accurate is an early-stage estimate?", "It depends on how much of the project is defined. So every estimate lists what was measured from drawings, what was carried as a parameter, and which decisions are still open. You see what could move the number, not just the number."),
+    ("How accurate is an early-stage estimate?", "It depends on how much of the project is defined. So every estimate lists what was measured from drawings, what was carried as a parameter, and which decisions are still open, so you can see what could move the number."),
     ("What pricing do you use?", "Sources agreed for the project: our cost database, regional cost data, supplier and sub quotes, or your historicals. The source is noted on each line."),
     ("Can you follow AACE estimate classes?", "Yes, when you ask for it. We state the class, the design maturity it reflects and the basis of estimate."),
     ("Can you update the estimate as design develops?", "Yes. An update builds on the last one: what changed in the design, what it does to cost, and where the design is over budget."),
@@ -185,7 +185,7 @@ lev = f'''      <div class="lev" id="lev">
             <td class="n"><span class="rank first" data-rank-a="1" data-rank-b="3">1</span>{B("12,240","13,870")}</td>
             <td class="n"><span class="rank" data-rank-a="2" data-rank-b="1">2</span>13,770</td></tr></tfoot>
         </table></div>
-        <p class="lev-note">The low bid as submitted becomes the highest once excluded scope is filled in. That’s why we compare the same scope, not just the bottom line.</p>
+        <p class="lev-note">Once excluded scope is filled in from the estimate, the low bid as submitted becomes the highest.</p>
       </div>'''
 main = hero(P, CR, 'Bid management <span class="accent">and bid leveling</span>',
             "From bill of quantities to recommendation: we assemble the bid package, collect bidder questions and answer them with the design team, and level bids line by line and against the estimate. The report shows where bids that look alike cover different scope.",
@@ -201,7 +201,7 @@ main += why_block(P, tint=True)
 main += sec("more", "", 'Keep <span class="accent">reading</span>', "", related(P, [
     ("quantity-takeoff/", "Service", "Bill of quantities for bidding", "A common bill of quantities is what makes bids comparable."),
     ("cost-estimates/", "Service", "Estimate before bid", "The basis every bid is checked against."),
-    ("guides/bid-set-checklist/", "Checklist", "What goes in the bid set", "An interactive checklist for the bid set.")]))
+    ("guides/bid-leveling/", "Worked example", "Why bids come in 30% apart", "Four bids on one package, and how leveling changed who was low.")]))
 main += faq_html(FAQ, 'Questions about <span class="accent">bid management</span>', lang=EN)
 main += intake('Tell us about <span class="accent">the bid.</span>', "Where the drawings are, how many bidders and the bid date. We’ll come back with a proposal, fee and schedule.", lang=EN)
 page(P, "Bid management and bid leveling services | Ladder",

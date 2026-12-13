@@ -19,9 +19,9 @@
 
 ## Guides (English)
 
-- [What to send for a quantity takeoff or bid estimate](https://getladder.ai/guides/bid-set-checklist/): interactive bid-set checklist and what changes when something is missing.
-- [What a construction estimate costs, and how long it takes](https://getladder.ai/guides/estimate-cost-and-timing/): fee and timeline drivers, comparing estimating proposals.
-- [When the drawings and specs disagree](https://getladder.ai/guides/drawing-spec-conflicts/): worked example from conflict to RFI to estimate change.
+- [Why bids on the same drawings come in 30% apart](https://getladder.ai/guides/bid-leveling/): worked bid leveling example, where exclusions, allowances, plugged numbers and scope split hide.
+- [What a construction estimate costs, and how long it takes](https://getladder.ai/guides/estimate-cost-and-timing/): a 40,000 SF project hour by hour, what moves the hours, same-size buildings compared, comparing estimating proposals.
+- [When the drawings and specs disagree](https://getladder.ai/guides/drawing-spec-conflicts/): three conflicts in one bid set, how bidders read them, RFIs, and what to carry after the RFI deadline.
 
 ## Israel (Hebrew pages)
 
@@ -31,7 +31,7 @@
 - [ניהול מכרזים והשוואת הצעות](https://getladder.ai/he/tender-management/): Tender package, bidder questions, and bid leveling against the estimate, with a comparison report.
 - [איך אנחנו עובדים עם AI](https://getladder.ai/he/approach/): Hebrew version of how Ladder's quantity surveyors work with its AI agents.
 - [כתב כמויות לדוגמה באקסל](https://getladder.ai/he/sample/): Illustrative sample BOQ (residential building) with drawing, calculation and review result per row; Excel, PDF and a blank BOQ template.
-- [מדריכים](https://getladder.ai/he/guides/): What to send before a tender BOQ (interactive checklist), what a BOQ costs and how long it takes, and handling conflicts between drawings, specification and BOQ.
+- [מדריכים](https://getladder.ai/he/guides/): Conflicts between drawings, specification and BOQ, comparing contractor bids on the same BOQ, and what a BOQ costs and how long it takes.
 
 ## Company
 

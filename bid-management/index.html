@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/site.css?v=7" />
-  <link rel="stylesheet" href="../assets/world.css?v=22" />
-  <link rel="stylesheet" href="../assets/he-pages.css?v=9" />
+  <link rel="stylesheet" href="../assets/world.css?v=23" />
+  <link rel="stylesheet" href="../assets/he-pages.css?v=13" />
 
   <script type="application/ld+json">
 {
@@ -180,7 +180,7 @@
             <td class="n"><span class="rank first" data-rank-a="1" data-rank-b="3">1</span><span data-a="12,240" data-b="13,870">12,240</span></td>
             <td class="n"><span class="rank" data-rank-a="2" data-rank-b="1">2</span>13,770</td></tr></tfoot>
         </table></div>
-        <p class="lev-note">The low bid as submitted becomes the highest once excluded scope is filled in. That’s why we compare the same scope, not just the bottom line.</p>
+        <p class="lev-note">Once excluded scope is filled in from the estimate, the low bid as submitted becomes the highest.</p>
       </div>
     </div>
   </section>  <section class="sec" id="process">
@@ -210,7 +210,7 @@
         <div><h2 class="sec-title">Keep <span class="accent">reading</span></h2></div>
         
       </div>
-<div class="gcards"><a class="gcard" href="../quantity-takeoff/"><span class="k">Service</span><h3>Bill of quantities for bidding</h3><p>A common bill of quantities is what makes bids comparable.</p><span class="go">Read →</span></a><a class="gcard" href="../cost-estimates/"><span class="k">Service</span><h3>Estimate before bid</h3><p>The basis every bid is checked against.</p><span class="go">Read →</span></a><a class="gcard" href="../guides/bid-set-checklist/"><span class="k">Checklist</span><h3>What goes in the bid set</h3><p>An interactive checklist for the bid set.</p><span class="go">Read →</span></a></div>
+<div class="gcards"><a class="gcard" href="../quantity-takeoff/"><span class="k">Service</span><h3>Bill of quantities for bidding</h3><p>A common bill of quantities is what makes bids comparable.</p><span class="go">Read →</span></a><a class="gcard" href="../cost-estimates/"><span class="k">Service</span><h3>Estimate before bid</h3><p>The basis every bid is checked against.</p><span class="go">Read →</span></a><a class="gcard" href="../guides/bid-leveling/"><span class="k">Worked example</span><h3>Why bids come in 30% apart</h3><p>Four bids on one package, and how leveling changed who was low.</p><span class="go">Read →</span></a></div>
     </div>
   </section>  <section class="sec tint" id="faq">
     <div class="wrap split top">
@@ -231,57 +231,16 @@
             <input type="hidden" name="_subject" value="Quote request from getladder.ai" />
             <input type="hidden" name="language" value="en" />
             <input type="hidden" name="page" class="f-page" value="" />
+            <input type="hidden" name="need" id="f-need" value="" />
+            <input type="hidden" name="role" id="f-role" value="" />
             <div class="row">
               <div class="field"><label for="f-name">Full name <em>*</em></label><input id="f-name" name="name" autocomplete="name" required /></div>
-              <div class="field"><label for="f-phone">Phone <em>*</em></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" required /></div>
+              <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
             </div>
-            <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
-            <div class="row">
-              <div class="field"><label for="f-role">Your role <em>*</em></label>
-                <select id="f-role" name="role" required>
-                  <option value="">Select</option>
-                  <option>General contractor</option>
-                  <option>Owner or developer</option>
-                  <option>Owner’s rep or project manager</option>
-                  <option>Architect or engineer</option>
-                  <option>Estimator or cost consultant</option>
-                  <option>Other</option>
-                </select>
-              </div>
-              <div class="field"><label for="f-need">What do you need? <em>*</em></label>
-                <select id="f-need" name="need" required>
-                  <option value="">Select</option>
-                  <option>Quantity takeoff / bill of quantities</option>
-                  <option>Bid estimate (priced)</option>
-                  <option>Review of an existing estimate or takeoff</option>
-                  <option>Bid management and leveling</option>
-                  <option>Design-stage cost estimate</option>
-                  <option>Not sure yet</option>
-                </select>
-              </div>
-            </div>
-            <div class="row">
-              <div class="field"><label for="f-type">Project type</label>
-                <select id="f-type" name="project_type">
-                  <option value="">Select</option>
-                  <option>Multifamily residential</option>
-                  <option>Commercial or office</option>
-                  <option>K-12 or higher education</option>
-                  <option>Healthcare</option>
-                  <option>Industrial or warehouse</option>
-                  <option>Renovation or tenant fit-out</option>
-                  <option>Other</option>
-                </select>
-              </div>
-              <div class="field"><label for="f-size">Approx. size <span>(SF)</span></label><input id="f-size" name="size_sf" inputmode="numeric" placeholder="48,000" /></div>
-            </div>
-            <div class="row">
-              <div class="field"><label for="f-deadline">Bid date</label><input id="f-deadline" type="date" name="deadline" /></div>
-              <div class="field"><label for="f-link">Link to the drawings</label><input id="f-link" type="text" inputmode="url" name="plans_link" placeholder="Drive / Dropbox / BuildingConnected" /></div>
-            </div>
-            <div class="field"><label for="f-msg">Anything else we should know <span>(optional)</span></label><textarea id="f-msg" name="message"></textarea></div>
+            <div class="field"><label for="f-phone">Phone <span>(optional)</span></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" /></div>
+            <div class="field"><label for="f-msg">Tell us about the project <em>*</em></label><textarea id="f-msg" name="message" required placeholder="Project type, what you need, bid date. Paste a link to the drawings if you have one."></textarea></div>
             <button type="submit" class="btn btn-dark">Send <span class="arr">→</span></button>
-            <p class="note"><em>*</em> Required. No drawings handy? Send without a link and we’ll ask by email.</p>
+            <p class="note"><em>*</em> Required.</p>
             <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
           <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
@@ -301,7 +260,7 @@
         <p>United States · Israel</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../estimate-review/">Estimate & takeoff review</a></li><li><a href="../cost-estimates/">Cost estimates</a></li><li><a href="./">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../guides/bid-set-checklist/">What to send for a takeoff</a></li><li><a href="../guides/estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../guides/drawing-spec-conflicts/">When drawings and specs disagree</a></li><li><a href="../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">How we work with AI</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../estimate-review/">Estimate & takeoff review</a></li><li><a href="../cost-estimates/">Cost estimates</a></li><li><a href="./">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../guides/drawing-spec-conflicts/">When drawings and specs disagree</a></li><li><a href="../guides/bid-leveling/">Why bids come in 30% apart</a></li><li><a href="../guides/estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">How we work with AI</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>

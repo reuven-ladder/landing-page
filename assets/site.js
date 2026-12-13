@@ -71,6 +71,25 @@
     });
   });
 
+  document.querySelectorAll('.svt').forEach(function (t) {
+    var hl = document.createElement('i'); hl.className = 'svt-hl'; hl.setAttribute('aria-hidden', 'true'); t.prepend(hl);
+    var notes = t.querySelectorAll('.svt-notes li'), ph = t.querySelectorAll('.svt-ph span');
+    var rtl = getComputedStyle(t).direction === 'rtl', cur = -1;
+    function set(p) {
+      if (p === cur) return; cur = p;
+      t.classList.toggle('hov', p >= 0);
+      if (p >= 0) t.style.setProperty('--c', p);
+      var d = p < 0 ? -1 : (rtl ? 5 - p : p);
+      notes.forEach(function (n, i) { n.classList.toggle('on', i === d); });
+      ph.forEach(function (n, i) { n.classList.toggle('on', i === d); });
+    }
+    t.addEventListener('mousemove', function (e) {
+      var r = t.getBoundingClientRect();
+      set(Math.max(0, Math.min(5, Math.floor((e.clientX - r.left) / r.width * 6))));
+    });
+    t.addEventListener('mouseleave', function () { set(-1); });
+  });
+
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

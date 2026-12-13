@@ -17,14 +17,14 @@
     gtag('config', GA_ID);
   </script>
   <title>When the drawings and specs disagree: from conflict to RFI | Ladder</title>
-  <meta name="description" content="A worked example of a drawing–specification conflict in a bid set: door hardware closers in the spec but not the schedule, how the RFI was written, what changed in the estimate, and the conflicts worth looking for before bid day." />
+  <meta name="description" content="A worked example of drawing and spec conflicts in a bid set, with an interactive bid picker: three conflicts, $121,000 of scope, how three bidders read them, the RFIs, what to carry after the RFI deadline, and where conflicts cluster." />
   <meta name="theme-color" content="#fafaf7" />
   <link rel="canonical" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
   <link rel="alternate" hreflang="en" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
   <link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/plan-spec-boq-conflicts/" />
   <link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/drawing-spec-conflicts/" />
   <meta property="og:title" content="When the drawings and specs disagree: from conflict to RFI | Ladder" />
-  <meta property="og:description" content="A worked example of a drawing–specification conflict in a bid set: door hardware closers in the spec but not the schedule, how the RFI was written, what changed in the estimate, and the conflicts worth looking for before bid day." />
+  <meta property="og:description" content="A worked example of drawing and spec conflicts in a bid set, with an interactive bid picker: three conflicts, $121,000 of scope, how three bidders read them, the RFIs, what to carry after the RFI deadline, and where conflicts cluster." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://getladder.ai/guides/drawing-spec-conflicts/" />
@@ -36,8 +36,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/site.css?v=7" />
-  <link rel="stylesheet" href="../../assets/world.css?v=22" />
-  <link rel="stylesheet" href="../../assets/he-pages.css?v=9" />
+  <link rel="stylesheet" href="../../assets/world.css?v=23" />
+  <link rel="stylesheet" href="../../assets/he-pages.css?v=13" />
 
   <script type="application/ld+json">
 {
@@ -47,10 +47,10 @@
    "@type": "Article",
    "@id": "https://getladder.ai/guides/drawing-spec-conflicts/#article",
    "headline": "When the drawings and specs disagree: from conflict to RFI",
-   "description": "A worked example of a drawing–specification conflict in a bid set: door hardware closers in the spec but not the schedule, how the RFI was written, what changed in the estimate, and the conflicts worth looking for before bid day.",
+   "description": "A worked example of drawing and spec conflicts in a bid set, with an interactive bid picker: three conflicts, $121,000 of scope, how three bidders read them, the RFIs, what to carry after the RFI deadline, and where conflicts cluster.",
    "inLanguage": "en",
-   "datePublished": "2026-12-05",
-   "dateModified": "2026-12-05",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
    "url": "https://getladder.ai/guides/drawing-spec-conflicts/",
    "author": {
     "@id": "https://getladder.ai/#org"
@@ -113,15 +113,34 @@
     <div class="wrap">
       <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../../">Ladder</a></li><li><a href="../">Guides</a></li><li aria-current="page">Drawings vs specs</li></ol>
       <h1>When the drawings and specs disagree: <span class="accent">from conflict to RFI</span></h1>
-      <p class="lede">One conflict from start to finish: what we found, why it changes the bids, how the RFI was written, and what changed in the estimate.</p>
+      <p class="lede">Three conflicts in one bid set. Three bidders read them three ways, and the low bid came in $92,000 short of what the documents require.</p>
       
-      <aside class="tldr"><h2>In short</h2><ul><li>A drawing–spec conflict usually changes unit price or scope, not just the count.</li><li>A line that goes out ambiguous invites different readings from bidders, and change orders later.</li><li>A good RFI quotes both sources, says what it affects and proposes a default.</li></ul></aside><p class="meta-line">Ladder · cost estimating firm · updated December 2026</p>
+      <aside class="tldr"><h2>In short</h2><ul><li>On a complete set, most of the spread between bids comes from how bidders read conflicts, not from pricing.</li><li>A conflict changes the unit price or the knock-on scope more often than the count.</li><li>Before the RFI deadline, ask. After it, choose on purpose: qualify, carry an allowance, price an alternate or carry the worst case.</li></ul></aside><p class="meta-line">Ladder · cost estimating firm · updated December 2026</p>
     </div>
   </section>  <section class="sec" id="content">
     <div class="wrap art">
       <div class="ph">
-<h2 id="case">The case</h2>
-<p>A three-story building going out to bid. In Division 08, hardware set 4 covers twelve doors. When our openings agent read the set, two documents said different things:</p>
+<p class="story"><b>Three bids came back on the same set.</b> On three lines alone they were $74,000 apart, and the low bidder was $92,000 short of what the documents, read together, actually require. Nobody made an arithmetic error. Each bidder read the same three conflicts differently and priced the reading that suited them, and the owner, comparing totals, saw a clear winner.</p>
+<p>The project is a three-story, 38,000 SF office and retail building, issued as a bid set plus one addendum. On the first read our agents flagged 41 places where two documents disagree. Most were cosmetic: a room name that changed between plan and finish schedule, a detail tag pointing to the wrong sheet. Three of them moved money, and each moved it in a different way, which is why they’re worth following one at a time.</p>
+<p class="ex-note">Illustrative example on a composite project. Figures are rounded and are not from a single client job.</p>
+<h2 id="reading">Choose your reading</h2>
+<p>Before the detail, try being the bidder. For each conflict, pick how you’d carry it, or load how each of the three bidders read the set. The gap at the right is what doesn’t disappear when you leave it out of a bid: it comes back after award, when the competition is over.</p>
+<div class="lv cf" data-req="121480">
+<div class="cf-pre"><span>Read it like:</span><button type="button" data-p="0,0,0">Bidder A</button><button type="button" data-p="2,1,1">Bidder B</button><button type="button" data-p="1,1,0">Bidder C</button><button type="button" data-p="2,1,2">The full set</button></div>
+<div class="cf-gs"><fieldset class="cf-g"><legend>1 · Closers, hardware set 4</legend><label class="cf-o"><input type="radio" name="cf0" value="0" checked /><span>Follow the schedule: no closers<small>$0</small></span></label><label class="cf-o"><input type="radio" name="cf0" value="4320" /><span>Closers on the 8 rated doors<small>$4,320</small></span></label><label class="cf-o"><input type="radio" name="cf0" value="6480" /><span>Follow the spec: all 12<small>$6,480</small></span></label></fieldset><fieldset class="cf-g"><legend>2 · Roof insulation</legend><label class="cf-o"><input type="radio" name="cf1" value="0" checked /><span>Follow the detail: 3″ polyiso<small>$0</small></span></label><label class="cf-o"><input type="radio" name="cf1" value="44000" /><span>Follow the spec: 5.5″ + cover board<small>$44,000</small></span></label></fieldset><fieldset class="cf-g"><legend>3 · RTU resize, Addendum 1</legend><label class="cf-o"><input type="radio" name="cf2" value="29000" checked /><span>Bigger units only<small>$29,000</small></span></label><label class="cf-o"><input type="radio" name="cf2" value="53000" /><span>Units and electrical<small>$53,000</small></span></label><label class="cf-o"><input type="radio" name="cf2" value="71000" /><span>Units, electrical and steel<small>$71,000</small></span></label></fieldset></div>
+<div class="cf-out"><div><small>Your bid carries</small><b class="cf-c">$0</b></div><div><small>The set requires</small><b>$121,480</b></div><div class="cf-gap"><small>Arrives later as change orders</small><b class="cf-g2">$0</b></div></div>
+<div class="lv-track cf-track"><div class="lv-bar cf-bar"></div></div>
+</div>
+<script>
+(function(){var w=document.currentScript.previousElementSibling,req=+w.dataset.req,gs=w.querySelectorAll(".cf-g");
+function f(n){return "$"+n.toLocaleString("en-US")}
+function draw(){var c=0;gs.forEach(function(g){c+=+g.querySelector("input:checked").value});w.querySelector(".cf-c").textContent=f(c);w.querySelector(".cf-g2").textContent=f(req-c);w.querySelector(".cf-bar").style.width=(c/req*100)+"%";w.classList.toggle("is-full",c===req)}
+w.querySelectorAll("input").forEach(function(i){i.addEventListener("change",draw)});
+w.querySelectorAll(".cf-pre button").forEach(function(b){b.addEventListener("click",function(){b.dataset.p.split(",").forEach(function(v,i){gs[i].querySelectorAll("input")[+v].checked=true});draw()})});
+draw();})();
+</script>
+<h2 id="three">Three conflicts, three kinds of money</h2>
+<p>The first conflict is the smallest and the least negotiable. Hardware set 4 covers twelve doors. Spec section 08 71 00 lists a closer in the set; the door schedule on A-601 shows none. It looks like a coin toss until you open the life-safety plan, G-101, and see that eight of those twelve doors are 90-minute openings. A rated door needs a self-closing device whatever the schedule says, so at least eight closers aren’t a matter of reading at all. They’re required by code, and the fire marshal will not sign off without them. At about $540 a door installed, all twelve come to $6,480. The amount is small but certain: a bidder who prices zero will get it back as a change order.</p>
 <div class="vs">
 <figure><svg viewBox="0 0 300 170" role="img" aria-label="Door schedule A-601: hardware set 4 doors with no closer" xmlns="http://www.w3.org/2000/svg">
 <rect x="1" y="1" width="298" height="168" fill="#fff" stroke="#1a1a1a"/>
@@ -137,31 +156,32 @@
 </svg><figcaption><b>The drawings:</b> the door schedule on A-601 shows no closer for set 4.</figcaption></figure>
 <figure><div class="spec">08 71 00 Door Hardware, §2.4<br/><br/>Hardware set 4: hinges, lockset, <mark>closer</mark>, kick plate, silencers.</div><figcaption><b>The spec:</b> section 08 71 00 includes a closer in set 4.</figcaption></figure>
 </div>
-<h2 id="matters">Why it matters</h2>
-<p>Twelve closers is not a big number. But some of those doors are fire-rated, and a rated door needs a closer whatever the schedule says. If the estimate follows the schedule, the closers show up later as a change order. If it follows the spec on every door, it may carry closers the design didn’t intend.</p>
-<p>And if the line goes out ambiguous, each bidder picks the reading that suits them, and the bids no longer cover the same thing.</p>
-<h2 id="question">How to ask</h2>
-<p>A good RFI quotes both sources, says what it affects, and proposes a default. This is the one that went out:</p>
-<div class="callout"><b>RFI #9 · Closers, hardware set 4</b><br/>Spec 08 71 00 §2.4 includes a closer in hardware set 4. The door schedule on A-601 shows none. Eight of the twelve set 4 doors are fire-rated per the life-safety plan (G-101). Please confirm closers on the remaining four. Until answered, the estimate carries closers on the eight rated doors.</div>
-<h2 id="change">What changes in the estimate</h2>
-<ol class="flow">
-<li><b>Before the answer</b>Closers priced on the 8 rated doors. The other 4 are marked open, with the assumption written in the log.</li>
-<li><b>The answer</b>The architect confirms closers on all set 4 doors and updates the schedule in the next issue.</li>
-<li><b>The update</b>The line goes from 8 to 12, the RFI closes with its date and answer, and the source column points to the new revision.</li>
-</ol>
-<p>You can see this kind of line, with its sources, in the <a href="../../approach/#check">how we work</a> page and the <a href="../../sample/">sample estimate</a>.</p>
-<h2 id="types">Conflicts worth looking for</h2>
-<table><thead><tr><th>Conflict</th><th>Example</th><th>What usually changes</th></tr></thead><tbody>
-<tr><td>Drawing vs spec</td><td>Hardware in a set, roofing layers, insulation thickness</td><td>Unit price</td></tr>
-<tr><td>Plan vs schedule</td><td>Window count on a floor vs the window schedule</td><td>Quantity</td></tr>
-<tr><td>Architectural vs structural</td><td>Wall thickness or an opening that doesn’t match</td><td>Quantity, sometimes description</td></tr>
-<tr><td>Between revisions</td><td>A sheet reissued without updating the sheets that reference it</td><td>Quantity, description or both</td></tr>
-<tr><td>Addendum vs schedule</td><td>Equipment resized in an addendum but not in the schedule</td><td>Unit price</td></tr>
-</tbody></table>
-<div class="callout warn"><b>On order of precedence:</b> the contract or Division 01 usually says which document governs when they conflict. Even where it does, it’s cheaper to ask before bid day than to argue about it during construction.</div>
-      <div class="next"><a href="../../estimate-review/"><small>The service</small><b>Estimate and takeoff review</b></a><a href="../bid-set-checklist/"><small>Guide</small><b>What to send for a takeoff</b></a></div>
+<p>The RFI that went out shows what a useful question looks like. It quoted both sources, said what the conflict affected, and proposed a default, so the design team only had to answer yes or no:</p>
+<div class="callout"><b>RFI #9 · Closers, hardware set 4</b><br/>Spec 08 71 00 §2.4 includes a closer in hardware set 4. The door schedule on A-601 shows none. Eight of the twelve set 4 doors are fire-rated per G-101. Please confirm closers on the remaining four. Until answered, the estimate carries closers on the eight rated doors.</div>
+<p>The second conflict is the one takeoff software can’t see. Detail 5/A-501 shows a single-ply membrane over 3 inches of polyiso. Spec section 07 54 23 calls for two layers totalling 5.5 inches, with a half-inch cover board, sized to meet the energy code. Every bidder measured the same 14,200 SF of roof, and the takeoffs matched to the foot. The estimates didn’t, because the spec assembly costs about $3.10 more per square foot: $44,000 on the field of the roof alone.</p>
+<div class="vs">
+<figure><svg viewBox="0 0 300 170" role="img" aria-label="Roof detail 5/A-501: single-ply membrane over 3 inch polyiso" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="298" height="168" fill="#fff" stroke="#1a1a1a"/>
+<text x="16" y="24" font-family="monospace" font-size="11" fill="#333">5/A-501 · ROOF AT PARAPET</text>
+<path d="M30 140H270" stroke="#1a1a1a" stroke-width="6"/>
+<rect x="30" y="112" width="240" height="22" fill="rgba(194,65,12,.08)" stroke="#c2410c" stroke-dasharray="5 3"/>
+<path d="M30 110H270" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M270 60V140" stroke="#1a1a1a" stroke-width="10"/>
+<g font-family="monospace" font-size="11" fill="#1a1a1a"><text x="40" y="104">SINGLE-PLY MEMBRANE</text><text x="40" y="127" fill="#c2410c" font-weight="700">3" POLYISO</text><text x="40" y="160">METAL DECK</text></g>
+</svg><figcaption><b>The drawings:</b> detail 5/A-501 shows single-ply over 3″ polyiso.</figcaption></figure>
+<figure><div class="spec">07 54 23 TPO Roofing, §2.3<br/><br/>Insulation: <mark>two layers polyiso, 5.5″ total</mark>, staggered joints, ½″ <mark>cover board</mark>, fully adhered.</div><figcaption><b>The spec:</b> two layers and a cover board, sized to the energy code R-value.</figcaption></figure>
+</div>
+<p>And the gap doesn’t stop at the field. Another two and a half inches of insulation lifts the roof surface, so the parapet flashing gets taller, the wood blocking at every curb and edge gets deeper, and the drain bodies may need extension rings. Each of those is a few hundred dollars. Together they’re the reason a “same quantity” conflict deserves an RFI. Here the spec is almost certainly right, since the thinner assembly would fail the energy calculation, which means Bidder A either lost money on the roof or planned to recover it later.</p>
+<blockquote class="pull">The document that governs is clear. It just only describes the first domino.</blockquote>
+<p>The third conflict is the expensive one, and it came from an addendum. Addendum 1 upsized two rooftop units from 15 to 25 tons. The mechanical schedule was revised by narrative. The electrical and structural sheets were not reissued. Bigger units mean heavier curbs and added framing at two bays, about $18,000 on S-301; larger feeders, breakers and disconnects, about $24,000 across E-201 and the panel schedule; and the units themselves, $29,000. Bidder A priced the units. Bidder B priced the units and the electrical. Nobody priced the steel, because nobody draws steel that isn’t on a sheet. It’s the classic addendum conflict: the document that governs is clear, it just only describes the first domino. The question worth asking of every addendum is what else it changes, and whether that sheet was reissued.</p>
+
+<h2 id="after">When the RFI deadline has passed</h2>
+<p>The question deadline usually falls a week before bid day, and the answers arrive in the last addendum, or not at all. So a conflict is often still open when the number has to go in, and there are four ways to carry it. You can qualify the bid (“excludes closers not shown on the schedule”), which works when the owner reads qualifications carefully and fails when, as often happens, they’re ignored at award and argued about later. You can carry an allowance, which suits scope that’s real but undefined, at the cost of handing the owner a soft number to push on. You can price an alternate, the cleanest choice when both readings are reasonable, as the roof was before anyone checked the energy calculation. Or you can carry the worst case, which is right for code and life-safety items like the closers, and for conflicts where the governing document is clear, like the addendum, even though it may price you above bidders who didn’t look.</p>
+<p>Our own default follows from that: the worst case on code-driven items, an alternate on cost-driven ones, and every open conflict written into the estimate log with its source sheets, so whoever reads the number knows what it assumes. You can see that log format in the <a href="../../sample/">sample estimate</a>.</p>
+<p>Many bidders lean on the order of precedence instead. The general conditions or Division 01 usually rank the documents: addenda over earlier documents, specs over drawings, large-scale details over small ones. That settles which document governs. It doesn’t tell you what the full scope is. In the rooftop unit case the addendum governs and nobody disputes it, yet the steel still isn’t drawn anywhere, and no precedence clause will put it into anyone’s bid. Precedence helps you win the argument during construction; finding the conflict before bid day avoids the argument. In our experience the places to look first are the same on almost every job: hardware sets against the door schedule and life-safety plan, roof and waterproofing assemblies against energy compliance, equipment schedules after an addendum, finish legends against room finish schedules, and any sheet reissued without the sheets that reference it.</p>
+      <div class="next"><a href="../../estimate-review/"><small>The service</small><b>Estimate and takeoff review</b></a><a href="../bid-leveling/"><small>Next guide</small><b>Why bids come in 30% apart</b></a></div>
       </div>
-      <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#case">The case</a></li><li><a href="#matters">Why it matters</a></li><li><a href="#question">How to ask</a></li><li><a href="#change">What changes</a></li><li><a href="#types">Conflicts to look for</a></li></ol></nav>
+      <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#reading">Choose your reading</a></li><li><a href="#three">Three conflicts</a></li><li><a href="#after">After the RFI deadline</a></li></ol></nav>
     </div>
   </section>
   <section class="sec" id="start">
@@ -178,57 +198,16 @@
             <input type="hidden" name="_subject" value="Quote request from getladder.ai" />
             <input type="hidden" name="language" value="en" />
             <input type="hidden" name="page" class="f-page" value="" />
+            <input type="hidden" name="need" id="f-need" value="" />
+            <input type="hidden" name="role" id="f-role" value="" />
             <div class="row">
               <div class="field"><label for="f-name">Full name <em>*</em></label><input id="f-name" name="name" autocomplete="name" required /></div>
-              <div class="field"><label for="f-phone">Phone <em>*</em></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" required /></div>
+              <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
             </div>
-            <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
-            <div class="row">
-              <div class="field"><label for="f-role">Your role <em>*</em></label>
-                <select id="f-role" name="role" required>
-                  <option value="">Select</option>
-                  <option>General contractor</option>
-                  <option>Owner or developer</option>
-                  <option>Owner’s rep or project manager</option>
-                  <option>Architect or engineer</option>
-                  <option>Estimator or cost consultant</option>
-                  <option>Other</option>
-                </select>
-              </div>
-              <div class="field"><label for="f-need">What do you need? <em>*</em></label>
-                <select id="f-need" name="need" required>
-                  <option value="">Select</option>
-                  <option>Quantity takeoff / bill of quantities</option>
-                  <option>Bid estimate (priced)</option>
-                  <option>Review of an existing estimate or takeoff</option>
-                  <option>Bid management and leveling</option>
-                  <option>Design-stage cost estimate</option>
-                  <option>Not sure yet</option>
-                </select>
-              </div>
-            </div>
-            <div class="row">
-              <div class="field"><label for="f-type">Project type</label>
-                <select id="f-type" name="project_type">
-                  <option value="">Select</option>
-                  <option>Multifamily residential</option>
-                  <option>Commercial or office</option>
-                  <option>K-12 or higher education</option>
-                  <option>Healthcare</option>
-                  <option>Industrial or warehouse</option>
-                  <option>Renovation or tenant fit-out</option>
-                  <option>Other</option>
-                </select>
-              </div>
-              <div class="field"><label for="f-size">Approx. size <span>(SF)</span></label><input id="f-size" name="size_sf" inputmode="numeric" placeholder="48,000" /></div>
-            </div>
-            <div class="row">
-              <div class="field"><label for="f-deadline">Bid date</label><input id="f-deadline" type="date" name="deadline" /></div>
-              <div class="field"><label for="f-link">Link to the drawings</label><input id="f-link" type="text" inputmode="url" name="plans_link" placeholder="Drive / Dropbox / BuildingConnected" /></div>
-            </div>
-            <div class="field"><label for="f-msg">Anything else we should know <span>(optional)</span></label><textarea id="f-msg" name="message"></textarea></div>
+            <div class="field"><label for="f-phone">Phone <span>(optional)</span></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" /></div>
+            <div class="field"><label for="f-msg">Tell us about the project <em>*</em></label><textarea id="f-msg" name="message" required placeholder="Project type, what you need, bid date. Paste a link to the drawings if you have one."></textarea></div>
             <button type="submit" class="btn btn-dark">Send <span class="arr">→</span></button>
-            <p class="note"><em>*</em> Required. No drawings handy? Send without a link and we’ll ask by email.</p>
+            <p class="note"><em>*</em> Required.</p>
             <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
           <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
@@ -248,7 +227,7 @@
         <p>United States · Israel</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../estimate-review/">Estimate & takeoff review</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../bid-set-checklist/">What to send for a takeoff</a></li><li><a href="../estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="./">When drawings and specs disagree</a></li><li><a href="../../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../estimate-review/">Estimate & takeoff review</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="./">When drawings and specs disagree</a></li><li><a href="../bid-leveling/">Why bids come in 30% apart</a></li><li><a href="../estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
@@ -258,7 +237,6 @@
 </footer>
 
 <script src="../../assets/intake.js?v=2"></script>
-<script src="../../assets/he-interact.js?v=2"></script>
 <script src="../../assets/site.js?v=3"></script>
 </body>
 </html>

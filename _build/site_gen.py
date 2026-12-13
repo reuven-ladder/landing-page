@@ -6,7 +6,7 @@ import json, os, pathlib, re
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://getladder.ai"
-TODAY = "2026-12-05"
+TODAY = "2026-12-13"
 HERE = pathlib.Path(__file__).parent
 FORMS = {"he": (HERE / "intake_form.html").read_text(), "en": (HERE / "intake_form_en.html").read_text()}
 
@@ -14,7 +14,7 @@ FORMS = {"he": (HERE / "intake_form.html").read_text(), "en": (HERE / "intake_fo
 PAIRS = {
     "he/": "", "he/boq/": "quantity-takeoff/", "he/boq-review/": "estimate-review/", "he/cost-estimates/": "cost-estimates/",
     "he/tender-management/": "bid-management/", "he/sample/": "sample/", "he/guides/": "guides/",
-    "he/guides/tender-boq-checklist/": "guides/bid-set-checklist/", "he/guides/boq-cost-and-timing/": "guides/estimate-cost-and-timing/",
+    "he/guides/tender-bid-comparison/": "guides/bid-leveling/", "he/guides/boq-cost-and-timing/": "guides/estimate-cost-and-timing/",
     "he/guides/plan-spec-boq-conflicts/": "guides/drawing-spec-conflicts/", "he/approach/": "approach/", "he/company/": "company/",
 }
 EN2HE = {v: k for k, v in PAIRS.items()}
@@ -53,7 +53,7 @@ L = {
                cta="לקבלת הצעת מחיר", menu="תפריט", main="ראשי", lang_label="שפה", home_label="Ladder דף הבית",
                loc="ישראל · ארה״ב", foot_brand="חברה להנדסה כלכלית מודרנית: שירותי כמאות וניהול מכרזים, עם טובי הכמאים בארץ וסוכני AI.", phone=("+972524732842", "+972-52-473-2842"),
                foot=[("שירותים", [("he/boq/", "הכנת כתב כמויות"), ("he/boq-review/", "בדיקת כתב כמויות"), ("he/cost-estimates/", "אומדני עלות"), ("he/tender-management/", "ניהול מכרזים והשוואת הצעות")]),
-                     ("מדריכים", [("he/guides/tender-boq-checklist/", "מה צריך להעביר להכנת כתב כמויות"), ("he/guides/boq-cost-and-timing/", "כמה עולה כתב כמויות"), ("he/guides/plan-spec-boq-conflicts/", "תוכנית, מפרט וכתב כמויות לא תואמים"), ("he/sample/", "כתב כמויות לדוגמה באקסל")]),
+                     ("מדריכים", [("he/guides/plan-spec-boq-conflicts/", "תוכנית, מפרט וכתב כמויות לא תואמים"), ("he/guides/tender-bid-comparison/", "למה הצעות במכרז רחוקות זו מזו"), ("he/guides/boq-cost-and-timing/", "כמה עולה כתב כמויות"), ("he/sample/", "כתב כמויות לדוגמה באקסל")]),
                      ("Ladder", [("he/approach/", "איך אנחנו עובדים עם AI"), ("he/#about", "אודות"), ("he/#faq", "שאלות נפוצות"), ("he/company/#careers", "קריירה"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
                legal=("מדיניות פרטיות", "תנאי שימוש"), crumbs="פירורי לחם", locale="he_IL", talk="מעדיפים לדבר?", book="לתיאום שיחה", arrow="←",
                write="אפשר גם לכתוב ל-", call="או להתקשר ל-", toc="בעמוד הזה", tldr="בקצרה", read="לקריאה", updated="Ladder · משרד כמאות · עודכן בדצמבר 2026",
@@ -63,7 +63,7 @@ L = {
                cta="Get a quote", menu="Menu", main="Main", lang_label="Language", home_label="Ladder home",
                loc="United States · Israel", foot_brand="A cost estimating firm with its own AI: quantity takeoffs, estimates and bid management.", phone=("+18455700597", "+1 (845) 570-0597"),
                foot=[("Services", [("quantity-takeoff/", "Quantity takeoff & BOQ"), ("estimate-review/", "Estimate & takeoff review"), ("cost-estimates/", "Cost estimates"), ("bid-management/", "Bid management & leveling")]),
-                     ("Guides", [("guides/bid-set-checklist/", "What to send for a takeoff"), ("guides/estimate-cost-and-timing/", "What an estimate costs"), ("guides/drawing-spec-conflicts/", "When drawings and specs disagree"), ("sample/", "Sample estimate")]),
+                     ("Guides", [("guides/drawing-spec-conflicts/", "When drawings and specs disagree"), ("guides/bid-leveling/", "Why bids come in 30% apart"), ("guides/estimate-cost-and-timing/", "What an estimate costs"), ("sample/", "Sample estimate")]),
                      ("Ladder", [("approach/", "How we work with AI"), ("#about", "About"), ("faq/", "FAQ"), ("company/#careers", "Careers"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
                legal=("Privacy Policy", "Terms of Use"), crumbs="Breadcrumb", locale="en_US", talk="Prefer to talk?", book="Book a call", arrow="→",
                write="You can also email ", call="or call ", toc="On this page", tldr="In short", read="Read", updated="Ladder · cost estimating firm · updated December 2026",
@@ -245,8 +245,8 @@ def page(p, title, desc, main, ld=(), og_title=None, scripts=("intake.js?v=2",),
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{a('site.css?v=7')}" />
-  <link rel="stylesheet" href="{a('world.css?v=22')}" />{rtl}
-  <link rel="stylesheet" href="{a('he-pages.css?v=8')}" />
+  <link rel="stylesheet" href="{a('world.css?v=23')}" />{rtl}
+  <link rel="stylesheet" href="{a('he-pages.css?v=13')}" />
 {"  <script>document.documentElement.classList.add('js')</script>" if js_class else ""}{extra_head}
   <script type="application/ld+json">
 {json.dumps(graph, ensure_ascii=False, indent=1)}

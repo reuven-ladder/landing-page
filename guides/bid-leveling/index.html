@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Analytics (GA4) -->
+  <script>
+    var GA_ID = 'G-2SN38LE7MF';
+    (function(){
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(s);
+    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+  </script>
+  <title>Bid leveling: why bids on the same drawings come in 30% apart | Ladder</title>
+  <meta name="description" content="A bid day leveling example with an interactive chart: four drywall bids from $612,000 to $801,000, the exclusions, allowances, plugged numbers, scope split and quantity gaps behind the spread, and how leveling changed who was low." />
+  <meta name="theme-color" content="#fafaf7" />
+  <link rel="canonical" href="https://getladder.ai/guides/bid-leveling/" />
+  <link rel="alternate" hreflang="en" href="https://getladder.ai/guides/bid-leveling/" />
+  <link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/tender-bid-comparison/" />
+  <link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/bid-leveling/" />
+  <meta property="og:title" content="Bid leveling: why bids on the same drawings come in 30% apart | Ladder" />
+  <meta property="og:description" content="A bid day leveling example with an interactive chart: four drywall bids from $612,000 to $801,000, the exclusions, allowances, plugged numbers, scope split and quantity gaps behind the spread, and how leveling changed who was low." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://getladder.ai/guides/bid-leveling/" />
+  <meta property="og:image" content="https://getladder.ai/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../../assets/world.css?v=23" />
+  <link rel="stylesheet" href="../../assets/he-pages.css?v=13" />
+
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://getladder.ai/guides/bid-leveling/#article",
+   "headline": "Why bids on the same drawings come in 30% apart",
+   "description": "A bid day leveling example with an interactive chart: four drywall bids from $612,000 to $801,000, the exclusions, allowances, plugged numbers, scope split and quantity gaps behind the spread, and how leveling changed who was low.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "url": "https://getladder.ai/guides/bid-leveling/",
+   "author": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "publisher": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "mainEntityOfPage": "https://getladder.ai/guides/bid-leveling/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ladder",
+     "item": "https://getladder.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://getladder.ai/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Bid leveling",
+     "item": "https://getladder.ai/guides/bid-leveling/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="topbar">
+    <a class="brand" href="../../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../../quantity-takeoff/">Takeoff & BOQ</a>
+      <a href="../../#services">Services</a>
+      <a href="../../sample/">Sample</a>
+      <a href="../../approach/">How we work</a>
+      <a href="../">Guides</a>
+      <a href="../../#about">About</a>
+      <span class="lang" aria-label="Language"><b aria-current="true">EN</b><a href="../../he/guides/tender-bid-comparison/" hreflang="he" lang="he">עברית</a></span>
+      <span class="btns">
+        <a class="btn btn-dark btn-sm" href="#start">Get a quote</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hp-hero">
+    <div class="wrap">
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../../">Ladder</a></li><li><a href="../">Guides</a></li><li aria-current="page">Bid leveling</li></ol>
+      <h1>Why bids on the same drawings <span class="accent">come in 30% apart</span></h1>
+      <p class="lede">Bid day. Four drywall numbers, $189,000 apart. Two hours later the low bidder wasn’t low.</p>
+      
+      <aside class="tldr"><h2>In short</h2><ul><li>Raw bid totals almost never cover the same scope.</li><li>Leveling means pricing what each bid left out, against your own takeoff.</li><li>The gaps hide in exclusions, allowances, round numbers, quantity and scope split.</li></ul></aside><p class="meta-line">Ladder · cost estimating firm · updated December 2026</p>
+    </div>
+  </section>  <section class="sec" id="content">
+    <div class="wrap art">
+      <div class="ph">
+<p class="story"><b>Bid day, 1:40 pm.</b> The general contractor’s estimator has four numbers on the screen for the drywall and framing package, and the prime bid is due at 4:00. The low one is $612,000. The high one is $801,000. Between the lowest sub and the next one sits $43,000, which is exactly the kind of money that wins a hard-bid job when it goes straight into the prime number. Every instinct on a bid day says to plug the low number and move on to the next package.</p>
+<p>The four subs bid the same drawings, the same specs and the same addendum. A 31% spread on identical documents almost always means the subs priced different scope, and the cover letters, exclusions and quantities say where. The estimator has a little over two hours to find it.</p>
+<p class="ex-note">Illustrative example on a composite project. Figures are rounded and are not from a single client job.</p>
+<h2 id="low">The low bid wasn’t low</h2>
+<p>Before the details, here’s where the afternoon ends up. Each toggle below is one gap the estimator found: something a bid left out, priced as a guess, or counted twice. Turn them on one at a time and watch the bars, and the low bidder, move.</p>
+<div class="lv" data-bids="612000,655000,703000,801000">
+<div class="lv-head"><span class="lv-status">As submitted: 31% spread</span><button type="button" class="lv-all">Level all</button></div>
+<div class="lv-bars"><div class="lv-row" data-i="0"><span class="lv-name">Sub A</span><div class="lv-track"><div class="lv-bar" style="width:0"></div><span class="lv-val">$612,000</span></div><span class="lv-tag">low</span></div><div class="lv-row" data-i="1"><span class="lv-name">Sub B</span><div class="lv-track"><div class="lv-bar" style="width:0"></div><span class="lv-val">$655,000</span></div><span class="lv-tag">low</span></div><div class="lv-row" data-i="2"><span class="lv-name">Sub C</span><div class="lv-track"><div class="lv-bar" style="width:0"></div><span class="lv-val">$703,000</span></div><span class="lv-tag">low</span></div><div class="lv-row" data-i="3"><span class="lv-name">Sub D</span><div class="lv-track"><div class="lv-bar" style="width:0"></div><span class="lv-val">$801,000</span></div><span class="lv-tag">low</span></div></div>
+<div class="lv-toggles"><label class="lv-t"><input type="checkbox" data-b="0" data-d="28000" /><span><b>A excludes firestopping</b><small>Firestopping “by others” → +$28k</small></span></label><label class="lv-t"><input type="checkbox" data-b="0" data-d="24000" /><span><b>A’s patching allowance is too low</b><small>Patching allowance $10k vs $34k real → +$24k</small></span></label><label class="lv-t"><input type="checkbox" data-b="0" data-d="25000" /><span><b>A is 9,000 SF of board short</b><small>Missed corridor ceiling and shafts → +$25k</small></span></label><label class="lv-t"><input type="checkbox" data-b="1" data-d="16000" /><span><b>B plugged the Level 5 finish</b><small>Round $50k plug vs $66k measured → +$16k</small></span></label><label class="lv-t"><input type="checkbox" data-b="3" data-d="-38000" /><span><b>D includes door install from another package</b><small>Frames and doors already in carpentry → −$38k</small></span></label><label class="lv-t"><input type="checkbox" data-b="3" data-d="-19000" /><span><b>D priced overtime the schedule doesn’t need</b><small>Overtime premium → −$19k</small></span></label></div>
+</div>
+<script>
+(function(){var w=document.currentScript.previousElementSibling,bids=w.dataset.bids.split(",").map(Number),rows=w.querySelectorAll(".lv-row"),cbs=w.querySelectorAll("input"),st=w.querySelector(".lv-status"),all=w.querySelector(".lv-all"),MIN=500000,MAX=820000;
+function f(n){return "$"+n.toLocaleString("en-US")}
+function draw(){var t=bids.slice(),on=0;cbs.forEach(function(c){if(c.checked){t[+c.dataset.b]+=+c.dataset.d;on++}});var lo=Math.min.apply(0,t),hi=Math.max.apply(0,t);
+rows.forEach(function(r,i){r.querySelector(".lv-bar").style.width=((t[i]-MIN)/(MAX-MIN)*100)+"%";r.querySelector(".lv-val").textContent=f(t[i]);r.classList.toggle("is-low",t[i]===lo)});
+st.textContent=(on?(on===cbs.length?"Fully leveled: ":"Leveling: "):"As submitted: ")+Math.round((hi/lo-1)*100)+"% spread";all.textContent=on===cbs.length?"Reset":"Level all"}
+cbs.forEach(function(c){c.addEventListener("change",draw)});all.addEventListener("click",function(){var s=!Array.prototype.every.call(cbs,function(c){return c.checked});cbs.forEach(function(c){c.checked=s});draw()});
+requestAnimationFrame(draw);})();
+</script>
+<p>With every gap priced, the spread falls from 31% to 11%, and the order changes. Sub B is now low by $18,000. Sub A, who looked $43,000 cheaper than B at 1:40, turns out to be $18,000 more expensive. None of the subs made an arithmetic error, and none of them was trying to hide anything. They read the same package differently, and the totals on the bid form don’t show that.</p>
+
+<h2 id="gaps">Two hours, six gaps</h2>
+<p>The estimator starts with the cover letters. Sub A’s says “firestopping by others,” which sounds harmless until you ask who the others are. There’s no firestopping package on this job, so the others are the general contractor. Head-of-wall joints and penetrations at the rated partitions come to about $28,000, and if nobody carries them at bid they arrive later as a change order, with markup, at a point when nobody is competing for the work. An exclusion is a list of things you’re about to buy; the open question is from whom.</p>
+<p>The same letter carries a $10,000 allowance for patching around the MEP rough-in. The estimator’s own takeoff puts that work at $34,000. An allowance that low doesn’t cover the risk. It hands the risk back to the general contractor, and the sub bills the overrun later at time and material. Allowances make sense for work nobody can measure yet. When the scope is drawn, as it is here, the allowance should be replaced with a price, and the difference of $24,000 goes into A’s leveled number.</p>
+<blockquote class="pull">An exclusion, read properly, is a list of things you’re about to buy.</blockquote>
+<p>By 2:30 the estimator is on Sub B, whose bid looks clean apart from one line: $50,000 for Level 5 finish at the feature walls. Exactly $50,000. A real takeoff almost never lands on a round number, so a round number on a specialty finish usually means a guess made under time pressure. Measuring the feature walls gives 6,800 SF, about $66,000. B isn’t being dishonest, but the missing $16,000 still has to come from somewhere, and it’s better found now than in the first pay application.</p>
+<p>Back on Sub A, the quantities tell a story of their own. A’s board count is 9,000 SF lower than the other three, and the other three agree with each other within a few percent. When one bidder is far off and the rest cluster, the usual explanation is a missed area rather than a better method. A five-minute call (“what did you measure on A-202?”) confirms it: a corridor ceiling on level 2 and the shaft walls, about $25,000. Three gaps in, A’s $612,000 is really $689,000.</p>
+<p>Sub D, the high bidder, has the opposite problem. D included the installation of hollow metal frames and doors, which this project carries in the carpentry package. It’s generous, and it’s also $38,000 the owner would pay twice if D and the carpentry sub were both awarded as bid. D also priced overtime to meet “the schedule as shown,” but the schedule has float in the drywall window, so that $19,000 premium buys nothing. Both come out of D’s number, and both become questions for D before award. D drops to $744,000, still high, but no longer an outlier for reasons that have nothing to do with drywall.</p>
+
+<h2 id="takeoff">Level to your takeoff, not to the low bid</h2>
+<p>All of this worked for one reason: the estimator had a scope list of their own, built from their own takeoff. It’s the step most often skipped on a bid day. Leveling to the most complete bid trusts whoever made the fewest mistakes, and leveling to the low bid inherits all its gaps. Your own takeoff shows what each bid is missing; comparing bids to each other only shows how they differ.</p>
+<p>That’s also how we level bids at Ladder. The scope list comes from our takeoff, and every adjustment cites both the bid line and the drawing or spec behind our number, so anyone reading the table can check it. Questions go back to the subs before award, with the specific line and amount, so a sub who disagrees can show us their reading. If A really does have firestopping covered somewhere, or if their board count is right and ours is wrong, that’s what the call is for.</p>
+<p>At 3:55 the prime bid goes in with Sub B’s number, plus $16,000 to carry the Level 5 finish properly, and three questions on their way to A and D. Before plugging a number like that, the estimator asks four questions. Is every exclusion carried by another package or by the leveled number? Does each quantity match the takeoff, and where it doesn’t, is the reason known? Has every allowance on drawn scope been replaced with a price? And will the sub confirm the leveled scope in writing in the subcontract?</p>
+      <div class="next"><a href="../../bid-management/"><small>The service</small><b>Bid management and leveling</b></a><a href="../estimate-cost-and-timing/"><small>Next guide</small><b>What an estimate costs</b></a></div>
+      </div>
+      <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#low">The low bid wasn’t low</a></li><li><a href="#gaps">Two hours, six gaps</a></li><li><a href="#takeoff">Level to your takeoff</a></li></ol></nav>
+    </div>
+  </section>
+  <section class="sec" id="start">
+    <div class="wrap">
+      <div class="lead">
+        <div>
+          <h2 class="sec-title">Bids in? <span class="accent">We’ll level them.</span></h2>
+          <p class="sec-sub">Tell us about the project and add a link to the drawings. We’ll come back with scope, fee and delivery date.</p>
+          <p class="alt-cta">Prefer to talk? <a class="btn btn-outline btn-sm" href="https://calendar.app.google/ddxDKCrxcTo2gX5bA" target="_blank" rel="noopener">Book a call <span class="arr">→</span></a></p>
+          <p class="contact-alt">You can also email <a href="mailto:office@getladder.ai">office@getladder.ai</a> or call <a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a>.</p>
+        </div>
+        <div class="form">
+          <form id="projectForm" data-formspree="https://formspree.io/f/xgobzrwq" novalidate>
+            <input type="hidden" name="_subject" value="Quote request from getladder.ai" />
+            <input type="hidden" name="language" value="en" />
+            <input type="hidden" name="page" class="f-page" value="" />
+            <input type="hidden" name="need" id="f-need" value="" />
+            <input type="hidden" name="role" id="f-role" value="" />
+            <div class="row">
+              <div class="field"><label for="f-name">Full name <em>*</em></label><input id="f-name" name="name" autocomplete="name" required /></div>
+              <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
+            </div>
+            <div class="field"><label for="f-phone">Phone <span>(optional)</span></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" /></div>
+            <div class="field"><label for="f-msg">Tell us about the project <em>*</em></label><textarea id="f-msg" name="message" required placeholder="Project type, what you need, bid date. Paste a link to the drawings if you have one."></textarea></div>
+            <button type="submit" class="btn btn-dark">Send <span class="arr">→</span></button>
+            <p class="note"><em>*</em> Required.</p>
+            <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
+          </form>
+          <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="panel">
+    <div class="foot-grid foot-he">
+      <div class="foot-brand">
+        <a class="brand" href="../../" dir="ltr">Ladder<span class="accent">.</span></a>
+        <p>A cost estimating firm with its own AI: quantity takeoffs, estimates and bid management.</p>
+        <p>United States · Israel</p>
+        <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../estimate-review/">Estimate & takeoff review</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../drawing-spec-conflicts/">When drawings and specs disagree</a></li><li><a href="./">Why bids come in 30% apart</a></li><li><a href="../estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Ladder</span>
+      <span><a href="../../privacy-policy/">Privacy Policy</a> · <a href="../../terms-of-use/">Terms of Use</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/intake.js?v=2"></script>
+<script src="../../assets/site.js?v=3"></script>
+</body>
+</html>

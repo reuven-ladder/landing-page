@@ -3,6 +3,7 @@
   function pick(id, value) {
     var s = document.getElementById(id);
     if (!s || !value) return;
+    if (s.tagName === 'INPUT') { s.value = value; return; }
     for (var i = 0; i < s.options.length; i++) {
       if (s.options[i].text === value) { s.selectedIndex = i; return; }
     }

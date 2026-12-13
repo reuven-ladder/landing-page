@@ -2,57 +2,16 @@
             <input type="hidden" name="_subject" value="Quote request from getladder.ai" />
             <input type="hidden" name="language" value="en" />
             <input type="hidden" name="page" class="f-page" value="" />
+            <input type="hidden" name="need" id="f-need" value="" />
+            <input type="hidden" name="role" id="f-role" value="" />
             <div class="row">
               <div class="field"><label for="f-name">Full name <em>*</em></label><input id="f-name" name="name" autocomplete="name" required /></div>
-              <div class="field"><label for="f-phone">Phone <em>*</em></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" required /></div>
+              <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
             </div>
-            <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
-            <div class="row">
-              <div class="field"><label for="f-role">Your role <em>*</em></label>
-                <select id="f-role" name="role" required>
-                  <option value="">Select</option>
-                  <option>General contractor</option>
-                  <option>Owner or developer</option>
-                  <option>Owner’s rep or project manager</option>
-                  <option>Architect or engineer</option>
-                  <option>Estimator or cost consultant</option>
-                  <option>Other</option>
-                </select>
-              </div>
-              <div class="field"><label for="f-need">What do you need? <em>*</em></label>
-                <select id="f-need" name="need" required>
-                  <option value="">Select</option>
-                  <option>Quantity takeoff / bill of quantities</option>
-                  <option>Bid estimate (priced)</option>
-                  <option>Review of an existing estimate or takeoff</option>
-                  <option>Bid management and leveling</option>
-                  <option>Design-stage cost estimate</option>
-                  <option>Not sure yet</option>
-                </select>
-              </div>
-            </div>
-            <div class="row">
-              <div class="field"><label for="f-type">Project type</label>
-                <select id="f-type" name="project_type">
-                  <option value="">Select</option>
-                  <option>Multifamily residential</option>
-                  <option>Commercial or office</option>
-                  <option>K-12 or higher education</option>
-                  <option>Healthcare</option>
-                  <option>Industrial or warehouse</option>
-                  <option>Renovation or tenant fit-out</option>
-                  <option>Other</option>
-                </select>
-              </div>
-              <div class="field"><label for="f-size">Approx. size <span>(SF)</span></label><input id="f-size" name="size_sf" inputmode="numeric" placeholder="48,000" /></div>
-            </div>
-            <div class="row">
-              <div class="field"><label for="f-deadline">Bid date</label><input id="f-deadline" type="date" name="deadline" /></div>
-              <div class="field"><label for="f-link">Link to the drawings</label><input id="f-link" type="text" inputmode="url" name="plans_link" placeholder="Drive / Dropbox / BuildingConnected" /></div>
-            </div>
-            <div class="field"><label for="f-msg">Anything else we should know <span>(optional)</span></label><textarea id="f-msg" name="message"></textarea></div>
+            <div class="field"><label for="f-phone">Phone <span>(optional)</span></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" /></div>
+            <div class="field"><label for="f-msg">Tell us about the project <em>*</em></label><textarea id="f-msg" name="message" required placeholder="Project type, what you need, bid date. Paste a link to the drawings if you have one."></textarea></div>
             <button type="submit" class="btn btn-dark">Send <span class="arr">→</span></button>
-            <p class="note"><em>*</em> Required. No drawings handy? Send without a link and we’ll ask by email.</p>
+            <p class="note"><em>*</em> Required.</p>
             <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
           <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>

@@ -2,7 +2,7 @@
 """One-off edits to the hand-written English pages: home, approach, company. Safe to re-run."""
 import re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from site_gen import header, footer, why_block, REPO, FORMS
+from site_gen import header, footer, REPO, FORMS
 
 # ---------------- home
 p = REPO / "index.html"
@@ -10,29 +10,21 @@ s = p.read_text()
 s = re.sub(r'<header class="site-header">.*?</header>', lambda m: header("", "#start"), s, count=1, flags=re.S)
 s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda m: footer(""), s, count=1, flags=re.S)
 if "he-pages.css" not in s:
-    s = s.replace('<link rel="stylesheet" href="assets/world.css?v=22" />', '<link rel="stylesheet" href="assets/world.css?v=22" />\n  <link rel="stylesheet" href="assets/he-pages.css?v=8" />', 1)
+    s = s.replace('<link rel="stylesheet" href="assets/world.css?v=22" />', '<link rel="stylesheet" href="assets/world.css?v=22" />\n  <link rel="stylesheet" href="assets/he-pages.css?v=13" />', 1)
 for a, b in [('data-need="Takeoff &amp; bill of quantities"', 'data-need="Quantity takeoff / bill of quantities"'),
              ('data-need="Bid management"', 'data-need="Bid management and leveling"'),
              ('data-need="Cost estimate"', 'data-need="Design-stage cost estimate"')]:
     s = s.replace(a, b)
-links = [('<li>Bill of quantities priced from the agreed pricing sources</li>', ['<li class="srv-more"><a class="link-arrow" href="quantity-takeoff/">What’s in our takeoff →</a></li>', '<li class="srv-more"><a class="link-arrow" href="estimate-review/">Have an estimate? Get it reviewed →</a></li>']),
-         ('<li>Bid comparison report with a recommendation</li>', ['<li class="srv-more"><a class="link-arrow" href="bid-management/">How we level bids →</a></li>']),
-         ('<li>Basis of estimate: quantities, rates and assumptions</li>', ['<li class="srv-more"><a class="link-arrow" href="cost-estimates/">Estimates by design stage →</a></li>'])]
-for anchor, extra in links:
-    if extra[0] not in s:
-        assert anchor in s, anchor
-        s = s.replace(anchor, anchor + "\n            " + "\n            ".join(extra), 1)
-if 'id="why"' not in s:
-    s = s.replace("  <!-- ============ AUDIENCE ============ -->", why_block("") + "\n\n  <!-- ============ AUDIENCE ============ -->", 1)
+# service cards on the home page link their own pages; "Why Ladder" lives inside How we work
 if 'id="guides"' not in s:
     guides = '''  <!-- ============ GUIDES ============ -->
   <section class="sec tint" id="guides">
     <div class="wrap">
-      <div class="sec-head"><div><p class="sec-label">Guides</p><h2 class="sec-title">Before <span class="accent">bid day.</span></h2></div><p class="sec-sub">Answers to the questions that come up on every bid, usable without calling us.</p></div>
+      <div class="sec-head"><div><p class="sec-label">Guides</p><h2 class="sec-title">Before <span class="accent">bid day.</span></h2></div><p class="sec-sub">Answers to the questions that come up on every bid, written so you can use them without calling us.</p></div>
       <div class="gcards">
-        <a class="gcard" href="guides/bid-set-checklist/"><span class="k">Checklist</span><h3>What to send for a quantity takeoff</h3><p>Tick what you have and see what’s missing and what it changes.</p><span class="go">Open the checklist →</span></a>
-        <a class="gcard" href="guides/estimate-cost-and-timing/"><span class="k">Guide</span><h3>What an estimate costs, and how long it takes</h3><p>What drives the fee, and how to compare estimating proposals.</p><span class="go">Read →</span></a>
-        <a class="gcard" href="guides/drawing-spec-conflicts/"><span class="k">Worked example</span><h3>When the drawings and specs disagree</h3><p>One conflict, from finding to RFI to estimate.</p><span class="go">Read →</span></a>
+        <a class="gcard" href="guides/bid-leveling/"><span class="k">Worked example</span><h3>Why bids on the same drawings come in 30% apart</h3><p>Four drywall bids, and how leveling changed who was low.</p><span class="go">Read →</span></a>
+        <a class="gcard" href="guides/estimate-cost-and-timing/"><span class="k">Guide</span><h3>What an estimate costs, and how long it takes</h3><p>One 40,000 SF project hour by hour, and what moves the hours.</p><span class="go">Read →</span></a>
+        <a class="gcard" href="guides/drawing-spec-conflicts/"><span class="k">Worked example</span><h3>When the drawings and specs disagree</h3><p>Three conflicts, $121,000 of scope, and how three bidders read them.</p><span class="go">Read →</span></a>
       </div>
     </div>
   </section>
