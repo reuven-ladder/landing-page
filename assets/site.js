@@ -1,3 +1,25 @@
+// FAQ accordion: runs on its own so an error elsewhere can't stop it
+(function () {
+  function run() {
+    var groups = [];
+    document.querySelectorAll('details').forEach(function (d) {
+      if (groups.indexOf(d.parentNode) < 0) groups.push(d.parentNode);
+    });
+    groups.forEach(function (g) {
+      var items = Array.prototype.filter.call(g.children, function (c) { return c.tagName === 'DETAILS'; });
+      if (items.length < 2) return;
+      var open = items.filter(function (d) { return d.open; });
+      if (!open.length) items[0].open = true;
+      else open.slice(1).forEach(function (d) { d.open = false; });
+      items.forEach(function (d) {
+        d.addEventListener('toggle', function () {
+          if (d.open) items.forEach(function (o) { if (o !== d) o.open = false; });
+        });
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
 (function () {
   // Sticky header state
   var header = document.querySelector('.site-header');
@@ -58,7 +80,7 @@
         method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }
       }).then(function (r) {
         if (!r.ok) throw new Error('bad status');
-        if (box) { box.classList.add('sent'); var h = box.querySelector('.ok h3'); if (h) h.focus(); }
+        if (box) { box.classList.add('sent'); var h = box.querySelector('.ok .ok-title'); if (h) h.focus(); }
         if (window.gtag) {
           var g = function (n) { var el = form.querySelector('[name="' + n + '"]'); return el ? el.value : ''; };
           window.gtag('event', 'generate_lead', { form_id: form.id || 'form', need: g('need'), role: g('role'), project_type: g('project_type'), has_plans_link: g('plans_link') ? 'yes' : 'no', page_path: location.pathname });
@@ -92,4 +114,5 @@
 
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
+
 })();

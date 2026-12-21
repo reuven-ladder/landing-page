@@ -13,6 +13,7 @@ Generated pages
 - `python3 build_xlsx.py`, `build_template.py` → Hebrew sample Excel and blank template
 
 Hand-written pages, touched by scripts
+- `seo_pass.py` (run last, after any build): brand entity, company/approach/sample schema, Hebrew OG image, Hebrew bid-comparison FAQ, robots.txt. Idempotent.
 - `rechrome.py` re-applies the shared header and footer to /he/, /he/boq/, /he/company/ and the sample template
 - `en_home.py` applies the shared header, footer, intake form and links to /, /approach/, /company/
 

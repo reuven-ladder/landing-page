@@ -1,4 +1,19 @@
 User-agent: *
 Disallow: /approach-lab/
 
+# AI search and answer engines: welcome
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /approach-lab/
+
 Sitemap: https://getladder.ai/sitemap.xml

@@ -35,9 +35,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../assets/site.css?v=24" />
   <link rel="stylesheet" href="../assets/world.css?v=23" />
-  <link rel="stylesheet" href="../assets/he-pages.css?v=13" />
+  <link rel="stylesheet" href="../assets/he-pages.css?v=15" />
 
   <script type="application/ld+json">
 {
@@ -122,6 +122,23 @@
      }
     }
    ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://getladder.ai/bid-management/",
+   "url": "https://getladder.ai/bid-management/",
+   "name": "Bid management and bid leveling services | Ladder",
+   "inLanguage": "en",
+   "dateModified": "2026-12-21",
+   "about": {
+    "@id": "https://getladder.ai/bid-management/#service"
+   },
+   "isPartOf": {
+    "@id": "https://getladder.ai/#site"
+   },
+   "publisher": {
+    "@id": "https://getladder.ai/#org"
+   }
   }
  ]
 }
@@ -134,7 +151,7 @@
     <a class="brand" href="../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="../#services">Services</a>
+      <span class="nav-dd"><a href="../#services" class="nav-dd-top">Services</a><span class="nav-dd-menu"><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a><a href="../cost-estimates/">Cost estimates</a><a href="./" aria-current="page">Bid management & leveling</a><a href="../rebar-takeoff/">Rebar takeoff</a></span></span>
       <a href="../sample/">Sample</a>
       <a href="../approach/">How we work</a>
       <a href="../guides/">Guides</a>
@@ -153,12 +170,13 @@
       <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Ladder</a></li><li aria-current="page">Bid management</li></ol>
       <h1>Bid leveling that shows <span class="accent">who’s really low</span></h1>
       <p class="lede">Bids with similar totals often cover different scope. We assemble the bid package, run bidder questions with the design team, and level every bid line by line against the estimate, so you compare the same scope before you award.</p>
+      <p class="for-line">For owners and owner’s reps running a bid, or anyone holding bids that need leveling.</p>
       <div class="cta-row"><a class="btn btn-dark btn-lg" href="#start" data-need="Bid management and leveling">Get a quote for bid management <span class="arr">→</span></a><a class="btn btn-outline btn-lg" href="#leveling">See a leveled comparison</a></div>
       
     </div>
   </section>  <section class="svc-logos" aria-label="Clients">
     <div class="wrap"><p class="sec-label">Estimating for</p><div class="logo-row"><img src="../assets/logos/yorke-construction-corporation.png" alt="Yorke Construction Corporation" loading="lazy" /><img src="../assets/logos/glynn-group.png" alt="Glynn Group" loading="lazy" /><img src="../assets/logos/lema-construction.png" alt="LEMA Construction" loading="lazy" /><img src="../assets/logos/romsdahl-companies.png" alt="Romsdahl Companies" loading="lazy" /><img src="../assets/logos/ador-builders.png" alt="ADOR Builders" loading="lazy" /><img src="../assets/logos/ice-group-of-companies.png" alt="ICE Group of Companies" loading="lazy" /><img src="../assets/logos/matotah.png" alt="Matotah" loading="lazy" /><img src="../assets/logos/central-valley-hardware.png" alt="Central Valley Hardware" loading="lazy" /><img src="../assets/logos/artisan-design.png" alt="Artisan Design" loading="lazy" /><img src="../assets/logos/elysium.png" alt="Elysium" loading="lazy" /></div></div>
-  </section>  <section class="sec tint" id="leveling">
+  </section>  <section class="sec" id="leveling">
     <div class="wrap">
       <div class="sec-head">
         <div><p class="sec-label">What it looks like</p><h2 class="sec-title">The same bids, before and after leveling</h2></div>
@@ -184,14 +202,6 @@
         <p class="lev-note">Once excluded scope is filled in from the estimate, the low bid as submitted becomes the highest.</p>
       </div>
     </div>
-  </section>  <section class="sec" id="who">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">Who it’s for</p><h2 class="sec-title">Who uses bid management</h2></div>
-        
-      </div>
-      <div class="uc uc-3"><article><span class="who">Owners and developers</span><h3>Awarding a contract</h3><p>A comparison you can defend, with our recommendation. The decision stays with you.</p></article><article><span class="who">Owner’s reps and PMs</span><h3>Running the bid</h3><p>One organized package out, every bidder question answered for everyone, and a report at the end.</p></article><article><span class="who">Anyone holding bids</span><h3>Already have the numbers</h3><p>Leveling only: we check and level the bids you have against a bill of quantities and an estimate.</p></article></div>
-    </div>
   </section>  <section class="sec tint" id="options">
     <div class="wrap">
       <div class="sec-head">
@@ -200,25 +210,13 @@
       </div>
       <div class="opts opts-2"><div class="opt opt-main"><span class="k">Most requested</span><h3>Bid management</h3><ul><li>Bid package: bill of quantities, specs, drawings, bidder instructions and a single bid form</li><li>Bidder questions collected, answered with the design team and issued to everyone</li><li>Leveling and a comparison report with a recommendation</li></ul></div><div class="opt"><span class="k">When you have bids</span><h3>Leveling only</h3><ul><li>Bids checked for completeness, exclusions and qualifications</li><li>Leveled against the bill of quantities and an estimate</li><li>Comparison report with outliers flagged</li></ul></div></div>
     </div>
-  </section>  <section class="sec" id="process">
+  </section>  <section class="sec" id="example">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">How it works</p><h2 class="sec-title">From the drawings to a recommendation in three steps</h2></div>
+        <div><p class="sec-label">Worked example</p><h2 class="sec-title">Why bids on the same drawings come in 30% apart</h2></div>
         
       </div>
-      <div class="how">
-        <ol class="hproc"><li><h3>Tell us about the bid</h3><p>Where the drawings are, which bidders you want, and the bid date.</p></li><li><h3>Get a proposal</h3><p>What we’ll manage, fee and schedule.</p></li><li><h3>We run the bid</h3><p>Package out, questions answered, bids leveled, and the report in your hands before you award.</p></li></ol>
-        <aside class="send"><h3>What to send</h3><ul><li>A link to the drawings and specs</li><li>Your bidder list and the bid date</li><li>An existing estimate or bill of quantities, if you have one</li><li>For leveling only: the bids as received</li></ul></aside>
-      </div>
-      <p class="checked">Every deliverable is reviewed by a cost professional before it leaves Ladder. <a class="link-arrow" href="../approach/">How we work with AI →</a></p>
-    </div>
-  </section>  <section class="sec tint" id="example">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">Worked example</p><h2 class="sec-title">Four bids, $189,000 apart</h2></div>
-        
-      </div>
-      <a class="case" href="../guides/bid-leveling/"><span class="k">Worked example</span><h3>Why bids on the same drawings come in 30% apart</h3><p>Four drywall bids on one package, and how leveling changed who was low.</p><span class="go">Read the example →</span></a>
+      <a class="case" href="../guides/bid-leveling/"><span class="k">Worked example</span><p>Four drywall bids on one package, and how leveling changed who was low.</p><span class="go">Read the example →</span></a>
     </div>
   </section>  <section class="sec tint" id="faq">
     <div class="wrap split top">
@@ -230,7 +228,7 @@
       <div class="lead">
         <div>
           <h2 class="sec-title">Tell us about <span class="accent">the bid.</span></h2>
-          <p class="sec-sub">Where the drawings are, how many bidders and the bid date. We’ll come back with a proposal, fee and schedule.</p>
+          <p class="sec-sub">Send a link to the drawings and specs, your bidder list and the bid date, or the bids you already have. We’ll come back with a proposal, fee and schedule.</p>
           <p class="alt-cta">Prefer to talk? <a class="btn btn-outline btn-sm" href="https://calendar.app.google/ddxDKCrxcTo2gX5bA" target="_blank" rel="noopener">Book a call <span class="arr">→</span></a></p>
           <p class="contact-alt">You can also email <a href="mailto:office@getladder.ai">office@getladder.ai</a> or call <a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a>.</p>
         </div>
@@ -251,7 +249,7 @@
             <p class="note"><em>*</em> Required.</p>
             <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
-          <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
+          <div class="ok" role="status"><p class="ok-title" tabindex="-1">Thanks, we got it.</p><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
 
         </div>
       </div>
@@ -268,7 +266,7 @@
         <p>United States · Israel</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../estimate-review/">Estimate & takeoff review</a></li><li><a href="../cost-estimates/">Cost estimates</a></li><li><a href="./">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../guides/drawing-spec-conflicts/">When drawings and specs disagree</a></li><li><a href="../guides/bid-leveling/">Why bids come in 30% apart</a></li><li><a href="../guides/estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">How we work with AI</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../cost-estimates/">Cost estimates</a></li><li><a href="./">Bid management & leveling</a></li><li><a href="../rebar-takeoff/">Rebar takeoff</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">How we work with AI</a></li><li><a href="../guides/">Guides</a></li><li><a href="../sample/">Sample estimate</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
@@ -279,6 +277,6 @@
 
 <script src="../assets/intake.js?v=2"></script>
 <script src="../assets/he-interact.js?v=2"></script>
-<script src="../assets/site.js?v=3"></script>
+<script src="../assets/site.js?v=6"></script>
 </body>
 </html>

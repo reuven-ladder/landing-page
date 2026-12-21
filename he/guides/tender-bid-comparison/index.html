@@ -28,14 +28,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:url" content="https://getladder.ai/he/guides/tender-bid-comparison/" />
-  <meta property="og:image" content="https://getladder.ai/assets/og.jpg" />
+  <meta property="og:image" content="https://getladder.ai/assets/og-he.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=Heebo:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../../../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../../../assets/site.css?v=24" />
   <link rel="stylesheet" href="../../../assets/world.css?v=23" />
   <link rel="stylesheet" href="../../../assets/rtl.css?v=8" />
   <link rel="stylesheet" href="../../../assets/he-pages.css?v=13" />
@@ -87,6 +87,52 @@
  ]
 }
   </script>
+  <script type="application/ld+json" data-seo>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "FAQPage",
+   "@id": "https://getladder.ai/he/guides/tender-bid-comparison/#faq",
+   "inLanguage": "he",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "מה זה השוואת הצעות במכרז?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "בדיקה של הצעות הקבלנים על בסיס אחיד לפני שמשווים סכומים. בודקים טעויות חשבון, מתמחרים הסתייגויות וסעיפים חסרים, ומזהים מחירים חריגים בסעיפים שהכמות שלהם צפויה להשתנות. בסוף מתקבל סכום מתוקן לכל הצעה, עבור אותה עבודה."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "מה ההבדל בין טבלת השוואה להשוואה מתוקנת?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "טבלת השוואה מציגה את ההצעות זו לצד זו כפי שהוגשו. השוואה מתוקנת מתקנת כל הצעה לאותה תכולה. הטבלה מראה מי הגיש את הסכום הנמוך; ההשוואה המתוקנת מראה מי באמת זול עבור העבודה שצריך."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "מתי בודקים את ההצעות?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "אחרי פתיחת ההצעות ולפני ההמלצה ליזם או לוועדת המכרזים. שאלות הבהרה לקבלנים נשלחות לפני ההחלטה, עם הסעיף והסכום המדויקים."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "איך משווים הצעות קבלנים?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "משווים מול כתב הכמויות והאומדן, לא מול ההצעה הזולה. בודקים חשבון בכל שורה, קוראים את מכתב ההגשה וההסתייגויות, מתמחרים כל פער, ובודקים מחירי יחידה חריגים בסעיפים שהכמות שלהם עלולה לגדול בביצוע."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -95,7 +141,7 @@
     <a class="brand" href="../../" aria-label="Ladder דף הבית" dir="ltr">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="תפריט" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="ראשי">
-      <a href="../../#services">שירותים</a>
+      <span class="nav-dd"><a href="../../#services" class="nav-dd-top">שירותים</a><span class="nav-dd-menu"><a href="../../boq/">הכנת כתב כמויות</a><a href="../../cost-estimates/">אומדני עלות</a><a href="../../tender-management/">ניהול מכרזים והשוואת הצעות</a><a href="../../rebar-takeoff/">חישובי ברזל</a></span></span>
       <a href="../../sample/">דוגמה</a>
       <a href="../../approach/">איך אנחנו עובדים</a>
       <a href="../">מדריכים</a>
@@ -156,6 +202,12 @@ requestAnimationFrame(draw);})();
       <nav class="toc" aria-label="בעמוד הזה"><b>בעמוד הזה</b><ol><li><a href="#low">בדיקת ההצעות</a></li><li><a href="#math">טעות הכפלה</a></li><li><a href="#exclusion">הסתייגות בפינוי</a></li><li><a href="#rock">חפירה בסלע</a></li><li><a href="#committee">מה מציגים ליזם</a></li></ol></nav>
     </div>
   </section>
+  <section class="sec tint" id="faq">
+    <div class="wrap split top">
+      <div><h2 class="sec-title">שאלות נפוצות</h2></div>
+      <div class="faq faq-card"><details><summary>מה זה השוואת הצעות במכרז?</summary><div class="a">בדיקה של הצעות הקבלנים על בסיס אחיד לפני שמשווים סכומים. בודקים טעויות חשבון, מתמחרים הסתייגויות וסעיפים חסרים, ומזהים מחירים חריגים בסעיפים שהכמות שלהם צפויה להשתנות. בסוף מתקבל סכום מתוקן לכל הצעה, עבור אותה עבודה.</div></details><details><summary>מה ההבדל בין טבלת השוואה להשוואה מתוקנת?</summary><div class="a">טבלת השוואה מציגה את ההצעות זו לצד זו כפי שהוגשו. השוואה מתוקנת מתקנת כל הצעה לאותה תכולה. הטבלה מראה מי הגיש את הסכום הנמוך; ההשוואה המתוקנת מראה מי באמת זול עבור העבודה שצריך.</div></details><details><summary>מתי בודקים את ההצעות?</summary><div class="a">אחרי פתיחת ההצעות ולפני ההמלצה ליזם או לוועדת המכרזים. שאלות הבהרה לקבלנים נשלחות לפני ההחלטה, עם הסעיף והסכום המדויקים.</div></details><details><summary>איך משווים הצעות קבלנים?</summary><div class="a">משווים מול כתב הכמויות והאומדן, לא מול ההצעה הזולה. בודקים חשבון בכל שורה, קוראים את מכתב ההגשה וההסתייגויות, מתמחרים כל פער, ובודקים מחירי יחידה חריגים בסעיפים שהכמות שלהם עלולה לגדול בביצוע.</div></details></div>
+    </div>
+  </section>
   <section class="sec" id="start">
     <div class="wrap">
       <div class="lead">
@@ -182,7 +234,7 @@ requestAnimationFrame(draw);})();
             <p class="note"><em>*</em> שדה חובה.</p>
             <p class="err" role="alert">לא הצלחנו לשלוח את הפרטים. אפשר לנסות שוב או לכתוב ל-<a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
-          <div class="ok" role="status"><h3 tabindex="-1">תודה, קיבלנו.</h3><p>נעבור על הפרטים ונחזור אליכם עם היקף, שכר טרחה ומועד מסירה. אם צירפתם קישור, נבדוק קודם את התוכניות.</p></div>
+          <div class="ok" role="status"><p class="ok-title" tabindex="-1">תודה, קיבלנו.</p><p>נעבור על הפרטים ונחזור אליכם עם היקף, שכר טרחה ומועד מסירה. אם צירפתם קישור, נבדוק קודם את התוכניות.</p></div>
 
         </div>
       </div>
@@ -195,11 +247,11 @@ requestAnimationFrame(draw);})();
     <div class="foot-grid foot-he">
       <div class="foot-brand">
         <a class="brand" href="../../" dir="ltr">Ladder<span class="accent">.</span></a>
-        <p>שירותי הנדסת עלויות, מהתכנון ועד המכרז.</p>
+        <p>חברה להנדסה כלכלית מודרנית: שירותי כמאות וניהול מכרזים, עם טובי הכמאים בארץ וסוכני AI.</p>
         <p>ישראל · ארה״ב</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+972524732842" dir="ltr">+972-52-473-2842</a></p>
       </div>
-      <div><h4>שירותים</h4><ul><li><a href="../../boq/">הכנת כתב כמויות</a></li><li><a href="../../boq-review/">בדיקת כתב כמויות</a></li><li><a href="../../cost-estimates/">אומדני עלות</a></li><li><a href="../../tender-management/">ניהול מכרזים</a></li></ul></div><div><h4>מדריכים</h4><ul><li><a href="../plan-spec-boq-conflicts/">תוכנית, מפרט וכתב כמויות לא תואמים</a></li><li><a href="./">למה הצעות במכרז רחוקות זו מזו</a></li><li><a href="../boq-cost-and-timing/">כמה זמן לוקח כתב כמויות</a></li><li><a href="../../sample/">כתב כמויות לדוגמה באקסל</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">איך אנחנו עובדים עם AI</a></li><li><a href="../../#about">אודות</a></li><li><a href="../../#faq">שאלות נפוצות</a></li><li><a href="../../company/#careers">קריירה</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>שירותים</h4><ul><li><a href="../../boq/">הכנת כתב כמויות</a></li><li><a href="../../cost-estimates/">אומדני עלות</a></li><li><a href="../../tender-management/">ניהול מכרזים והשוואת הצעות</a></li><li><a href="../../rebar-takeoff/">חישובי ברזל</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">איך אנחנו עובדים עם AI</a></li><li><a href="../">מדריכים</a></li><li><a href="../../sample/">כתב כמויות לדוגמה</a></li><li><a href="../../#about">אודות</a></li><li><a href="../../#faq">שאלות נפוצות</a></li><li><a href="../../company/#careers">קריירה</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
@@ -209,6 +261,6 @@ requestAnimationFrame(draw);})();
 </footer>
 
 <script src="../../../assets/intake.js?v=2"></script>
-<script src="../../../assets/site.js?v=3"></script>
+<script src="../../../assets/site.js?v=6"></script>
 </body>
 </html>

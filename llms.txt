@@ -2,6 +2,8 @@
 
 > Ladder is a construction cost estimating and quantity surveying firm (משרד כמאות) with its own AI, working on projects in the United States, Canada and Israel. We prepare and review quantity takeoffs and bills of quantities for bidding, produce cost estimates from concept to bid, and run bid management and bid leveling, from a project's drawings and specifications. Our AI agents read every sheet, spec section and addendum and do the measuring; our cost professionals direct them, price the work, review every deliverable and are named in each proposal. Every quantity carries its source sheet, revision and calculation.
 
+Also known as Ladder AI (getladder.ai). Not affiliated with other companies or apps named Ladder.
+
 - Markets: United States and Canada (square feet, USD/CAD, CSI MasterFormat / UniFormat) and Israel (square meters, ILS, Israeli General Specification "Blue Book" chapters, Dekel / Binarit price books)
 - Languages: English and Hebrew
 - Clients: general contractors, owners and developers, owner's reps and project managers, architects
@@ -11,8 +13,8 @@
 ## Services (English)
 
 - [Quantity takeoff and bill of quantities for bidding](https://getladder.ai/quantity-takeoff/): Excel takeoff by CSI division with the sheet, revision and calculation behind every line, draft RFIs, assumptions log, optional pricing. Scope by trade and how fees are set.
-- [Estimate and takeoff review](https://getladder.ai/estimate-review/): independent check of an existing estimate or takeoff against drawings and specs, keeping its structure, with a findings sheet.
 - [Construction cost estimates](https://getladder.ai/cost-estimates/): estimates at concept, schematic, DD/CD and after revisions; costs by division or system, variance to budget, basis of estimate.
+- [Rebar takeoff and rebar weight calculator](https://getladder.ai/rebar-takeoff/): rebar quantities by element and bar size from the structural drawings, in Excel, reviewed before delivery; free calculator with US bar weights (lb/ft).
 - [Bid management and bid leveling](https://getladder.ai/bid-management/): bid package, bidder questions, bids leveled line by line against the estimate including excluded scope, comparison report.
 - [How we work with AI](https://getladder.ai/approach/): how cost professionals direct specialist AI agents; every number traceable; people make the calls.
 - [Sample estimate](https://getladder.ai/sample/): illustrative US estimate excerpt where each line shows its drawing, calculation and review result; findings report; Excel and PDF.
@@ -21,13 +23,14 @@
 
 - [Why bids on the same drawings come in 30% apart](https://getladder.ai/guides/bid-leveling/): worked bid leveling example, where exclusions, allowances, plugged numbers and scope split hide.
 - [What a construction estimate costs, and how long it takes](https://getladder.ai/guides/estimate-cost-and-timing/): a 40,000 SF project hour by hour, what moves the hours, same-size buildings compared, comparing estimating proposals.
+- [Reading Hebrew construction drawings with OCR](https://getladder.ai/guides/hebrew-drawing-ocr/): benchmark of six OCR engines on Hebrew CAD sheets, and how an LLM judge over several readings lifts recall from 83% to 91%.
 - [When the drawings and specs disagree](https://getladder.ai/guides/drawing-spec-conflicts/): three conflicts in one bid set, how bidders read them, RFIs, and what to carry after the RFI deadline.
 
 ## Israel (Hebrew pages)
 
 - [הכנת כתב כמויות למכרזי בנייה](https://getladder.ai/he/boq/): Bill of quantities preparation for building tenders: Excel by Israeli General Specification (Blue Book) chapters, a source reference for every quantity, clarification questions, QS review before delivery, optional pricing (Dekel, Binarit or client prices).
-- [בדיקת כתב כמויות](https://getladder.ai/he/boq-review/): Review of an existing BOQ against drawings and specs, keeping its structure and numbering, with a findings sheet.
 - [אומדני עלות](https://getladder.ai/he/cost-estimates/): Cost estimates by design stage, by chapter, compared with budget, with a price source per line.
+- [חישובי ברזל](https://getladder.ai/he/rebar-takeoff/): Rebar takeoffs by element and bar diameter from structural drawings, in Excel, with a free rebar weight calculator (kg/m).
 - [ניהול מכרזים והשוואת הצעות](https://getladder.ai/he/tender-management/): Tender package, bidder questions, and bid leveling against the estimate, with a comparison report.
 - [איך אנחנו עובדים עם AI](https://getladder.ai/he/approach/): Hebrew version of how Ladder's quantity surveyors work with its AI agents.
 - [כתב כמויות לדוגמה באקסל](https://getladder.ai/he/sample/): Illustrative sample BOQ (residential building) with drawing, calculation and review result per row; Excel, PDF and a blank BOQ template.

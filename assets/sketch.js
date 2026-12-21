@@ -129,7 +129,7 @@
   function sheet(){const sh=document.querySelector('.sk-sheet');if(!sh)return;const lines=[...sh.querySelectorAll('.sk-line')];sh.style.minHeight='';const was=lines.map(d=>d.open);let max=0;
     lines.forEach(d=>{lines.forEach(x=>x.open=(x===d));max=Math.max(max,sh.offsetHeight);});lines.forEach((d,i)=>d.open=was[i]);sh.style.minHeight=max+'px';}
   document.addEventListener('toggle',e=>{const d=e.target;if(!d.classList||!d.classList.contains('sk-line')||!d.open)return;document.querySelectorAll('.sk-line[open]').forEach(x=>{if(x!==d)x.open=false;});},true);
-  function drawScenes(){desk();papers();panels();memory();building();sheet();boxes();avatars();links();stripLine();strikes();prepareInk();update();}
+  function drawScenes(){[desk,papers,panels,memory,building,sheet,boxes,avatars,links,stripLine,strikes,prepareInk,update].forEach(function(f){try{f()}catch(e){}});}
   function prepareInk(){document.querySelectorAll('.draw-ink path').forEach(p=>{if(p.getAttribute('fill')&&p.getAttribute('fill')!=='none')return;try{const len=p.getTotalLength();p.dataset.len=len;p.style.strokeDasharray=len;}catch{}});}
   function update(){busy=false;const vh=innerHeight;document.querySelectorAll('.draw-ink').forEach(g=>{const tip=g.dataset.tip,r=tip?g.getBoundingClientRect():g.ownerSVGElement.getBoundingClientRect(),progress=reduced?1:Math.max(0,Math.min(1,tip?(vh*tip-r.top)/Math.max(r.height,1):(vh*.95-r.top)/(r.height*.85)));g.querySelectorAll('path[data-len]').forEach(p=>p.style.strokeDashoffset=Number(p.dataset.len)*(1-progress));});
     // Cards that play once when they reach the reading line (agents on the phone tree, crossed-out tool cards on touch).

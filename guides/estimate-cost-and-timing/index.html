@@ -35,9 +35,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../../assets/site.css?v=24" />
   <link rel="stylesheet" href="../../assets/world.css?v=23" />
-  <link rel="stylesheet" href="../../assets/he-pages.css?v=13" />
+  <link rel="stylesheet" href="../../assets/he-pages.css?v=15" />
 
   <script type="application/ld+json">
 {
@@ -94,7 +94,7 @@
     <a class="brand" href="../../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="../../#services">Services</a>
+      <span class="nav-dd"><a href="../../#services" class="nav-dd-top">Services</a><span class="nav-dd-menu"><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a><a href="../../cost-estimates/">Cost estimates</a><a href="../../bid-management/">Bid management & leveling</a><a href="../../rebar-takeoff/">Rebar takeoff</a></span></span>
       <a href="../../sample/">Sample</a>
       <a href="../../approach/">How we work</a>
       <a href="../">Guides</a>
@@ -122,7 +122,7 @@
 <p class="story"><b>Two 40,000 SF buildings can be a three-day estimate and a three-week one.</b> Square footage is the number everyone quotes when they ask what an estimate costs, and it’s almost the least useful number in the conversation. The effort is set by things the floor area doesn’t show: how many trades are in scope, how much of the building repeats, how complete the set is, and how fast the design team answers questions. That’s why an estimating fee quoted per square foot, before anyone has opened the drawings, is either padded or about to change.</p>
 <p>Follow one project hour by hour, then change one thing at a time. The project here is a four-story mixed-use building, retail at grade with three floors of apartments above, issued as a full permit set with one addendum, estimated across all trades and priced.</p>
 <p class="ex-note">Illustrative example on a composite project. Figures are rounded and are not from a single client job.</p>
-<h2 id="hours">Where 54 hours go</h2>
+<h2 id="hours">How long does a construction estimate take?</h2>
 <p>The estimate took 54 hours of work. Six went into reading and triaging the set: which revision governs, which sheets are missing, what the scope split is. That step is short, but the proposal comes out of it, and so does every assumption the estimate will carry. Fourteen hours went into measuring and writing lines, which is the step people picture when they think of a takeoff, and the one that has changed most. Most of the measuring is now done by our agents, and our estimators check the traces and settle what the drawings leave ambiguous. Ten hours went into conflicts and RFIs: writing them, chasing them, and updating lines when the answers came back. Sixteen went into pricing, unit rates and sub quotes on the big trades and general conditions, and eight into a senior review of missing scope, structure and ratios against similar buildings.</p>
 <p>Measuring, the visible part of the job, is about a quarter of the work, and the hours don’t set the calendar. Fifty-four hours of work took seven to nine business days, and most of that time was spent waiting for the design team to answer RFIs. Try changing the project below and watch where the hours move.</p>
 <div class="lv hc">
@@ -146,15 +146,15 @@ w.querySelectorAll(".hc-bars .lv-row").forEach(function(r,i){r.querySelector(".l
 var lo=Math.ceil(t/10)+1;w.querySelector(".hc-h").textContent=t;w.querySelector(".hc-d").textContent=lo+"–"+(lo+2);w.querySelector(".hc-m").textContent=Math.round(h[1]/t*100)+"%"}
 w.querySelectorAll("input,select").forEach(function(e){e.addEventListener("change",draw)});draw();})();
 </script>
-<h2 id="moves">What moves the hours</h2>
+<h2 id="moves">What makes an estimate take longer?</h2>
 <p>The building type is the biggest lever. A repetitive multifamily building measures one typical unit and multiplies it; the 48 apartments here are really four or five unit types, measured carefully once. A K–8 school of the same area has almost no repetition: every classroom wing, the gym, the kitchen and the site are their own small projects, with heavy MEP and casework on top, and it takes about two and a half times the effort. An office fit-out sits in between, around 1.8 times, because the drawings are simpler but existing conditions, demolition and phasing add work the drawings only hint at.</p>
 <blockquote class="pull">Measuring is now cheap. Review is what you shouldn’t cut.</blockquote>
 <p>A missing MEP set feels like it should be faster, since there’s less to measure, but MEP then goes in as parametric allowances, and those need assumptions, ratios and more review to be worth anything. The net is usually about twenty percent more effort. Asking for quantities only removes the pricing step, roughly sixteen hours on this project, but leaves the review in place, because unchecked quantities sent to subs come back as unchecked bids. And an addendum in the middle of an estimate costs fifteen to thirty percent of the original effort: the affected trades are rerun and the review is repeated, and a large addendum touches nearly every line. A short bid date leaves these hours as they are; it puts more people on the job in parallel and removes the time to wait for answers, so more lines go out on assumptions.</p>
 
-<h2 id="cheap">What a cheap estimate costs</h2>
+<h2 id="cheap">What does a cheap estimate really cost?</h2>
 <p>The fee is the cost you see; what the estimate misses usually costs more. In our <a href="../drawing-spec-conflicts/">drawings vs specs example</a>, an addendum upsized two rooftop units, and $18,000 of roof framing followed from it without ever being drawn. At bid time that’s one line. Found during construction, it’s a change order with markup, a resequenced steel delivery, a week lost on the roofing schedule, and a dispute about who should have caught it. That one item costs more than the difference in fee between a careful estimate and a fast one. When an estimate is cheap, the review is usually what got cut, because it’s the step the client never sees.</p>
 <p>So when two estimating proposals arrive at different prices, it’s worth checking that they describe the same job before comparing the numbers. Are MEP, sitework and general conditions in both? Is one priced and the other quantities only? Does one deliver a spreadsheet and the other the calculations, marked-up drawings and draft RFIs behind it? Is there a second-person review before delivery, and by whom? And what happens, and what does it cost, when an addendum arrives? The cheapest way to get an estimate faster, meanwhile, has nothing to do with the estimator: send one complete issue and hold changes until delivery, put the scope split and bid date in the first email, name one person on the design team who answers RFIs, and send any earlier estimate, however rough. At Ladder the delivery date is fixed in the proposal, after we’ve looked at the set, because until then nobody knows which of these 54-hour stories the project is.</p>
-      <div class="next"><a href="../bid-leveling/"><small>Previous guide</small><b>Why bids come in 30% apart</b></a><a href="../drawing-spec-conflicts/"><small>Next guide</small><b>When drawings and specs disagree</b></a></div>
+      <div class="next"><a href="../bid-leveling/"><small>Previous guide</small><b>Why bids come in 30% apart</b></a><a href="../hebrew-drawing-ocr/"><small>Next guide</small><b>Reading Hebrew drawings with OCR</b></a></div>
       </div>
       <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#hours">Where 54 hours go</a></li><li><a href="#moves">What moves the hours</a></li><li><a href="#cheap">What a cheap estimate costs</a></li></ol></nav>
     </div>
@@ -185,7 +185,7 @@ w.querySelectorAll("input,select").forEach(function(e){e.addEventListener("chang
             <p class="note"><em>*</em> Required.</p>
             <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
-          <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
+          <div class="ok" role="status"><p class="ok-title" tabindex="-1">Thanks, we got it.</p><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
 
         </div>
       </div>
@@ -202,7 +202,7 @@ w.querySelectorAll("input,select").forEach(function(e){e.addEventListener("chang
         <p>United States · Israel</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../estimate-review/">Estimate & takeoff review</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../drawing-spec-conflicts/">When drawings and specs disagree</a></li><li><a href="../bid-leveling/">Why bids come in 30% apart</a></li><li><a href="./">What an estimate costs</a></li><li><a href="../../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li><li><a href="../../rebar-takeoff/">Rebar takeoff</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../">Guides</a></li><li><a href="../../sample/">Sample estimate</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
@@ -212,6 +212,6 @@ w.querySelectorAll("input,select").forEach(function(e){e.addEventListener("chang
 </footer>
 
 <script src="../../assets/intake.js?v=2"></script>
-<script src="../../assets/site.js?v=3"></script>
+<script src="../../assets/site.js?v=6"></script>
 </body>
 </html>

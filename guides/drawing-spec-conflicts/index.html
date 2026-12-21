@@ -35,9 +35,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../../assets/site.css?v=24" />
   <link rel="stylesheet" href="../../assets/world.css?v=23" />
-  <link rel="stylesheet" href="../../assets/he-pages.css?v=13" />
+  <link rel="stylesheet" href="../../assets/he-pages.css?v=15" />
 
   <script type="application/ld+json">
 {
@@ -94,7 +94,7 @@
     <a class="brand" href="../../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="../../#services">Services</a>
+      <span class="nav-dd"><a href="../../#services" class="nav-dd-top">Services</a><span class="nav-dd-menu"><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a><a href="../../cost-estimates/">Cost estimates</a><a href="../../bid-management/">Bid management & leveling</a><a href="../../rebar-takeoff/">Rebar takeoff</a></span></span>
       <a href="../../sample/">Sample</a>
       <a href="../../approach/">How we work</a>
       <a href="../">Guides</a>
@@ -122,7 +122,7 @@
 <p class="story"><b>Three bids came back on the same set.</b> On three lines alone they were $74,000 apart, and the low bidder was $92,000 short of what the documents, read together, require. Nobody made an arithmetic error. Each bidder read the same three conflicts differently and priced the reading that suited them, and the owner, comparing totals, saw a clear winner.</p>
 <p>The project is a three-story, 38,000 SF office and retail building, issued as a bid set plus one addendum. On the first read our agents flagged 41 places where two documents disagree. Most were cosmetic: a room name that changed between plan and finish schedule, a detail tag pointing to the wrong sheet. Three of them moved money, each in a different way, so we follow them one at a time.</p>
 <p class="ex-note">Illustrative example on a composite project. Figures are rounded and are not from a single client job.</p>
-<h2 id="reading">Choose your reading</h2>
+<h2 id="reading">How would you carry each conflict?</h2>
 <p>For each conflict, pick how you’d carry it, or load how one of the three bidders read the set. Scope you leave out of a bid comes back after award, when the competition is over; the gap on the right shows how much.</p>
 <div class="lv cf" data-req="121480">
 <div class="cf-pre"><span>Read it like:</span><button type="button" data-p="0,0,0">Bidder A</button><button type="button" data-p="2,1,1">Bidder B</button><button type="button" data-p="1,1,0">Bidder C</button><button type="button" data-p="2,1,2">The full set</button></div>
@@ -138,7 +138,7 @@ w.querySelectorAll("input").forEach(function(i){i.addEventListener("change",draw
 w.querySelectorAll(".cf-pre button").forEach(function(b){b.addEventListener("click",function(){b.dataset.p.split(",").forEach(function(v,i){gs[i].querySelectorAll("input")[+v].checked=true});draw()})});
 draw();})();
 </script>
-<h2 id="three">The three conflicts</h2>
+<h2 id="three">Which drawing and spec conflicts cost the most?</h2>
 <p>The first conflict is the smallest and the least negotiable. Hardware set 4 covers twelve doors. Spec section 08 71 00 lists a closer in the set; the door schedule on A-601 shows none. It looks like a coin toss until you open the life-safety plan, G-101, and see that eight of those twelve doors are 90-minute openings. A rated door needs a self-closing device whatever the schedule says, so code requires at least eight closers, whatever anyone reads into the documents, and the fire marshal will not sign off without them. At about $540 a door installed, all twelve come to $6,480. The amount is small, and a bidder who prices zero will get it back as a change order.</p>
 <div class="vs">
 <figure><svg viewBox="0 0 300 170" role="img" aria-label="Door schedule A-601: hardware set 4 doors with no closer" xmlns="http://www.w3.org/2000/svg">
@@ -174,11 +174,11 @@ draw();})();
 <blockquote class="pull">The document that governs is clear. It just only describes the first domino.</blockquote>
 <p>The third conflict is the expensive one, and it came from an addendum. Addendum 1 upsized two rooftop units from 15 to 25 tons. The mechanical schedule was revised by narrative. The electrical and structural sheets were not reissued. Bigger units mean heavier curbs and added framing at two bays, about $18,000 on S-301; larger feeders, breakers and disconnects, about $24,000 across E-201 and the panel schedule; and the units themselves, $29,000. Bidder A priced the units, and Bidder B the units and the electrical. Nobody priced the steel, because nobody draws steel that isn’t on a sheet. It’s the classic addendum conflict: the document that governs is clear, it just only describes the first domino. The question worth asking of every addendum is what else it changes, and whether that sheet was reissued.</p>
 
-<h2 id="after">When the RFI deadline has passed</h2>
+<h2 id="after">What if the RFI deadline has passed?</h2>
 <p>The question deadline usually falls a week before bid day, and the answers arrive in the last addendum, or not at all. So a conflict is often still open when the number has to go in, and there are four ways to carry it. You can qualify the bid (“excludes closers not shown on the schedule”), which works when the owner reads qualifications carefully and fails when, as often happens, they’re ignored at award and argued about later. You can carry an allowance, which suits scope that’s real but undefined, at the cost of handing the owner a soft number to push on. You can price an alternate, the cleanest choice when both readings are reasonable, as the roof was before anyone checked the energy calculation. Or you can carry the worst case, which is right for code and life-safety items like the closers, and for conflicts where the governing document is clear, like the addendum, even though it may price you above bidders who didn’t look.</p>
 <p>Our own default follows from that: the worst case on code-driven items, an alternate on cost-driven ones, and every open conflict written into the estimate log with its source sheets, so whoever reads the number knows what it assumes. You can see that log format in the <a href="../../sample/">sample estimate</a>.</p>
 <p>Many bidders lean on the order of precedence instead. The general conditions or Division 01 usually rank the documents: addenda over earlier documents, specs over drawings, large-scale details over small ones. That settles which document governs, but not what the full scope is. In the rooftop unit case the addendum governs and nobody disputes it, yet the steel still isn’t drawn anywhere, and no precedence clause will put it into anyone’s bid. Precedence helps you win the argument during construction; finding the conflict before bid day avoids the argument. In our experience the places to look first are the same on almost every job: hardware sets against the door schedule and life-safety plan, roof and waterproofing assemblies against energy compliance, equipment schedules after an addendum, finish legends against room finish schedules, and any sheet reissued without the sheets that reference it.</p>
-      <div class="next"><a href="../../estimate-review/"><small>The service</small><b>Estimate and takeoff review</b></a><a href="../bid-leveling/"><small>Next guide</small><b>Why bids come in 30% apart</b></a></div>
+      <div class="next"><a href="../../quantity-takeoff/"><small>The service</small><b>Quantity takeoff and BOQ</b></a><a href="../bid-leveling/"><small>Next guide</small><b>Why bids come in 30% apart</b></a></div>
       </div>
       <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#reading">Choose your reading</a></li><li><a href="#three">Three conflicts</a></li><li><a href="#after">After the RFI deadline</a></li></ol></nav>
     </div>
@@ -209,7 +209,7 @@ draw();})();
             <p class="note"><em>*</em> Required.</p>
             <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
-          <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
+          <div class="ok" role="status"><p class="ok-title" tabindex="-1">Thanks, we got it.</p><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
 
         </div>
       </div>
@@ -226,7 +226,7 @@ draw();})();
         <p>United States · Israel</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../estimate-review/">Estimate & takeoff review</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="./">When drawings and specs disagree</a></li><li><a href="../bid-leveling/">Why bids come in 30% apart</a></li><li><a href="../estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li><li><a href="../../rebar-takeoff/">Rebar takeoff</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../">Guides</a></li><li><a href="../../sample/">Sample estimate</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
@@ -236,6 +236,6 @@ draw();})();
 </footer>
 
 <script src="../../assets/intake.js?v=2"></script>
-<script src="../../assets/site.js?v=3"></script>
+<script src="../../assets/site.js?v=6"></script>
 </body>
 </html>

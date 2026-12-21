@@ -35,10 +35,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../assets/site.css?v=24" />
   <link rel="stylesheet" href="../assets/world.css?v=23" />
-  <link rel="stylesheet" href="../assets/he-pages.css?v=13" />
+  <link rel="stylesheet" href="../assets/he-pages.css?v=15" />
 
+  <link rel="stylesheet" href="../assets/rebar.css?v=6" />
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -122,6 +123,23 @@
      }
     }
    ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://getladder.ai/cost-estimates/",
+   "url": "https://getladder.ai/cost-estimates/",
+   "name": "Construction cost estimating services from concept to bid | Ladder",
+   "inLanguage": "en",
+   "dateModified": "2026-12-21",
+   "about": {
+    "@id": "https://getladder.ai/cost-estimates/#service"
+   },
+   "isPartOf": {
+    "@id": "https://getladder.ai/#site"
+   },
+   "publisher": {
+    "@id": "https://getladder.ai/#org"
+   }
   }
  ]
 }
@@ -134,7 +152,7 @@
     <a class="brand" href="../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="../#services">Services</a>
+      <span class="nav-dd"><a href="../#services" class="nav-dd-top">Services</a><span class="nav-dd-menu"><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a><a href="./" aria-current="page">Cost estimates</a><a href="../bid-management/">Bid management & leveling</a><a href="../rebar-takeoff/">Rebar takeoff</a></span></span>
       <a href="../sample/">Sample</a>
       <a href="../approach/">How we work</a>
       <a href="../guides/">Guides</a>
@@ -153,96 +171,83 @@
       <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Ladder</a></li><li aria-current="page">Cost estimates</li></ol>
       <h1>Cost estimates you can explain, <span class="accent">at every design stage</span></h1>
       <p class="lede">Costs by division or system, a comparison with your budget, and written assumptions that show what could still change. We estimate from whatever exists, from a program and areas to construction documents.</p>
+      <p class="for-line">For owners, developers, owner’s reps and architects, from deciding whether to build to holding the budget.</p>
       <div class="cta-row"><a class="btn btn-dark btn-lg" href="#start" data-need="Design-stage cost estimate">Get a quote for an estimate <span class="arr">→</span></a><a class="btn btn-outline btn-lg" href="../sample/">See a sample estimate</a></div>
       
     </div>
   </section>  <section class="svc-logos" aria-label="Clients">
     <div class="wrap"><p class="sec-label">Estimating for</p><div class="logo-row"><img src="../assets/logos/yorke-construction-corporation.png" alt="Yorke Construction Corporation" loading="lazy" /><img src="../assets/logos/glynn-group.png" alt="Glynn Group" loading="lazy" /><img src="../assets/logos/lema-construction.png" alt="LEMA Construction" loading="lazy" /><img src="../assets/logos/romsdahl-companies.png" alt="Romsdahl Companies" loading="lazy" /><img src="../assets/logos/ador-builders.png" alt="ADOR Builders" loading="lazy" /><img src="../assets/logos/ice-group-of-companies.png" alt="ICE Group of Companies" loading="lazy" /><img src="../assets/logos/matotah.png" alt="Matotah" loading="lazy" /><img src="../assets/logos/central-valley-hardware.png" alt="Central Valley Hardware" loading="lazy" /><img src="../assets/logos/artisan-design.png" alt="Artisan Design" loading="lazy" /><img src="../assets/logos/elysium.png" alt="Elysium" loading="lazy" /></div></div>
-  </section>  <section class="sec tint" id="deliverable">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">What it looks like</p><h2 class="sec-title">Every number shows its quantity, rate and source</h2></div>
-        <p class="sec-sub">An excerpt from our sample estimate at 90% CDs. Open items, addendum changes and allowances are flagged on the line.</p>
-      </div>
-      <div class="smp smp-static"><div class="sheet">
-        <div class="sheet-bar"><span>Estimate_Rev2.xlsx · Envelope &amp; MEP excerpt</span><span>Drawn by Ladder AI · Reviewed by cost professional ✓</span></div>
-        <div class="sheet-scroll">
-          <table class="boq">
-            <thead><tr><th>Ref</th><th>Description</th><th class="n">Qty</th><th>Unit</th><th>Rate basis</th><th class="n">Total</th><th>Conf.</th><th>Source</th></tr></thead>
-            <tbody>
-              <tr data-ev="r1"><td class="n">07 54 23</td><td class="desc"><b>TPO roofing, 60 mil, fully adhered</b><span>Incl. tapered insulation &amp; flashings</span></td><td class="n">18,400</td><td>SF</td><td>Unit rate, regional bids</td><td class="n">$439,760</td><td><span class="conf c3"><i></i><i></i><i></i></span></td><td class="src">Spec §2.2<br/>A-501, A-502</td></tr>
-              <tr data-ev="r2"><td class="n">08 71 00</td><td class="desc"><b>Door hardware sets</b><span>Per hardware schedule, 9 set types</span></td><td class="n">146</td><td>EA</td><td>Set rate by type</td><td class="n">$128,480</td><td><span class="conf c3"><i></i><i></i><i></i></span></td><td class="src">08 71 00<br/>A-601 schedule</td></tr>
-              <tr class="rfi" data-ev="r3"><td class="n">08 44 13</td><td class="desc"><b>Curtain wall, thermally broken</b><span><span class="tag q">RFI #7</span>Head height not dimensioned</span></td><td class="n">6,900</td><td>SF</td><td>Head assumed 14′-0″ (RFI #7)</td><td class="n">$1,090,200</td><td><span class="conf c1"><i></i><i></i><i></i></span></td><td class="src">A-301<br/>Spec 08 44 13</td></tr>
-              <tr class="hl" data-ev="r4"><td class="n">23 74 13</td><td class="desc"><b>Packaged rooftop units, 25 ton</b><span><span class="tag al">Addendum 3</span>RTU-3 resized</span></td><td class="n">4</td><td>EA</td><td>Supplier quotes (2)</td><td class="n">$224,000</td><td><span class="conf c2"><i></i><i></i><i></i></span></td><td class="src">M-401 schedule<br/>Add. 3 item 12</td></tr>
-              <tr data-ev="r5"><td class="n">02 41 19</td><td class="desc"><b>Selective demolition, interior partitions</b><span><span class="tag si">Allowance</span>Pending existing-conditions survey</span></td><td class="n">25,600</td><td>SF</td><td>Allowance, $1.85/SF</td><td class="n">$47,360</td><td><span class="conf c1"><i></i><i></i><i></i></span></td><td class="src">D-101<br/>Note 4</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="sheet-foot"><span>Excerpt subtotal <b>$1,929,800</b></span><span>In this excerpt: 1 RFI open · 1 addendum change · 1 allowance</span></div>
-      </div></div>
-      <p class="fig-cap">From the <a href="../sample/">sample estimate</a>, an illustrative project.</p>
-    </div>
-  </section>  <section class="sec" id="who">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">Who it’s for</p><h2 class="sec-title">Who orders an estimate, and when</h2></div>
-        
-      </div>
-      <div class="uc uc-3"><article><span class="who">Owners and developers</span><h3>Deciding whether to build</h3><p>What will this cost, based on what’s drawn today, and which decisions could move it?</p></article><article><span class="who">Owner’s reps and PMs</span><h3>Holding the budget</h3><p>A check against budget at each design stage, with costed options where design is over.</p></article><article><span class="who">Architects</span><h3>Designing to a budget</h3><p>Where the design stands against the owner’s number before the next submission.</p></article></div>
-    </div>
   </section>  <section class="sec tint" id="stages">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">Options</p><h2 class="sec-title">What you get at each stage</h2></div>
-        <p class="sec-sub">Pick a design stage.</p>
+        <div><p class="sec-label">From design to bid</p><h2 class="sec-title">One estimate that follows <span class="accent">the design.</span></h2></div>
+        <p class="sec-sub">Every design stage makes decisions that move the cost. We estimate from what exists at that stage and update it as the design develops: a cost range at concept, a check against budget at schematic design, and a detailed estimate before bid that becomes the basis for leveling contractor bids.</p>
       </div>
-      <div class="stg-tabs" role="tablist" aria-label="Design stage">
-        <button type="button" role="tab" id="tab-0" aria-controls="stg-0" aria-selected="true">Concept</button><button type="button" role="tab" id="tab-1" aria-controls="stg-1" aria-selected="false">Schematic design</button><button type="button" role="tab" id="tab-2" aria-controls="stg-2" aria-selected="false">DD and CDs</button><button type="button" role="tab" id="tab-3" aria-controls="stg-3" aria-selected="false">Revision</button>
+      <div class="dz-show">
+        <figure class="dz-art" data-step="0">
+          <figcaption><strong class="dz-cap">Concept</strong><span>Illustrative project</span></figcaption>
+          <div class="dz-draw" aria-hidden="true">
+          <svg viewBox="0 0 480 300" role="presentation">
+            <rect class="dz-sheet" x="1" y="1" width="478" height="298" rx="6"/>
+            <g class="dz-l0">
+              <rect x="150" y="70" width="180" height="46" rx="4" class="dz-blk"/><text x="240" y="98">Residential</text>
+              <rect x="150" y="122" width="180" height="40" rx="4" class="dz-blk b2"/><text x="240" y="147">Retail</text>
+              <rect x="130" y="168" width="220" height="44" rx="4" class="dz-blk b3"/><text x="240" y="195">Parking</text>
+            </g>
+            <g class="dz-l1">
+              <path class="dz-wall" d="M90 60H390V240H90Z"/>
+              <path class="dz-iwall" d="M230 60V240M90 150H230M300 150H390M300 150V240"/>
+            </g>
+            <g class="dz-l2">
+              <path class="dz-door" d="M230 104h-26a26 26 0 0 0 26 26M300 196h26a26 26 0 0 1-26 26"/>
+              <path class="dz-win" d="M130 60h50M330 60h40M390 90v40M130 240h60"/>
+              <path class="dz-dim" d="M90 268H390M90 262v12M230 262v12M390 262v12M62 60V240M56 60h12M56 240h12"/>
+              <path class="dz-hatch" d="M300 160l20-10M300 180l40-30M300 200l60-50M300 220l80-70M310 240l80-70M340 240l50-44M370 240l20-18"/>
+              <g class="dz-grid"><circle cx="90" cy="30" r="9"/><circle cx="230" cy="30" r="9"/><circle cx="390" cy="30" r="9"/><text x="90" y="34">A</text><text x="230" y="34">B</text><text x="390" y="34">C</text></g>
+            </g>
+            <g class="dz-l3">
+              <path class="dz-cloud" d="M296 146q8-12 18 0q8-12 18 0q8-12 18 0q8-12 18 0q8-12 18 0q14 8 0 18q14 10 0 20q14 10 0 20q14 10 0 20q-8 14-18 2q-8 12-18 0q-8 12-18 0q-8 12-18 0q-8 12-18 0q-14-8 0-20q-14-10 0-20q-14-10 0-20q-14-10 0-18z"/>
+              <path class="dz-delta" d="M418 132l14 24h-28z"/><text class="dz-dt" x="418" y="152">1</text>
+            </g>
+          </svg>
+          <div class="dz-range"><span class="dz-lab">Estimate range</span><div class="dz-track"><i></i></div><span class="dz-ends"><b>Low</b><b>High</b></span></div></div>
+          <div class="dz-tabs" role="tablist" aria-label="Design stage"><button type="button" role="tab" id="tab-0" aria-controls="stg-0" aria-selected="true">Concept</button><button type="button" role="tab" id="tab-1" aria-controls="stg-1" aria-selected="false">Schematic design</button><button type="button" role="tab" id="tab-2" aria-controls="stg-2" aria-selected="false">DD and CDs</button><button type="button" role="tab" id="tab-3" aria-controls="stg-3" aria-selected="false">Revision</button></div>
+        </figure>
+        <div class="dz-side">
+        <div class="dz-pan" id="stg-0" role="tabpanel" aria-labelledby="tab-0">
+          <p class="dz-step">Stage 1 of 4</p>
+          <h3 class="dz-title">A budget from day one</h3>
+          <p class="dz-when">Before there are drawings: does the project work, and what budget does it need?</p>
+          <ul class="rb-get"><li><h3>Based on</h3><p>Program areas, units, floors and uses, building type, agreed quality level and cost data from comparable projects.</p></li><li><h3>What you get</h3><p>A cost model by system (UniFormat), assumptions for every system, and a range driven by open decisions.</p></li><li><h3>Still open</h3><p>Structural system, envelope, final finish level and site conditions. These are what will move the number.</p></li></ul>
+        </div>
+        <div class="dz-pan" id="stg-1" role="tabpanel" aria-labelledby="tab-1" hidden>
+          <p class="dz-step">Stage 2 of 4</p>
+          <h3 class="dz-title">First check against the budget</h3>
+          <p class="dz-when">First drawings exist: is the design still on budget?</p>
+          <ul class="rb-get"><li><h3>Based on</h3><p>Schematic architectural drawings, the preliminary structural system and main consultant requirements.</p></li><li><h3>What you get</h3><p>Measured quantities for structure and envelope, a comparison with the budget and costed alternatives for major systems.</p></li><li><h3>Still open</h3><p>Details and specifications, full MEP design, sitework and utilities.</p></li></ul>
+        </div>
+        <div class="dz-pan" id="stg-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+          <p class="dz-step">Stage 3 of 4</p>
+          <h3 class="dz-title">Detailed estimate before bid</h3>
+          <p class="dz-when">Before the bid goes out: what should this cost?</p>
+          <ul class="rb-get"><li><h3>Based on</h3><p>DD or construction documents, specs, consultant drawings and door, window and finish schedules.</p></li><li><h3>What you get</h3><p>A detailed estimate by CSI division from measured quantities, the basis for leveling contractor bids, and RFIs before the bid goes out.</p></li><li><h3>Still open</h3><p>Market pricing at bid time and answers to open RFIs.</p></li></ul>
+        </div>
+        <div class="dz-pan" id="stg-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+          <p class="dz-step">Stage 4 of 4</p>
+          <h3 class="dz-title">Update after a design change</h3>
+          <p class="dz-when">The design changed: what does it do to the cost?</p>
+          <ul class="rb-get"><li><h3>Based on</h3><p>The previous estimate and the revised drawings.</p></li><li><h3>What you get</h3><p>What changed in design and quantities, the cost impact by division, and options to get back to budget.</p></li><li><h3>Still open</h3><p>Changes not yet drawn.</p></li></ul>
+        </div>
+        </div>
       </div>
-        <div class="stg" id="stg-0" role="tabpanel" aria-labelledby="tab-0">
-          <h3 class="stg-title">A budget from day one</h3>
-          <div><h3>What it’s based on</h3><ul><li>Program: areas, units, floors and uses</li><li>Building type and agreed quality level</li><li>Cost data from comparable projects</li></ul></div>
-          <div><h3>What you get</h3><ul><li>Cost model by system (UniFormat)</li><li>Assumptions for every system</li><li>Range driven by open decisions</li></ul></div>
-          <div><h3>Still open</h3><ul><li>Structural system</li><li>Envelope and final finish level</li><li>Site and soil conditions</li></ul></div>
-        </div>
-        <div class="stg" id="stg-1" role="tabpanel" aria-labelledby="tab-1">
-          <h3 class="stg-title">First check against the budget</h3>
-          <div><h3>What it’s based on</h3><ul><li>Schematic architectural drawings</li><li>Preliminary structural system</li><li>Main consultant requirements</li></ul></div>
-          <div><h3>What you get</h3><ul><li>Measured quantities for structure and envelope</li><li>Comparison with the owner’s budget</li><li>Costed alternatives for major systems</li></ul></div>
-          <div><h3>Still open</h3><ul><li>Details and specifications</li><li>Full MEP design</li><li>Sitework and utilities</li></ul></div>
-        </div>
-        <div class="stg" id="stg-2" role="tabpanel" aria-labelledby="tab-2">
-          <h3 class="stg-title">Detailed estimate before bid</h3>
-          <div><h3>What it’s based on</h3><ul><li>DD or construction documents and specs</li><li>Consultant drawings</li><li>Door, window and finish schedules</li></ul></div>
-          <div><h3>What you get</h3><ul><li>Detailed estimate by CSI division</li><li>A basis to level contractor bids</li><li>RFIs before the bid goes out</li></ul></div>
-          <div><h3>Still open</h3><ul><li>Market pricing at bid time</li><li>Answers to open RFIs</li></ul></div>
-        </div>
-        <div class="stg" id="stg-3" role="tabpanel" aria-labelledby="tab-3">
-          <h3 class="stg-title">Update after a design change</h3>
-          <div><h3>What it’s based on</h3><ul><li>The previous estimate</li><li>The revised drawings</li></ul></div>
-          <div><h3>What you get</h3><ul><li>What changed in design and quantities</li><li>Cost impact by division</li><li>Where design is over budget, with options to get back</li></ul></div>
-          <div><h3>Still open</h3><ul><li>Changes not yet drawn</li></ul></div>
-        </div>
     </div>
-  </section>  <section class="sec" id="process">
+  </section>  <section class="sec" id="example">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="sec-label">How it works</p><h2 class="sec-title">From what you have to an estimate in three steps</h2></div>
+        <div><p class="sec-label">Worked example</p><h2 class="sec-title">What an estimate costs, and how long it takes</h2></div>
         
       </div>
-      <div class="how">
-        <ol class="hproc"><li><h3>Tell us what exists</h3><p>Program, schematic or construction drawings, and the budget.</p></li><li><h3>Get a proposal</h3><p>The stage and format of the estimate, an AACE class if you need one, fee and delivery date.</p></li><li><h3>Receive the estimate</h3><p>Costs by division or system, variance to budget and the basis of estimate.</p></li></ol>
-        <aside class="send"><h3>What to send</h3><ul><li>Whatever exists: program and areas, schematic drawings, or CDs and specs</li><li>The budget you’re working to</li><li>Your historicals or preferred cost data, if any</li><li>UniFormat or CSI MasterFormat, and an AACE class if required</li></ul></aside>
-      </div>
-      <p class="checked">Every deliverable is reviewed by a cost professional before it leaves Ladder. <a class="link-arrow" href="../approach/">How we work with AI →</a></p>
-    </div>
-  </section>  <section class="sec tint" id="example">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><p class="sec-label">Worked example</p><h2 class="sec-title">What drives the fee and the timeline</h2></div>
-        
-      </div>
-      <a class="case" href="../guides/estimate-cost-and-timing/"><span class="k">Guide</span><h3>What an estimate costs, and how long it takes</h3><p>One 40,000 SF project hour by hour, and what moves the hours.</p><span class="go">Read the guide →</span></a>
+      <a class="case" href="../guides/estimate-cost-and-timing/"><span class="k">Guide</span><p>One 40,000 SF project hour by hour, and what moves the hours.</p><span class="go">Read the guide →</span></a>
     </div>
   </section>  <section class="sec tint" id="faq">
     <div class="wrap split top">
@@ -254,7 +259,7 @@
       <div class="lead">
         <div>
           <h2 class="sec-title">Tell us about <span class="accent">the project.</span></h2>
-          <p class="sec-sub">What exists (program, schematic or construction drawings) and the budget. We’ll come back with an estimate proposal, fee and delivery date.</p>
+          <p class="sec-sub">Send whatever exists (program and areas, schematic drawings, or CDs and specs) and your budget. We’ll come back with an estimate proposal, fee and delivery date.</p>
           <p class="alt-cta">Prefer to talk? <a class="btn btn-outline btn-sm" href="https://calendar.app.google/ddxDKCrxcTo2gX5bA" target="_blank" rel="noopener">Book a call <span class="arr">→</span></a></p>
           <p class="contact-alt">You can also email <a href="mailto:office@getladder.ai">office@getladder.ai</a> or call <a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a>.</p>
         </div>
@@ -275,7 +280,7 @@
             <p class="note"><em>*</em> Required.</p>
             <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
           </form>
-          <div class="ok" role="status"><h3 tabindex="-1">Thanks, we got it.</h3><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
+          <div class="ok" role="status"><p class="ok-title" tabindex="-1">Thanks, we got it.</p><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
 
         </div>
       </div>
@@ -292,7 +297,7 @@
         <p>United States · Israel</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../estimate-review/">Estimate & takeoff review</a></li><li><a href="./">Cost estimates</a></li><li><a href="../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../guides/drawing-spec-conflicts/">When drawings and specs disagree</a></li><li><a href="../guides/bid-leveling/">Why bids come in 30% apart</a></li><li><a href="../guides/estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">How we work with AI</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="./">Cost estimates</a></li><li><a href="../bid-management/">Bid management & leveling</a></li><li><a href="../rebar-takeoff/">Rebar takeoff</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">How we work with AI</a></li><li><a href="../guides/">Guides</a></li><li><a href="../sample/">Sample estimate</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
@@ -303,6 +308,7 @@
 
 <script src="../assets/intake.js?v=2"></script>
 <script src="../assets/he-interact.js?v=2"></script>
-<script src="../assets/site.js?v=3"></script>
+<script src="../assets/stage-art.js?v=2"></script>
+<script src="../assets/site.js?v=6"></script>
 </body>
 </html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Analytics (GA4) -->
+  <script>
+    var GA_ID = 'G-2SN38LE7MF';
+    (function(){
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(s);
+    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+  </script>
+  <title>Reading Hebrew construction drawings with OCR: engines vs an LLM judge | Ladder</title>
+  <meta name="description" content="A benchmark of six OCR engines on Hebrew CAD drawings against a 2,559-word answer key, with charts and annotated sheet crops: why every engine stalls near 83%, and how several readings judged by a multimodal LLM reach 91%." />
+  <meta name="theme-color" content="#fafaf7" />
+  <link rel="canonical" href="https://getladder.ai/guides/hebrew-drawing-ocr/" />
+  <link rel="alternate" hreflang="en" href="https://getladder.ai/guides/hebrew-drawing-ocr/" />
+  <meta property="og:title" content="Reading Hebrew construction drawings with OCR: engines vs an LLM judge | Ladder" />
+  <meta property="og:description" content="A benchmark of six OCR engines on Hebrew CAD drawings against a 2,559-word answer key, with charts and annotated sheet crops: why every engine stalls near 83%, and how several readings judged by a multimodal LLM reach 91%." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://getladder.ai/guides/hebrew-drawing-ocr/" />
+  <meta property="og:image" content="https://getladder.ai/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/site.css?v=24" />
+  <link rel="stylesheet" href="../../assets/world.css?v=23" />
+  <link rel="stylesheet" href="../../assets/he-pages.css?v=15" />
+
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://getladder.ai/guides/hebrew-drawing-ocr/#article",
+   "headline": "Reading Hebrew construction drawings: why one OCR engine isn’t enough, and what is",
+   "description": "A benchmark of six OCR engines on Hebrew CAD drawings against a 2,559-word answer key, with charts and annotated sheet crops: why every engine stalls near 83%, and how several readings judged by a multimodal LLM reach 91%.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "url": "https://getladder.ai/guides/hebrew-drawing-ocr/",
+   "author": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "publisher": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "mainEntityOfPage": "https://getladder.ai/guides/hebrew-drawing-ocr/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ladder",
+     "item": "https://getladder.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://getladder.ai/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Hebrew drawing OCR",
+     "item": "https://getladder.ai/guides/hebrew-drawing-ocr/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="topbar">
+    <a class="brand" href="../../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <span class="nav-dd"><a href="../../#services" class="nav-dd-top">Services</a><span class="nav-dd-menu"><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a><a href="../../cost-estimates/">Cost estimates</a><a href="../../bid-management/">Bid management & leveling</a><a href="../../rebar-takeoff/">Rebar takeoff</a></span></span>
+      <a href="../../sample/">Sample</a>
+      <a href="../../approach/">How we work</a>
+      <a href="../">Guides</a>
+      <a href="../../#about">About</a>
+      <span class="lang" aria-label="Language"><b aria-current="true">EN</b><a href="../../he/" hreflang="he" lang="he">עברית</a></span>
+      <span class="btns">
+        <a class="btn btn-dark btn-sm" href="#start">Get a quote</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hp-hero">
+    <div class="wrap">
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../../">Ladder</a></li><li><a href="../">Guides</a></li><li aria-current="page">Hebrew drawing OCR</li></ol>
+      <h1>Reading Hebrew construction drawings: <span class="accent">why one OCR engine isn’t enough, and what is</span></h1>
+      <p class="lede">Six OCR engines tested on Hebrew CAD drawings all top out near 83% of words. When we gave several engines’ readings of each phrase to a multimodal LLM acting as judge, recall rose to 91%. Most of that gain came from the judge, not from adding more readers.</p>
+      
+      <aside class="tldr"><h2>In short</h2><ul><li>On Hebrew CAD lettering, every single OCR engine tops out near 83% of words.</li><li>Engines miss different words; a vote can’t fix a word they all got slightly wrong.</li><li>A multimodal LLM judge added 0.061. A second engine added 0.006.</li></ul></aside><p class="meta-line">Ladder · cost estimating firm · updated December 2026</p>
+    </div>
+  </section>  <section class="sec" id="content">
+    <div class="wrap art">
+      <div class="ph">
+<div class="og-slab"><b>0.908</b><span>words read right, against 0.841 for the best single engine</span></div>
+<figure style="margin-top:0"><img src="../../assets/guides/hebrew-ocr-crop.webp" alt="Crop of a Hebrew architectural floor plan with room-data tables. Each Hebrew word is boxed: green where Tesseract read it correctly, red where it missed it." width="1400" height="620" /><figcaption><span class="og-key"><i style="border-color:#1f9d55;background:#1f9d5533"></i>read right</span><span class="og-key"><i style="border-color:#e6261f;background:#e6261f33"></i>missed</span>Tesseract on a floor-plan crop: 161 of 200 Hebrew words (0.805). Misses gather on abbreviations and joined words.</figcaption></figure>
+<div class="og-figs"><div><b>6</b><span>OCR engines benchmarked</span></div><div><b>2,559</b><span>Hebrew words in the answer key</span></div><div><b>0.83</b><span>ceiling of every single engine</span></div><div><b>+0.061</b><span>lift from the LLM judge</span></div><div><b>+0.006</b><span>lift from a second engine</span></div></div>
+
+<h2 id="why">The words on a drawing are the estimate</h2>
+<p>A contractor pricing a building reads the drawings for more than geometry. Room names say what each space is: <span lang="he" dir="rtl">מחסן</span> (storeroom), <span lang="he" dir="rtl">לובי</span> (lobby), <span lang="he" dir="rtl">ממ"ד</span> (safe room). Finish tables say what goes on each floor, wall and ceiling. Notes give the wall type, the ceiling system and the fire rating. The scale caption, <span lang="he" dir="rtl">קנ"מ 1:50</span>, turns millimetres on paper into square metres on site. If a word is missed, an item is missed. If the scale is misread, every quantity on the sheet is wrong.</p>
+<p>In the US, most drawing sets we see still carry a text layer: the PDF knows its words. Israeli sets often don’t. Many are exported with CAD stroke fonts converted to vector lines, so the PDF holds thousands of tiny strokes and no characters. In the tender round we test on below, <strong>all 12 of 12 pages</strong> were like this. The only way to read them is to look at them, which means OCR.</p>
+<p>We needed to know how well OCR can read Hebrew drawings, which engine to use, and whether combining engines helps. This article reports what we measured.</p>
+
+<h2 id="hard">Why Hebrew drawings defeat standard OCR</h2>
+<p>Hebrew OCR is a solved problem for books. Drawings are a different domain, and most of what makes them hard is missing from the data OCR models are trained on.</p>
+<div class="og-hard">
+<div><span class="og-eg" lang="he" dir="rtl">קנ"מ 1:50</span><p><strong>Mixed direction.</strong> Right-to-left words sit beside left-to-right numbers, ratios and dimensions on the same line. Engines often split the line or reverse its order.</p></div>
+<div><span class="og-eg" lang="he" dir="rtl">ע"ג · מ"ר · ממ"ד</span><p><strong>Abbreviations.</strong> Drawings are full of abbreviations marked with gershayim (″). They are short and rare in prose, so a language model built into an engine pushes them toward common words.</p></div>
+<div><span class="og-eg">Stroke fonts</span><p><strong>CAD lettering.</strong> Single-line engineering fonts with even strokes and odd letter shapes, nothing like book type.</p></div>
+<div><span class="og-eg">Hollow letters</span><p><strong>Outline-only text.</strong> Room names and captions are often drawn as letter outlines with no fill. Every free engine we tried fails on these.</p></div>
+<div><span class="og-eg">Tiny, dense</span><p><strong>Tables and tags.</strong> Finish schedules and room tags pack 2–3 mm text into cells crossed by grid lines and hatching.</p></div>
+<div><span class="og-eg">Rotated</span><p><strong>Turned blocks.</strong> Title blocks and notes run at 90°, sometimes on the same sheet as upright text.</p></div>
+</div>
+
+<h2 id="test">What we tested, and how we scored it</h2>
+<p>We asked two questions in order:</p>
+<ul><li><strong>Which single engine reads Hebrew drawings best?</strong> We took six engines with permissive licences, from classic Tesseract to newer neural readers, including two trained specifically on Hebrew.</li>
+<li><strong>Can combining engines beat the best one?</strong> First as a cheap offline vote, then as a production pipeline with an LLM as judge.</li></ul>
+<h3>An answer key that writes itself</h3>
+<p>Hand-typing a key for thousands of drawing words is slow and error-prone. Instead we found drawing sets that do keep a text layer, set in the same CAD Hebrew fonts as the printed lettering. We render each page to an image, give the engine only the image, and match the Hebrew words it returns against the page’s own hidden text. Every Hebrew word on the sheet is counted, and the key can’t drift.</p>
+<p>The key is <strong>7 architectural sheets from one public-sector office building, 2,559 Hebrew words</strong>: floor plans, room-data tables, finish schedules and title blocks. We dropped three electrical sheets from the same set because their text layer is itself scrambled (<span lang="he" dir="rtl">הרואת</span> where the sheet prints <span lang="he" dir="rtl">תאורה</span>, “lighting”). A key you can’t trust is worse than no key.</p>
+<figure><img src="../../assets/guides/hebrew-ocr-sheet.webp" alt="Whole floor-plan sheet: a long office floor with room tags, dimension strings and quantity tables, all lettered in Hebrew." width="1531" height="766" loading="lazy" /><figcaption>One key sheet in full. A typical sheet carries 200–670 Hebrew words, mostly short tags, table cells and notes, not paragraphs. Title block blurred.</figcaption></figure>
+<h3>Two measures, and a held-out round</h3>
+<ul><li><strong>Words read right</strong> (recall): the share of key words the system returns. This is the main measure, because a missed word is a missed item.</li>
+<li><strong>Precision / real-word share</strong>: the share of what the system returns that is real key words, not noise.</li></ul>
+<p>We also ran the full pipeline on a separate, unseen tender round of 12 sheets with no text layer at all. There we measured what the key can’t show: how much junk comes out, and whether scale captions survive.</p>
+
+<h2 id="engines">Six engines, one ceiling: about 83%</h2>
+<p>The first result surprised us. Engines with very different designs (a 1990s-lineage classic, a transformer reader, a Hebrew-specific fine-tune) landed within 0.003 of each other.</p>
+<div class="og-chart"><div class="og-bars"><div class="og-row"><span class="og-lab">Tesseract, tessdata_best heb</span><div class="og-track"><div class="og-fill hi" style="width:82.8%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.828</span></div><div class="og-row"><span class="og-lab">Surya 2.5</span><div class="og-track"><div class="og-fill " style="width:82.7%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.827</span></div><div class="og-row"><span class="og-lab">paddleocr-hebrew</span><div class="og-track"><div class="og-fill " style="width:82.5%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.825</span></div><div class="og-row"><span class="og-lab">Tesseract, standard heb</span><div class="og-track"><div class="og-fill " style="width:81.6%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.816</span></div><div class="og-row"><span class="og-lab">Indra</span><div class="og-track"><div class="og-fill " style="width:77.0%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.770</span></div><div class="og-row"><span class="og-lab">HeOCR R7</span><div class="og-track"><div class="og-fill " style="width:68.0%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.680</span></div><div class="og-row"><span class="og-lab">HeOCR R8b</span><div class="og-track"><div class="og-fill " style="width:61.0%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.610</span></div></div>
+<p class="og-cap">Dark bar = best of the group. Dashed line = 0.858, the bar we later set for the combined system (best single + 0.03).</p></div>
+<div class="tw"><table><thead><tr><th>Engine</th><th class=num>Words read right</th><th class=num>Real-word share</th><th>Licence</th><th>Runs on</th></tr></thead><tbody><tr><td>Tesseract, tessdata_best heb</td><td class=num>0.828</td><td class=num>0.84</td><td>Apache-2.0</td><td>CPU</td></tr><tr><td>Surya 2.5</td><td class=num>0.827</td><td class=num>0.91</td><td>Apache-2.0 code; OpenRAIL weights</td><td>GPU</td></tr><tr><td>paddleocr-hebrew</td><td class=num>0.825</td><td class=num>0.77</td><td>Apache-2.0</td><td>CPU</td></tr><tr><td>Tesseract, standard heb</td><td class=num>0.816</td><td class=num>0.80</td><td>Apache-2.0</td><td>CPU</td></tr><tr><td>Indra</td><td class=num>0.770</td><td class=num>0.89</td><td>Apache-2.0 code; OpenRAIL-M weights</td><td>CPU</td></tr><tr><td>HeOCR R7</td><td class=num>0.680</td><td class=num>0.83</td><td>Apache-2.0</td><td>CPU (trained on old books)</td></tr><tr><td>HeOCR R8b</td><td class=num>0.610</td><td class=num>0.82</td><td>Apache-2.0</td><td>CPU (trained on old books)</td></tr></tbody></table></div>
+<p>Two engines trained on Hebrew (HeOCR) did worst: they learned from old printed books, and drawings look nothing like that. Surya, a modern transformer, had the cleanest output (91% real words) but needs a GPU, about 6.5 minutes a page on a laptop CPU. Swapping Tesseract’s default Hebrew model for its larger <code>tessdata_best</code> model was worth about one point, for free.</p>
+<p>The ceiling raised a question: if the engines are this different, do they miss <em>the same</em> words?</p>
+
+<h2 id="idea">The idea: collect several readings, let a judge decide</h2>
+<p>They don’t miss the same words. When we pooled each engine’s words per page offline, taking every word that either Tesseract or Surya read, recall jumped from 0.83 to <strong>0.92</strong>. The engines fail in different places: one stumbles on abbreviations, another on dense tables, another on stroke shapes. The correct reading is usually there in someone’s output. The hard part is picking it.</p>
+<div class="og-chart"><div class="og-pair"><div class="og-pl">Best single engine</div><div class="og-bars"><div class="og-row"><span class="og-lab"></span><div class="og-track"><div class="og-fill hi" style="width:83.0%"></div></div><span class="og-v">0.83</span></div></div><div class="og-bars"><div class="og-row"><span class="og-lab"></span><div class="og-track"><div class="og-fill " style="width:84.0%"></div></div><span class="og-v">0.84</span></div></div></div><div class="og-pair"><div class="og-pl">Union: every word either engine reads</div><div class="og-bars"><div class="og-row"><span class="og-lab"></span><div class="og-track"><div class="og-fill hi" style="width:92.0%"></div></div><span class="og-v">0.92</span></div></div><div class="og-bars"><div class="og-row"><span class="og-lab"></span><div class="og-track"><div class="og-fill " style="width:80.0%"></div></div><span class="og-v">0.80</span></div></div></div><div class="og-pair"><div class="og-pl">Two-of-three vote</div><div class="og-bars"><div class="og-row"><span class="og-lab"></span><div class="og-track"><div class="og-fill hi" style="width:86.0%"></div></div><span class="og-v">0.86</span></div></div><div class="og-bars"><div class="og-row"><span class="og-lab"></span><div class="og-track"><div class="og-fill " style="width:94.0%"></div></div><span class="og-v">0.94</span></div></div></div><p class="og-cap">Each pair: words read right (dark), real-word share (light). Offline combination of per-page word sets, no model involved.</p></div>
+<p>A plain union picks up every engine’s noise too (real-word share falls to 0.80). A two-of-three majority vote is cleaner, 0.86 recall and 0.94 real-word share, better than any single engine on both measures. But a vote can only choose a reading that two engines happen to agree on. When all of them are a little wrong, it can’t fix the word.</p>
+<blockquote class="pull">So we stopped voting and started judging.</blockquote>
+<p>The design has three steps:</p>
+<ul><li><strong>Read the same region several ways.</strong> Each text region on the sheet is read by more than one engine.</li>
+<li><strong>Line up the readings.</strong> Readings that cover the same spot are aligned into one set of candidates for that phrase: what engine A saw, what engine B saw.</li>
+<li><strong>Ask a judge.</strong> A multimodal LLM gets the image tile and the candidate readings, and returns the phrase as printed. It can pick one reading, combine them, or correct a letter when the image clearly shows it. It may not invent text that isn’t on the sheet.</li></ul>
+<div class="og-flow" aria-label="Diagram: sheet tile, two readers, aligned readings, LLM judge, decided phrase">
+<div class="og-st"><h3>Sheet tile</h3><div>A region of the drawing, rendered as an image</div></div><span class="og-ar" aria-hidden="true">→</span>
+<div class="og-st"><h3>Readers</h3><div>Engine A and engine B read the same region independently</div></div><span class="og-ar" aria-hidden="true">→</span>
+<div class="og-st"><h3>Aligned readings</h3><div><span class="og-rd" lang="he" dir="rtl">מחסן צ'וד</span><span class="og-rd" lang="he" dir="rtl">מחסו איוד</span></div></div><span class="og-ar" aria-hidden="true">→</span>
+<div class="og-st j"><h3>LLM judge</h3><div>Sees the image + both readings. Knows the drawing vocabulary.</div></div><span class="og-ar" aria-hidden="true">→</span>
+<div class="og-st"><h3>Decided phrase</h3><div><span class="og-rd" lang="he" dir="rtl">מחסן ציוד</span>“equipment store”</div></div>
+</div>
+<p class="og-cap">Illustration. Each reading is wrong in a different letter; the second is Surya’s real misreading from our tests. A vote has nothing to agree on, but a judge that can see the image and knows the term gets it right.</p>
+<h3>Why a judge beats a vote</h3>
+<p>A judge brings what the engines lack: <strong>the image and the context</strong>. It can see that a mark is a ″ and not a stray line, that <span lang="he" dir="rtl">ע"ג</span> (“on top of”) is a normal drawing abbreviation, that a phrase sits in a finish-schedule cell and so is probably a material. The engines’ readings keep it anchored. It is correcting text that was detected, not reading the sheet from scratch, which keeps it fast, cheap and hard to fool into making things up.</p>
+
+<h2 id="results">Results: the judge does almost all the work</h2>
+<p>In production we run Tesseract (with <code>tessdata_best</code>) on every text region, Surya on a GPU service as the second reader, and Claude Opus as the judge. The first live run hit an access error on every Surya call, which by accident gave us a clean control: the judge with only one reader.</p>
+<div class="og-chart"><div class="og-bars"><div class="og-row"><span class="og-lab">Surya 2.5 (server)</span><div class="og-track"><div class="og-fill " style="width:55.2%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.552</span></div><div class="og-row"><span class="og-lab">Tesseract, tessdata_best</span><div class="og-track"><div class="og-fill " style="width:84.1%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.841</span></div><div class="og-row"><span class="og-lab">Judge, one reader</span><div class="og-track"><div class="og-fill hi" style="width:90.2%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.902</span></div><div class="og-row"><span class="og-lab">Judge, two readers</span><div class="og-track"><div class="og-fill y" style="width:90.8%"></div><span class="og-mark" style="left:85.8%"></span></div><span class="og-v">0.908</span></div></div></div>
+<div class="tw"><table><thead><tr><th>Setup (7 key sheets, 2,559 words)</th><th class=num>Words read right</th><th class=num>Precision</th></tr></thead><tbody><tr><td>Surya 2.5 (server)</td><td class=num>0.552</td><td class=num>0.811</td></tr><tr><td>Tesseract, tessdata_best</td><td class=num>0.841</td><td class=num>0.916</td></tr><tr><td>Judge, one reader</td><td class=num>0.902</td><td class=num>0.936</td></tr><tr><td>Judge, two readers</td><td class=num>0.908</td><td class=num>0.936</td></tr></tbody></table></div>
+<blockquote class="pull">The judge with one reader scored 0.902. With two readers, 0.908.</blockquote>
+<p>The judge alone added +0.061 over Tesseract. The second engine added +0.006 on top. Looking at the image and knowing the domain matters far more than having a second opinion. A good judge with one reading plus the picture already has most of what it needs.</p>
+<p>The second reader was also weaker than expected: Surya scored 0.552 on the server, against 0.827 in our first local run. We haven’t found the cause yet; the rendering and the client path differ. Even at full strength, a second engine has little room to help once the judge is in place.</p>
+<h3>Cost and speed of the second reader</h3>
+<p>Surya needs a GPU. Warm, on one instance:</p>
+<div class="og-chart"><div class="og-bars"><div class="og-row"><span class="og-lab">Median</span><div class="og-track"><div class="og-fill " style="width:33.7%"></div></div><span class="og-v">30 s</span></div><div class="og-row"><span class="og-lab">95th percentile</span><div class="og-track"><div class="og-fill " style="width:64.0%"></div></div><span class="og-v">57 s</span></div><div class="og-row"><span class="og-lab">Slowest</span><div class="og-track"><div class="og-fill hi" style="width:100.0%"></div></div><span class="og-v">89 s</span></div></div>
+<p class="og-cap">With one GPU and pages read in parallel, Surya was rate-limited on 5 of 12 pages; the system falls back to Tesseract alone. The judge for both runs cost about $5 in total over 19 pages.</p></div>
+
+<h2 id="short">Where it falls short</h2>
+<p>We set three gates before running anything, so the result couldn’t be argued after the fact. The judge passed the one that matters most and failed the other two, for reasons that taught us something.</p>
+<div class="og-gates"><div class="og-gate"><span class="og-tag">Pass</span><b>0.908</b><div>Words read right on the key</div><small>Target: ≥ 0.858</small></div><div class="og-gate f"><span class="og-tag">Fail</span><b>39.4%</b><div>Junk phrases, unseen round</div><small>Target: 43% → ≤ 5%</small></div><div class="og-gate f"><span class="og-tag">Fail</span><b>0 of 2</b><div>Scale captions on 2 sheets</div><small>Target: both parse</small></div></div>
+<h3>A judge keeps the boundaries it is given</h3>
+<p>Junk barely moved (43% → 39%) because the judge works <em>inside</em> each phrase the engine found. If Tesseract outlines a smudge of hatching as a “phrase”, the judge cleans its letters, but the phrase is still there. Correcting text and deciding what counts as text are separate jobs.</p>
+<h3>You can’t judge what nobody read</h3>
+<p>Two scale captions failed. One is set in hollow letters and the other sits in a title block rotated 90°. No engine detected any text there, so there was nothing for the judge to work with. Text that was never detected needs a different tool, such as a dedicated title-block reader. A better judge won’t help.</p>
+
+<h2 id="cleanup">A guarded cleanup pass</h2>
+<p>To attack junk directly, we added a second LLM pass after the judge. It may do exactly two things: <strong>join</strong> phrases that belong together (a scale word and its number, split by the engine) and <strong>drop</strong> phrases that are noise. Plain code then checks every drop: a phrase holding a digit, a scale word or a Hebrew word is never removed, whatever the model says.</p>
+<p>The model proposed 129 joins and 867 drops. The guard accepted 153 joined phrases and 641 drops. Recall held at 0.902, so not one key word was lost. Scale captions that had been split now read whole: <span lang="he" dir="rtl">קנ"מ 1:50</span>.</p>
+<div class="og-chart">
+<h3>Junk share, unseen round</h3><div class="og-bars"><div class="og-row"><span class="og-lab">Tesseract alone</span><div class="og-track"><div class="og-fill " style="width:95.6%"></div></div><span class="og-v">43.0%</span></div><div class="og-row"><span class="og-lab">After judge</span><div class="og-track"><div class="og-fill " style="width:89.3%"></div></div><span class="og-v">40.2%</span></div><div class="og-row"><span class="og-lab">After cleanup</span><div class="og-track"><div class="og-fill hi" style="width:62.9%"></div></div><span class="og-v">28.3%</span></div><div class="og-row"><span class="og-lab">Rule upper limit</span><div class="og-track"><div class="og-fill " style="width:0.2%"></div></div><span class="og-v">0.1%</span></div></div>
+<h3>Junk among phrases of 3+ characters</h3><div class="og-bars"><div class="og-row"><span class="og-lab">After judge</span><div class="og-track"><div class="og-fill " style="width:36.7%"></div></div><span class="og-v">16.5%</span></div><div class="og-row"><span class="og-lab">After cleanup</span><div class="og-track"><div class="og-fill hi" style="width:29.1%"></div></div><span class="og-v">13.1%</span></div></div>
+<h3>Phrases on the page</h3><div class="og-bars"><div class="og-row"><span class="og-lab">After judge</span><div class="og-track"><div class="og-fill " style="width:100.0%"></div></div><span class="og-v">2,041</span></div><div class="og-row"><span class="og-lab">After cleanup</span><div class="og-track"><div class="og-fill hi" style="width:82.3%"></div></div><span class="og-v">1,680</span></div></div>
+<p class="og-cap">“Rule upper limit” is the most a join-and-drop pass could achieve under the guard, measured for free from cached answers before the paid run.</p></div>
+<h3>The 5% junk target measured the wrong thing</h3>
+<ul><li>361 of the 476 phrases still counted as “junk” are one or two characters: <code>-</code>, <code>.</code>, <code>/</code>, a lone letter. They are real printed marks, and keeping them is correct.</li>
+<li>About 100 are Hebrew lettering an engine read as Latin (<code>yam</code>, <code>msn</code>). They are real text, and dropping them would be wrong. The fix belongs in reading, not cleanup.</li></ul>
+<p>On phrases of three or more characters, junk fell from 16.5% to 13.1%.</p>
+
+<h2 id="takeaways">Takeaways</h2>
+<ul><li><strong>Single OCR engines have a ceiling on drawings,</strong> and on Hebrew CAD lettering it sits near 83% whatever the engine’s design. A bigger model of the same kind won’t break through.</li>
+<li><strong>Engines fail on different words.</strong> The right reading usually exists somewhere. Whoever picks it gets the gain.</li>
+<li><strong>A judge with the image beats a vote among readers.</strong> It can fix words that no engine got fully right, and it does nearly as well with one reading as with two.</li>
+<li><strong>Keep the judge on a leash.</strong> It corrects detected text and doesn’t invent new text. Code, not the model, has the final say on deletions.</li>
+<li><strong>Know the judge’s blind spots.</strong> It can’t remove phrase boundaries that shouldn’t exist, and it can’t read text that no engine detected. Those need separate tools.</li>
+<li><strong>Set gates before the run,</strong> and when one fails, check whether the gate measured the right thing.</li></ul>
+<p class="ex-note">Sheet images show one key page. “Words read right” is recall against the page’s own text layer. Engine licences are as published by their authors at the time of testing.</p>
+      <div class="next"><a href="../../quantity-takeoff/"><small>The service</small><b>Quantity takeoff</b></a><a href="../drawing-spec-conflicts/"><small>Next guide</small><b>When drawings and specs disagree</b></a></div>
+      </div>
+      <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#why">Why it matters</a></li><li><a href="#hard">Why Hebrew is hard</a></li><li><a href="#test">What we tested</a></li><li><a href="#engines">Single engines</a></li><li><a href="#idea">Readings + judge</a></li><li><a href="#results">Results</a></li><li><a href="#short">Where it falls short</a></li><li><a href="#cleanup">Cleanup</a></li><li><a href="#takeaways">Takeaways</a></li></ol></nav>
+    </div>
+  </section>
+  <section class="sec" id="start">
+    <div class="wrap">
+      <div class="lead">
+        <div>
+          <h2 class="sec-title">Hebrew drawing set? <span class="accent">Send it over.</span></h2>
+          <p class="sec-sub">Tell us about the project and add a link to the drawings. We’ll come back with scope, fee and delivery date.</p>
+          <p class="alt-cta">Prefer to talk? <a class="btn btn-outline btn-sm" href="https://calendar.app.google/ddxDKCrxcTo2gX5bA" target="_blank" rel="noopener">Book a call <span class="arr">→</span></a></p>
+          <p class="contact-alt">You can also email <a href="mailto:office@getladder.ai">office@getladder.ai</a> or call <a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a>.</p>
+        </div>
+        <div class="form">
+          <form id="projectForm" data-formspree="https://formspree.io/f/xgobzrwq" novalidate>
+            <input type="hidden" name="_subject" value="Quote request from getladder.ai" />
+            <input type="hidden" name="language" value="en" />
+            <input type="hidden" name="page" class="f-page" value="" />
+            <input type="hidden" name="need" id="f-need" value="" />
+            <input type="hidden" name="role" id="f-role" value="" />
+            <div class="row">
+              <div class="field"><label for="f-name">Full name <em>*</em></label><input id="f-name" name="name" autocomplete="name" required /></div>
+              <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
+            </div>
+            <div class="field"><label for="f-phone">Phone <em>*</em></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" required /></div>
+            <div class="field"><label for="f-msg">Tell us about the project <em>*</em></label><textarea id="f-msg" name="message" required placeholder="Project type, what you need, bid date. Paste a link to the drawings if you have one."></textarea></div>
+            <button type="submit" class="btn btn-dark">Send <span class="arr">→</span></button>
+            <p class="note"><em>*</em> Required.</p>
+            <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
+          </form>
+          <div class="ok" role="status"><p class="ok-title" tabindex="-1">Thanks, we got it.</p><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="panel">
+    <div class="foot-grid foot-he">
+      <div class="foot-brand">
+        <a class="brand" href="../../" dir="ltr">Ladder<span class="accent">.</span></a>
+        <p>Preconstruction cost services, from design to bid.</p>
+        <p>United States · Israel</p>
+        <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="../../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../../cost-estimates/">Cost estimates</a></li><li><a href="../../bid-management/">Bid management & leveling</a></li><li><a href="../../rebar-takeoff/">Rebar takeoff</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../../approach/">How we work with AI</a></li><li><a href="../">Guides</a></li><li><a href="../../sample/">Sample estimate</a></li><li><a href="../../#about">About</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Ladder</span>
+      <span><a href="../../privacy-policy/">Privacy Policy</a> · <a href="../../terms-of-use/">Terms of Use</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/intake.js?v=2"></script>
+<script src="../../assets/site.js?v=6"></script>
+</body>
+</html>

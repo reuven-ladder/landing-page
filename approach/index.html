@@ -34,8 +34,48 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/site.css?v=7" />
+  <link rel="stylesheet" href="../assets/site.css?v=24" />
   <link rel="stylesheet" href="../assets/sketch.css?v=6" />
+  <script type="application/ld+json" data-seo>
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://getladder.ai/approach/",
+   "url": "https://getladder.ai/approach/",
+   "name": "How Ladder works with AI",
+   "inLanguage": "en",
+   "about": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "publisher": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "isPartOf": {
+    "@id": "https://getladder.ai/#site"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ladder",
+     "item": "https://getladder.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How we work with AI",
+     "item": "https://getladder.ai/approach/"
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body class="why-sk">
 <header class="site-header">
@@ -43,7 +83,7 @@
     <a class="brand" href="../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="../#services">Services</a>
+      <span class="nav-dd"><a href="../#services" class="nav-dd-top">Services</a><span class="nav-dd-menu"><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a><a href="../cost-estimates/">Cost estimates</a><a href="../bid-management/">Bid management & leveling</a><a href="../rebar-takeoff/">Rebar takeoff</a></span></span>
       <a href="../sample/">Sample</a>
       <a href="./" aria-current="page">How we work</a>
       <a href="../guides/">Guides</a>
@@ -77,23 +117,11 @@
     <figure class="sk-draw sk-papers"><svg id="papers-sketch" role="img" aria-label="Drawings and a 1,186-page specification that refer to each other, and addendum 4 arriving after the RFI cutoff"></svg><figcaption class="hand">“You’re low by 14%.”<br><span class="unresolved">Good news, or a missed scope?</span></figcaption></figure>
   </section>
 
-  <section class="sk-wide" id="compare">
-    <div class="sk-head">
-      <p class="sk-kick">What you actually get</p>
-      <h2>A tool helps you measure.<br><span class="accent">We deliver the estimate.</span></h2>
-    </div>
-    <div class="sk-compare">
-      <div class="sk-box sk-opt sk-x"><p class="sk-opt-k">Takeoff software</p><p class="sk-opt-b">Faster measuring. Your team still reads the set, prices the work and checks it.</p><p class="hand">You run it.</p></div>
-      <div class="sk-box sk-opt sk-x"><p class="sk-opt-k">Takeoff service</p><p class="sk-opt-b">Quantities delivered. Pricing, open questions and review usually stay with you.</p><p class="hand">You check it.</p></div>
-      <div class="sk-box sk-opt sk-us" data-ink="blue"><p class="sk-opt-k">Ladder</p><p class="sk-opt-b">Quantities, pricing, open questions for your RFIs and a reviewed estimate. Plus people who answer when you call.</p><p class="hand">We deliver it.</p></div>
-    </div>
-  </section>
-
   <section class="sk-wide" id="team">
     <div class="sk-head">
       <p class="sk-kick">Meet the department</p>
-      <h2>Dozens of agents read every sheet.<br><span class="accent">People make the calls.</span></h2>
-      <p>We run dozens of specialist agents. Each one reads its part of the set, all of it, and shows where every finding came from. Our cost professionals direct them, price the work and decide what goes into your estimate. Meet five of them.</p>
+      <h2>AI reads the plans.<br><span class="accent">Estimators make the decisions.</span></h2>
+      <p>We run specialist AI agents. Each one reads its part of the set, all of it, and shows where every finding came from. Our cost professionals direct them, price the work and decide what goes into your estimate. Meet five of them.</p>
     </div>
     <div class="sk-org">
       <svg class="sk-links" aria-hidden="true"></svg>
@@ -109,7 +137,7 @@
         <article class="sk-box sk-agent"><span class="sk-av" data-icon="addenda"></span><h3 class="hand">Addie</h3><p class="sk-role">Addenda agent</p><p>Compares every addendum and revision with the set before it, and tells the others what changed.</p><p class="sk-trait">Reads addendum 4 as carefully as addendum 1.</p></article>
         <article class="sk-box sk-agent"><span class="sk-av" data-icon="list"></span><h3 class="hand">Page</h3><p class="sk-role">Coverage agent</p><p>Keeps the list: every sheet and spec section read, used, or set aside with a reason.</p><p class="sk-trait">Unread: 0.</p></article>
       </div>
-      <p class="hand sk-more">+ dozens more, from concrete and roofing to finishes and sitework.</p>
+      <p class="hand sk-more">+ more agents, from concrete and roofing to finishes and sitework.</p>
       <p class="sk-all"><b>None of them</b> gets tired on page 900 or reuses last job’s rate without asking, and none of them makes the final call.</p>
     </div>
   </section>
@@ -128,41 +156,14 @@
     <p class="sk-strip-note">Illustrative example.</p>
   </section>
 
-  <section class="sk-sec" id="check">
-    <div class="sk-prose">
-      <p class="sk-kick">Every number, traceable</p>
-      <h2>Check any line<br><span class="accent">against its sheet.</span></h2>
-      <p>Contractors ask about accuracy first when AI is involved, and they should.</p>
-      <p>Every quantity points to the sheet it came from, every assumption is written down, and a cost professional reviews the estimate before it reaches you.</p>
-    </div>
-    <div class="sk-box sk-sheet">
-      <p class="sk-sheet-k">Estimate · Rev 2 <span class="hand">tap a line ↓</span></p>
-      <details class="sk-line" name="sk-lines" open><summary><span class="c">08 71 00</span><span class="d">Door hardware sets</span><span class="q">146 EA</span></summary><dl><dt>Basis</dt><dd>Counted from the door schedule; set rate by hardware type.</dd><dt>Source</dt><dd>A-601 · Spec 08 71 00 §2.4</dd><dt>Reviewed</dt><dd>Cost professional, Ladder</dd></dl></details>
-      <details class="sk-line" name="sk-lines"><summary><span class="c">08 71 00</span><span class="d">Closers · set 4</span><span class="q">8 EA</span></summary><dl><dt>Basis</dt><dd>Closers on the 8 fire-rated set 4 doors, per spec and life-safety plan.</dd><dt>Source</dt><dd>Spec 08 71 00 · A-601 · G-101</dd><dt>Open</dt><dd class="rfi">RFI #9 · closers on the other 4 set 4 doors</dd></dl></details>
-      <details class="sk-line" name="sk-lines"><summary><span class="c">07 54 23</span><span class="d">TPO roofing</span><span class="q">18,400 SF</span></summary><dl><dt>Basis</dt><dd>Roof plan area plus parapet turn-ups.</dd><dt>Source</dt><dd>A-501, reissued in addendum 4 · re-measured after Addie’s compare</dd><dt>Reviewed</dt><dd>Cost professional, Ladder</dd></dl></details>
-      <details class="sk-line" name="sk-lines"><summary><span class="c">22 14 26</span><span class="d">Roof drains</span><span class="q">Allowance</span></summary><dl><dt>Basis</dt><dd>Drain count unclear on the plumbing roof plan.</dd><dt>Source</dt><dd>P-501</dd><dt>Open</dt><dd class="rfi">Allowance, listed in the assumption log</dd></dl></details>
-      <p class="sk-sheet-note">Illustrative lines.</p>
-    </div>
-  </section>
-
   <section class="sk-sec sk-flip" id="memory">
     <div class="sk-prose">
       <p class="sk-kick">What carries forward</p>
-      <h2>Your best estimator’s memory,<br><span class="accent">written down.</span></h2>
+      <h2>Every decision is logged,<br><span class="accent">and reused on the next job.</span></h2>
       <p>Every question, decision and assumption is logged with its source. And every project leaves a new check behind for the next one.</p>
       <p class="sk-em">When someone retires, the checks stay.</p>
     </div>
     <figure class="sk-draw sk-memory"><svg id="memory-sketch" role="img" aria-label="A checklist of cross-checks run on every new set, with one check added from the last project"></svg><figcaption class="hand">Last project’s lesson,<br>this project’s check.</figcaption></figure>
-  </section>
-
-  <section class="sk-sec" id="example">
-    <div class="sk-prose">
-      <p class="sk-kick">After bid day</p>
-      <h2>“What if we<br><span class="accent">change this?”</span></h2>
-      <p>The layout changes. We revisit the affected quantities and pricing, explain the cost impact and flag what still needs a decision.</p>
-      <p class="sk-note">The scope and delivery date of each update are agreed with you.</p>
-    </div>
-    <figure class="sk-draw sk-building"><svg id="building-sketch" role="img" aria-label="The same sketched building with the revised area highlighted, showing the scope that is checked again"></svg><figcaption><span class="hand">What changed?</span> <span class="hand unresolved">What does it mean for cost?</span></figcaption></figure>
   </section>
 
   <section class="sk-close">
@@ -187,7 +188,7 @@
         <p>United States · Israel</p>
         <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../estimate-review/">Estimate & takeoff review</a></li><li><a href="../cost-estimates/">Cost estimates</a></li><li><a href="../bid-management/">Bid management & leveling</a></li></ul></div><div><h4>Guides</h4><ul><li><a href="../guides/drawing-spec-conflicts/">When drawings and specs disagree</a></li><li><a href="../guides/bid-leveling/">Why bids come in 30% apart</a></li><li><a href="../guides/estimate-cost-and-timing/">What an estimate costs</a></li><li><a href="../sample/">Sample estimate</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="./">How we work with AI</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../cost-estimates/">Cost estimates</a></li><li><a href="../bid-management/">Bid management & leveling</a></li><li><a href="../rebar-takeoff/">Rebar takeoff</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="./">How we work with AI</a></li><li><a href="../guides/">Guides</a></li><li><a href="../sample/">Sample estimate</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
     </div>
     <div class="foot-base">
       <span>© <span id="year">2026</span> Ladder</span>
@@ -198,7 +199,7 @@
 
 
 <script src="../assets/sketch/rough.js"></script>
-<script src="../assets/sketch.js?v=6"></script>
-<script src="../assets/site.js?v=4"></script>
+<script src="../assets/sketch.js?v=7"></script>
+<script src="../assets/site.js?v=6"></script>
 </body>
 </html>

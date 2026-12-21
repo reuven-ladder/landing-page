@@ -44,13 +44,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/quantity-takeoff/" />
   </url>
   <url>
-    <loc>https://getladder.ai/estimate-review/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/estimate-review/" />
-    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/boq-review/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/estimate-review/" />
-  </url>
-  <url>
     <loc>https://getladder.ai/cost-estimates/</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/cost-estimates/" />
@@ -70,6 +63,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/guides/" />
     <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/guides/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/guides/hebrew-drawing-ocr/</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://getladder.ai/guides/bid-leveling/</loc>
@@ -105,13 +102,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/quantity-takeoff/" />
     <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/boq/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/quantity-takeoff/" />
-  </url>
-  <url>
-    <loc>https://getladder.ai/he/boq-review/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/estimate-review/" />
-    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/boq-review/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/estimate-review/" />
   </url>
   <url>
     <loc>https://getladder.ai/he/cost-estimates/</loc>
@@ -175,5 +165,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/company/" />
     <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/company/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/company/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/rebar-takeoff/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/rebar-takeoff/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/rebar-takeoff/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/rebar-takeoff/" />
+  </url>
+  <url>
+    <loc>https://getladder.ai/he/rebar-takeoff/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getladder.ai/rebar-takeoff/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://getladder.ai/he/rebar-takeoff/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getladder.ai/rebar-takeoff/" />
   </url>
 </urlset>

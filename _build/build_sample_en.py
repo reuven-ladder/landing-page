@@ -120,7 +120,7 @@ s = s.replace('<link rel="stylesheet" href="../assets/site.css?v=7" />',
               '<link rel="stylesheet" href="../assets/site.css?v=7" />\n  <link rel="stylesheet" href="../assets/he-pages.css?v=13" />\n  <script>document.documentElement.classList.add(\'js\')</script>', 1)
 s = s.replace('<link rel="canonical" href="https://getladder.ai/sample/" />',
               '<link rel="canonical" href="https://getladder.ai/sample/" />\n  <link rel="alternate" hreflang="en" href="https://getladder.ai/sample/" />\n  <link rel="alternate" hreflang="he" href="https://getladder.ai/he/sample/" />\n  <link rel="alternate" hreflang="x-default" href="https://getladder.ai/sample/" />', 1)
-s = s.replace('<script src="../assets/site.js?v=2"></script>', '<script src="../assets/sample.js?v=2"></script>\n<script src="../assets/site.js?v=3"></script>')
+s = s.replace('<script src="../assets/site.js?v=6"></script>', '<script src="../assets/sample.js?v=2"></script>\n<script src="../assets/site.js?v=3"></script>')
 s = re.sub(r'<header class="site-header">.*?</header>', lambda m: header("sample/", "../quantity-takeoff/#start"), s, flags=re.S)
 s = re.sub(r'<footer class="site-footer">.*?</footer>', lambda m: footer("sample/"), s, flags=re.S)
 s = s.replace('href="../#start">Request a quote', 'href="../quantity-takeoff/#start">Request a quote')

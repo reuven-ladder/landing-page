@@ -49,10 +49,10 @@ T = [
     ('<p class="sk-opt-k">Ladder</p><p class="sk-opt-b">Quantities, pricing, open questions for your RFIs and a reviewed estimate. Plus people who answer when you call.</p><p class="hand">We deliver it.</p>',
      '<p class="sk-opt-k">Ladder</p><p class="sk-opt-b">כמויות, תמחור, שאלות הבהרה מוכנות וכתב שנבדק. ואנשים שעונים כשמתקשרים.</p><p class="hand">אנחנו מוסרים.</p>'),
     # team
-    ('<p class="sk-kick">Meet the department</p>\n      <h2>Dozens of agents. Every sheet.<br><span class="accent">People make the calls.</span></h2>',
-     '<p class="sk-kick">הכירו את הצוות</p>\n      <h2>עשרות סוכנים. כל גיליון.<br><span class="accent">אנשים מחליטים.</span></h2>'),
-    ('<p>We run dozens of specialist agents. Each one reads its part of the set, all of it, and shows where every finding came from. Our cost professionals direct them, price the work and decide what goes into your estimate. Meet five of them.</p>',
-     '<p>אנחנו מפעילים עשרות סוכני AI מתמחים. כל אחד קורא את החלק שלו בסט, את כולו, ומראה מאיפה הגיע כל ממצא. הכמאים שלנו מכוונים אותם, מתמחרים ומחליטים מה נכנס לכתב שלכם. הנה חמישה מהם.</p>'),
+    ('<p class="sk-kick">Meet the department</p>\n      <h2>AI reads the plans.<br><span class="accent">Estimators make the decisions.</span></h2>',
+     '<p class="sk-kick">הכירו את הצוות</p>\n      <h2>סוכני AI קוראים את הסט.<br><span class="accent">כמאים מחליטים.</span></h2>'),
+    ('<p>We run specialist AI agents. Each one reads its part of the set, all of it, and shows where every finding came from. Our cost professionals direct them, price the work and decide what goes into your estimate. Meet five of them.</p>',
+     '<p>אנחנו מפעילים סוכני AI מתמחים. כל אחד קורא את החלק שלו בסט, את כולו, ומראה מאיפה הגיע כל ממצא. הכמאים שלנו מכוונים אותם, מתמחרים ומחליטים מה נכנס לכתב שלכם. הנה חמישה מהם.</p>'),
     ('<h3>Omri Admon</h3><p class="sk-role">CEO</p><p>Runs your project with you: scope, schedule and delivery.</p>', '<h3>עומרי אדמון</h3><p class="sk-role">מנכ״ל</p><p>מנהל איתכם את הפרויקט: היקף, לוח זמנים ומסירה.</p>'),
     ('<h3>Your cost professional</h3><p class="sk-role">Leads the estimate</p><p>Directs the agents, challenges what they find, prices the work and makes every call. Reviews the estimate before it reaches you.</p><p class="hand">Named in your proposal.</p>',
      '<h3>הכמאי/ת שלכם</h3><p class="sk-role">מוביל/ה את הכתב</p><p>מכוון/ת את הסוכנים, מאתגר/ת את מה שהם מוצאים, מתמחר/ת ומכריע/ה בכל שאלה. בודק/ת את הכתב לפני שהוא מגיע אליכם.</p><p class="hand">השם מופיע בהצעה.</p>'),
@@ -67,7 +67,7 @@ T = [
      '<h3 class="hand">עדי</h3><p class="sk-role">סוכן מהדורות</p><p>משווה כל מהדורה ותיקון לסט שלפניו, ומעדכן את כולם מה השתנה.</p><p class="sk-trait">קורא את תיקון 4 בדיוק כמו את תיקון 1.</p>'),
     ('<h3 class="hand">Page</h3><p class="sk-role">Coverage agent</p><p>Keeps the list: every sheet and spec section read, used, or set aside with a reason.</p><p class="sk-trait">Unread: 0.</p>',
      '<h3 class="hand">יובל</h3><p class="sk-role">סוכן כיסוי</p><p>מחזיק את הרשימה: כל גיליון וכל פרק מפרט שנקרא, נוצל או הוצא, עם סיבה.</p><p class="sk-trait">לא נקראו: 0.</p>'),
-    ('+ dozens more, from concrete and roofing to finishes and sitework.', '+ עוד עשרות, מבטון ואיטום ועד גמר ופיתוח.'),
+    ('+ dozens more, from concrete and roofing to finishes and sitework.', '+ סוכנים נוספים, מבטון ואיטום ועד גמר ופיתוח.'),
     ('<b>All of them:</b> don’t get tired on page 900. Don’t reuse last job’s rate without asking. Never make the final call.', '<b>כולם:</b> לא מתעייפים בעמוד 900. לא לוקחים מחיר מהפרויקט הקודם בלי לשאול. אף פעם לא מחליטים לבד.'),
     ('The agents report to people. Never the other way round.', 'הסוכנים עובדים בשביל האנשים. אף פעם לא להפך.'),
     # finding
@@ -119,7 +119,7 @@ T = [
     ('<p class="sk-contact">You can also email <a href="mailto:office@getladder.ai">office@getladder.ai</a> or call <a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a>.</p>',
      '<p class="sk-contact">אפשר גם לכתוב ל-<a href="mailto:office@getladder.ai">office@getladder.ai</a> או להתקשר ל-<a href="tel:+972524732842" dir="ltr">+972-52-473-2842</a>.</p>'),
     ('src="../../assets/sketch/rough.js"', 'src="../../assets/sketch/rough.js"'),
-    ('<script src="../../assets/site.js?v=2"></script>', '<script src="../../assets/site.js?v=3"></script>'),
+    ('<script src="../../assets/site.js?v=6"></script>', '<script src="../../assets/site.js?v=3"></script>'),
 ]
 s = src
 for en, he in T:

@@ -35,7 +35,7 @@ s = re.sub(r'          <form id="projectForm".*?</div>\n(?=        </div>\n     
 s = s.replace('<p class="sec-sub">Leave your details and we’ll get back to you about the project.</p>',
               '<p class="sec-sub">Tell us about the project and add a link to the drawings. We’ll come back with scope, fee and delivery date.</p>')
 s = re.sub(r"<script>\n  document\.querySelectorAll\('\[data-need\]'\).*?</script>\n", '<script src="assets/intake.js?v=2"></script>\n', s, count=1, flags=re.S)
-s = s.replace('<script src="assets/site.js?v=2"></script>', '<script src="assets/site.js?v=3"></script>')
+s = s.replace('<script src="assets/site.js?v=6"></script>', '<script src="assets/site.js?v=3"></script>')
 # service offers point at their pages
 for name, url in [('"name": "Quantity takeoff', "quantity-takeoff/"), ('"name": "Bid management"', "bid-management/"), ('"name": "Cost estimates', "cost-estimates/")]:
     m = re.search(re.escape(name) + r'[^"]*",', s)
@@ -53,7 +53,7 @@ if 'hreflang="he" href="https://getladder.ai/he/approach/"' not in s:
     s = s.replace('<link rel="canonical" href="https://getladder.ai/approach/" />', '<link rel="canonical" href="https://getladder.ai/approach/" />\n  <link rel="alternate" hreflang="en" href="https://getladder.ai/approach/" />\n  <link rel="alternate" hreflang="he" href="https://getladder.ai/he/approach/" />\n  <link rel="alternate" hreflang="x-default" href="https://getladder.ai/approach/" />', 1)
 s = s.replace('<title>Why Ladder — Ladder</title>', '<title>How we work with AI — Ladder, construction cost estimating</title>')
 s = s.replace('href="../#start">Get a quote', 'href="../quantity-takeoff/#start">Get a quote')
-s = s.replace('<script src="../assets/site.js?v=2"></script>', '<script src="../assets/site.js?v=3"></script>')
+s = s.replace('<script src="../assets/site.js?v=6"></script>', '<script src="../assets/site.js?v=3"></script>')
 p.write_text(s)
 
 # ---------------- company
