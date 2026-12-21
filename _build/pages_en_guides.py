@@ -9,6 +9,7 @@ HUB = "guides/"
 G1, G2, G3 = "guides/bid-leveling/", "guides/estimate-cost-and-timing/", "guides/drawing-spec-conflicts/"
 G4 = "guides/hebrew-drawing-ocr/"
 GUIDES = [
+    ("ai-construction-estimating/", "AI and estimating", "AI construction estimating: why the agents need an estimator", "The engineers who build AI agents fully hand off only a fifth of their work at most. What that means for takeoffs and estimates."),
     (G3, "Worked example", "When the drawings and specs disagree: from conflict to RFI", "Three conflicts in one bid set, $121,000 of scope, and three bidders who each read it differently. What to ask, and what to carry when the RFI deadline has passed."),
     (G1, "Worked example", "Why bids on the same drawings come in 30% apart", "Four drywall bids from $612,000 to $801,000. Where the scope gaps hide, and how leveling changed who was low."),
     (G2, "Guide", "What a construction estimate costs, and how long it takes", "One 40,000 SF project hour by hour, three buildings of the same size with very different effort, and what a cheap estimate really costs."),

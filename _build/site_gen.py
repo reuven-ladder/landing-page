@@ -53,7 +53,7 @@ L = {
                cta="לקבלת הצעת מחיר", menu="תפריט", main="ראשי", lang_label="שפה", home_label="Ladder דף הבית",
                loc="ישראל · ארה״ב", foot_brand="חברה להנדסה כלכלית מודרנית: שירותי כמאות וניהול מכרזים, עם טובי הכמאים בארץ וסוכני AI.", phone=("+972524732842", "+972-52-473-2842"),
                foot=[("שירותים", [("he/boq/", "הכנת כתב כמויות"), ("he/cost-estimates/", "אומדני עלות"), ("he/tender-management/", "ניהול מכרזים והשוואת הצעות"), ("he/rebar-takeoff/", "חישובי ברזל")]),
-                     ("Ladder", [("he/approach/", "איך אנחנו עובדים עם AI"), ("he/guides/", "מדריכים"), ("he/sample/", "כתב כמויות לדוגמה"), ("he/#about", "אודות"), ("he/#faq", "שאלות נפוצות"), ("he/company/#careers", "קריירה"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
+                     ("Ladder", [("he/approach/", "איך אנחנו עובדים עם AI"), ("he/boq-software/", "תוכנה לכתב כמויות או שירות"), ("he/guides/", "מדריכים"), ("he/sample/", "כתב כמויות לדוגמה"), ("he/#about", "אודות"), ("he/#faq", "שאלות נפוצות"), ("he/company/#careers", "קריירה"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
                legal=("מדיניות פרטיות", "תנאי שימוש"), crumbs="פירורי לחם", locale="he_IL", talk="מעדיפים לדבר?", book="לתיאום שיחה", arrow="←",
                write="אפשר גם לכתוב ל-", call="או להתקשר ל-", toc="בעמוד הזה", tldr="בקצרה", read="לקריאה", updated="Ladder · משרד כמאות · עודכן בדצמבר 2026",
                intake_title='שלחו תוכניות, <span class="accent">קבלו הצעה.</span>', intake_sub="ספרו לנו על הפרויקט והוסיפו קישור לתיקיית התוכניות. נחזור עם היקף, שכר טרחה ומועד מסירה.",
@@ -62,7 +62,7 @@ L = {
                cta="Get a quote", menu="Menu", main="Main", lang_label="Language", home_label="Ladder home",
                loc="United States · Israel", foot_brand="Preconstruction cost services, from design to bid.", phone=("+18455700597", "+1 (845) 570-0597"),
                foot=[("Services", [("quantity-takeoff/", "Quantity takeoff & BOQ"), ("cost-estimates/", "Cost estimates"), ("bid-management/", "Bid management & leveling"), ("rebar-takeoff/", "Rebar takeoff")]),
-                     ("Ladder", [("approach/", "How we work with AI"), ("guides/", "Guides"), ("sample/", "Sample estimate"), ("#about", "About"), ("faq/", "FAQ"), ("company/#careers", "Careers"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
+                     ("Ladder", [("approach/", "How we work with AI"), ("ai-construction-estimating/", "AI construction estimating"), ("guides/", "Guides"), ("sample/", "Sample estimate"), ("#about", "About"), ("faq/", "FAQ"), ("company/#careers", "Careers"), ("https://www.linkedin.com/company/ladder-ai/", "LinkedIn")])],
                legal=("Privacy Policy", "Terms of Use"), crumbs="Breadcrumb", locale="en_US", talk="Prefer to talk?", book="Book a call", arrow="→",
                write="You can also email ", call="or call ", toc="On this page", tldr="In short", read="Read", updated="Ladder · cost estimating firm · updated December 2026",
                intake_title='Send the set, <span class="accent">get a quote.</span>', intake_sub="Tell us about the project and add a link to the drawings. We’ll come back with scope, fee and delivery date.",
@@ -268,7 +268,7 @@ def page(p, title, desc, main, ld=(), og_title=None, scripts=("intake.js?v=2",),
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="{a('site.css?v=24')}" />
+  <link rel="stylesheet" href="{a('site.css?v=27')}" />
   <link rel="stylesheet" href="{a('world.css?v=23')}" />{rtl}
   <link rel="stylesheet" href="{a('he-pages.css?v=15')}" />
 {"  <script>document.documentElement.classList.add('js')</script>" if js_class else ""}{extra_head}

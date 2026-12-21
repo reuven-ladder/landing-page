@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Analytics (GA4) -->
+  <script>
+    var GA_ID = 'G-2SN38LE7MF';
+    (function(){
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(s);
+    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+  </script>
+  <title>AI construction estimating: why agents need an estimator | Ladder</title>
+  <meta name="description" content="Why the best AI construction estimates come from AI agents managed and checked by estimators. What Anthropic’s 2026 agentic coding research found about delegating to AI, and what it means for takeoffs and estimates." />
+  <meta name="theme-color" content="#fafaf7" />
+  <link rel="canonical" href="https://getladder.ai/ai-construction-estimating/" />
+  <link rel="alternate" hreflang="en" href="https://getladder.ai/ai-construction-estimating/" />
+  <meta property="og:title" content="AI construction estimating: why agents need an estimator | Ladder" />
+  <meta property="og:description" content="Why the best AI construction estimates come from AI agents managed and checked by estimators. What Anthropic’s 2026 agentic coding research found about delegating to AI, and what it means for takeoffs and estimates." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://getladder.ai/ai-construction-estimating/" />
+  <meta property="og:image" content="https://getladder.ai/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700&family=Wix+Madefor+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/site.css?v=27" />
+  <link rel="stylesheet" href="../assets/world.css?v=23" />
+  <link rel="stylesheet" href="../assets/he-pages.css?v=15" />
+
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://getladder.ai/ai-construction-estimating/#article",
+   "headline": "AI construction estimating: why the agents need an estimator",
+   "description": "Why the best AI construction estimates come from AI agents managed and checked by estimators. What Anthropic’s 2026 agentic coding research found about delegating to AI, and what it means for takeoffs and estimates.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "url": "https://getladder.ai/ai-construction-estimating/",
+   "author": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "publisher": {
+    "@id": "https://getladder.ai/#org"
+   },
+   "mainEntityOfPage": "https://getladder.ai/ai-construction-estimating/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Ladder",
+     "item": "https://getladder.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://getladder.ai/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI construction estimating",
+     "item": "https://getladder.ai/ai-construction-estimating/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://getladder.ai/ai-construction-estimating/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can AI do a construction takeoff on its own?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can count, measure and flag conflicts very fast. It still misreads details, misses scope that isn’t drawn, and can’t decide what to carry when documents disagree. That’s why an estimator checks and decides on every Ladder takeoff."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How accurate is AI estimating?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "That depends on the set and on who checks the output, so we don’t quote one figure. Every quantity in our workbook links to the sheet and calculation behind it, so you can check any line yourself."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my data used to train AI models?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We don’t train models on client documents or data. Your drawings are used only to deliver your project."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does it cost and how long does it take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the trades in scope, project size, how complete the set is and the bid date. Send a link to the set and we come back with scope, fee and delivery date before any work starts."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="topbar">
+    <a class="brand" href="../" aria-label="Ladder home">Ladder<span class="accent">.</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <span class="nav-dd"><a href="../#services" class="nav-dd-top">Services</a><span class="nav-dd-menu"><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a><a href="../cost-estimates/">Cost estimates</a><a href="../bid-management/">Bid management & leveling</a><a href="../rebar-takeoff/">Rebar takeoff</a></span></span>
+      <a href="../sample/">Sample</a>
+      <a href="../approach/">How we work</a>
+      <a href="../guides/">Guides</a>
+      <a href="../#about">About</a>
+      <span class="lang" aria-label="Language"><b aria-current="true">EN</b><a href="../he/" hreflang="he" lang="he">עברית</a></span>
+      <span class="btns">
+        <a class="btn btn-dark btn-sm" href="#start">Get a quote</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hp-hero">
+    <div class="wrap">
+      <ol class="crumbs" aria-label="Breadcrumb"><li><a href="../">Ladder</a></li><li><a href="../guides/">Guides</a></li><li aria-current="page">AI construction estimating</li></ol>
+      <h1>AI construction estimating: <span class="accent">why the agents need an estimator</span></h1>
+      <p class="lede">The engineers who build AI agents use them in 60% of their work, but fully hand off only a fifth of it at most. What that tells us about AI takeoffs and estimates, and how we split the work between agents and estimators.</p>
+      
+      <aside class="tldr"><h2>In short</h2><ul><li>Anthropic’s engineers use AI in about 60% of their work but fully delegate only 0–20% of tasks.</li><li>They delegate what’s easy to verify and keep what needs judgment.</li><li>In estimating: agents count and measure; an estimator decides what to carry, prices it and reviews every line.</li></ul></aside><p class="meta-line">Ladder · cost estimating firm · updated December 2026</p>
+    </div>
+  </section>  <section class="sec" id="content">
+    <div class="wrap art">
+      <div class="ph">
+<h2 id="question">The question behind the search</h2>
+<p>Most people who search for “AI construction estimating” are hoping for one thing: a tool that takes a drawing set and returns a number. The technology is real. AI can now read a 200-sheet set, count every door and measure every wall faster than any person. So why do we still put an estimator on every job?</p>
+<p>The best answer doesn’t come from construction. It comes from software engineering, the field where AI agents are furthest along, and from the people who build them.</p>
+
+<h2 id="research">What the people building AI agents found</h2>
+<p>In its 2026 report on agentic coding, Anthropic, the company behind Claude, looked at how its own engineers work with AI. They use it in roughly <strong>60% of their work</strong>.<sup class="ref"><a href="#ref1">[1]</a></sup> Yet they say they can <strong>“fully delegate” only 0–20% of their tasks</strong>. The rest is collaboration: the AI does the work, a person sets it up, supervises it, checks it and decides.</p>
+<p>The report explains the pattern. Engineers hand off tasks that are <em>easily verifiable</em>, where they “can relatively easily sniff-check on correctness.” They keep for themselves anything that needs design judgment, organizational context or “taste.” One engineer put it this way:</p>
+<blockquote>“I’m primarily using AI in cases where I know what the answer should be or should look like. I developed that ability by doing software engineering ‘the hard way.’”<sup class="ref"><a href="#ref1">[1]</a></sup></blockquote>
+<p>Replace “software engineering” with “estimating” and you have the whole argument. An agent that counts 212 doors is only useful if someone knows what a door schedule for that building should look like, and notices when it doesn’t.</p>
+
+
+<h2 id="cases">The same pattern, outside software</h2>
+<p>This isn’t only a coding story. Two well-documented cases from other professions show both sides of it.</p>
+<h3>Where it works: breast cancer screening in Sweden</h3>
+<p>In the MASAI trial, more than 80,000 women in Sweden were randomly split between standard screening, where two radiologists read every mammogram, and AI-supported screening. In the AI arm, the AI didn’t make the diagnosis. It scored each exam for risk and marked suspicious areas. Low-risk exams went to one radiologist, high-risk exams to two, and the radiologists made every call.<sup class="ref"><a href="#ref2">[2]</a></sup></p>
+<p>The result, published in <em>The Lancet Oncology</em>: radiologists’ reading workload fell by <strong>44%</strong>, and the AI-supported arm found <strong>6 cancers per 1,000 women versus 5</strong>, without more false positives.<sup class="ref"><a href="#ref2">[2]</a></sup> That is “reviewing what matters” in practice: the machine sorts and flags, the experts spend their attention where the risk is.</p>
+<h3>Where it fails: the brief nobody checked</h3>
+<p>In 2023, two New York lawyers filed a brief in <em>Mata v. Avianca</em> citing six court decisions they had found with ChatGPT. None of them existed. The judge found the lawyers had acted in bad faith, fined them and their firm $5,000, and ordered them to send his ruling to every judge falsely named as an author.<sup class="ref"><a href="#ref3">[3]</a></sup> One lawyer told the court he hadn’t believed the tool could invent cases.</p>
+<p>The tool was the same kind in both stories. The difference was whether a professional who knew what the answer should look like stood between the output and the decision.</p>
+<h3>And construction?</h3>
+<p>Construction is earlier on this curve. In a 2025 survey of more than 2,200 professionals by RICS, <strong>45%</strong> of organizations reported no AI use at all, and only <strong>1%</strong> had scaled it across projects.<sup class="ref"><a href="#ref4">[4]</a></sup> By RICS’s 2026 survey, the share of construction firms with no AI use had dropped to <strong>29%</strong>,<sup class="ref"><a href="#ref5">[5]</a></sup> but most firms are still piloting. That leaves room to adopt AI the way the radiologists did, not the way the lawyers did.</p>
+
+<h2 id="split">What that means for a takeoff</h2>
+<p>Split an estimate the way those engineers split their work, and the line falls in a predictable place.</p>
+<div class="tw"><table><thead><tr><th>Easy to verify: agents do it</th><th>Needs judgment: the estimator decides</th></tr></thead><tbody><tr><td>Counting doors, fixtures and equipment from plans and schedules</td><td>What to carry when the drawings and the spec disagree</td></tr><tr><td>Measuring walls, slabs, roofing and runs</td><td>Which unit rate and which source fits this job</td></tr><tr><td>Comparing every addendum with the set before it</td><td>What is excluded, and what becomes an allowance</td></tr><tr><td>Listing every sheet and spec section read or set aside</td><td>How to word the RFI, and whether it can wait</td></tr><tr><td>Flagging a mismatch, with both sources</td><td>The final number, and signing off before delivery</td></tr></tbody></table></div>
+<p>Neither side of the table works alone. Agents without an estimator produce fast numbers nobody can stand behind. An estimator without agents runs out of hours on page 400 of a 1,186-page spec, and the assumptions start.</p>
+
+<h2 id="team">From one assistant to a team of agents</h2>
+<p>The same report predicts that in 2026 single agents give way to <strong>coordinated teams</strong><sup class="ref"><a href="#ref1">[1]</a></sup>: an orchestrator splits the work among specialist agents, each with its own context, and brings the results together. It also describes the engineer’s new job as orchestrating agents, evaluating their output and making sure the work solves the right problem.</p>
+<p>That is how we run an estimate. Specialist agents each read their part of the set in full: openings, structure, MEP, addenda, and one that only tracks what has been read. The estimator directs them, challenges what they find and makes every call. Here is what that looks like on one sheet:</p>
+      <div class="crew" dir="ltr" role="img" aria-label="Illustration: AI agents measuring, noting and checking a floor plan while an estimator approves each line">
+        <div class="cr-sheet">
+          <svg viewBox="0 0 560 400" aria-hidden="true">
+            <rect class="cr-border" x="8" y="8" width="544" height="384" rx="3"/>
+            <path class="cr-grid" d="M150 8v384M300 8v384M450 8v384M8 120h544M8 240h544M8 360h544"/>
+            <g class="cr-plan">
+              <path class="cr-wall" d="M40 40H480V330H160M120 330H40Z"/>
+              <path class="cr-wall thin" d="M260 40V330M260 190H480"/>
+              <path class="cr-door" d="M120 330A40 40 0 0 1 160 290M120 330V290"/>
+              <path class="cr-fx" d="M300 70h60v40h-60zM380 230h70v60h-70zM70 70h50v30H70z"/>
+            </g>
+            <path class="cr-meas" pathLength="1" d="M40 40H480V330"/>
+            <g class="cr-dims">
+              <path d="M40 24H480M40 18v12M480 18v12"/><text x="260" y="20">44′-0″</text>
+              <path d="M498 40V330M492 40h12M492 330h12"/><text x="510" y="190" transform="rotate(90 510 190)">29′-0″</text>
+            </g>
+            <g class="cr-chk"><circle cx="190" cy="40" r="9"/><path d="M185 40l3.5 3.5 6.5-7"/><circle cx="480" cy="210" r="9"/><path d="M475 210l3.5 3.5 6.5-7"/></g>
+            <g class="cr-note"><rect x="150" y="238" width="170" height="34" rx="6"/><path d="M166 272l-8 12 18-12"/><text x="235" y="260">Door swing vs. A-601?</text></g>
+            <rect class="cr-tb" x="368" y="350" width="184" height="42"/><text class="cr-tbt" x="380" y="376">A-101 · FLOOR PLAN</text>
+          </svg>
+        </div>
+        <div class="cr-panel" dir="auto">
+          <p class="cr-head">Quantities · A-101</p>
+          <div class="cr-row" data-row="1"><b>Exterior walls</b><span class="q">146 LF</span>
+            <em data-s="measuring">Measuring…</em><em data-s="checked">✓ Checked</em><em data-s="approved">✓ Approved</em><button type="button" tabindex="-1">✓</button></div>
+          <div class="cr-row" data-row="2"><b>Door D3</b><span class="q">RFI</span>
+            <em data-s="noted">Note added</em><em data-s="changed">✎ Changed: allowance</em><button type="button" tabindex="-1">✎</button></div>
+        </div>
+        <div class="cr-cur cr-t" data-who="t"><svg viewBox="0 0 16 20" aria-hidden="true"><path d="M1 1l13 10-6 1 3.5 6.5-2.5 1.3L5.6 13 1 17z"/></svg><span>Takeoff agent</span></div><div class="cr-cur cr-n" data-who="n"><svg viewBox="0 0 16 20" aria-hidden="true"><path d="M1 1l13 10-6 1 3.5 6.5-2.5 1.3L5.6 13 1 17z"/></svg><span>Notes agent</span></div><div class="cr-cur cr-q" data-who="q"><svg viewBox="0 0 16 20" aria-hidden="true"><path d="M1 1l13 10-6 1 3.5 6.5-2.5 1.3L5.6 13 1 17z"/></svg><span>QA agent</span></div><div class="cr-cur cr-e" data-who="e"><svg viewBox="0 0 16 20" aria-hidden="true"><path d="M1 1l13 10-6 1 3.5 6.5-2.5 1.3L5.6 13 1 17z"/></svg><span>Estimator</span></div>
+      </div>
+      <ul class="cr-legend"><li class="cr-t"><i></i><b>Takeoff agent</b><span>Measures every wall and opening.</span></li><li class="cr-n"><i></i><b>Notes agent</b><span>Writes an RFI where the drawings are unclear.</span></li><li class="cr-q"><i></i><b>QA agent</b><span>Re-measures to double-check.</span></li><li class="cr-e"><i></i><b>Estimator</b><span>Changes or approves every line.</span></li></ul>
+
+<h2 id="oversight">Oversight that scales</h2>
+<p>The report’s most useful prediction is about attention. Good agents learn <strong>when to ask for help</strong>: they flag uncertainty instead of guessing. And human review shifts <strong>from reviewing everything to reviewing what matters</strong>, with routine checks automated and the unusual cases escalated to a person.<sup class="ref"><a href="#ref1">[1]</a></sup></p>
+<p>On a takeoff, that means three layers:</p>
+<ul>
+<li><strong>The agent flags.</strong> A door schedule says set 4 has no closer; the spec on page 412 says it does. The agent doesn’t pick one. It flags both, with the sheet and page.</li>
+<li><strong>A second agent re-measures.</strong> Quantities are checked against a separate, blind takeoff before anyone prices them.</li>
+<li><strong>The estimator decides.</strong> Flagged lines go to the estimator, who prices what is clear and writes an RFI for what isn’t. Every line is reviewed before delivery.</li>
+</ul>
+<p>The report ends on a line we agree with: the goal isn’t to remove humans from the loop, it’s to make human expertise count where it matters most.</p>
+
+<h2 id="software">So should you buy estimating software?</h2>
+<p>Maybe. If you have estimators with time to spare, AI takeoff software makes them faster, and the judgment stays in-house. But the software doesn’t remove the work in the right-hand column of that table. Someone still has to decide what to carry, which rate to use and what to ask before bid day.</p>
+<p>We built our own agents, and we deliver the work itself: an Excel bill of quantities, marked drawings and a short report on what to answer before pricing, with an estimator accountable for every line. You get the finished estimate, not a tool to learn.</p>
+
+<h2 id="takeaways">Takeaways</h2>
+<ul>
+<li><strong>AI is a constant collaborator, not a replacement.</strong> Even the engineers who build it fully delegate only a small share of their work.</li>
+<li><strong>Delegate what’s easy to verify.</strong> Counting and measuring go to agents. Judgment stays with an estimator who knows what the answer should look like.</li>
+<li><strong>Teams beat single agents.</strong> Specialists that each read their part in full, directed by a person.</li>
+<li><strong>Review what matters.</strong> Agents flag, a second pass re-checks, the estimator decides. It worked for radiologists; skipping it failed the lawyers.</li>
+</ul>
+<h2 id="refs">References</h2>
+<ol class="refs"><li id="ref1" dir="ltr">Anthropic, <em>2026 Agentic Coding Trends Report</em>, January 2026. <a href="https://resources.anthropic.com/2026-agentic-coding-trends-report" rel="noopener" target="_blank">resources.anthropic.com</a></li><li id="ref2" dir="ltr">Lång K. et al., “Artificial intelligence-supported screen reading versus standard double reading in the Mammography Screening with Artificial Intelligence trial (MASAI)”, <em>The Lancet Oncology</em>, 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/37541274/" rel="noopener" target="_blank">pubmed.ncbi.nlm.nih.gov</a></li><li id="ref3" dir="ltr"><em>Mata v. Avianca, Inc.</em>, No. 22-cv-1461 (S.D.N.Y. June 22, 2023), opinion and sanctions order. <a href="https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54" rel="noopener" target="_blank">law.justia.com</a></li><li id="ref4" dir="ltr">RICS, <em>Artificial Intelligence in Construction</em> report, 2025. <a href="https://rics.org/news-insights/artificial-intelligence-in-construction-report" rel="noopener" target="_blank">rics.org</a></li><li id="ref5" dir="ltr">RICS, <em>AI in Commercial Property and Construction Report 2026</em>. <a href="https://www.rics.org/news-insights/ai-in-commercial-property-and-construction-report-2026" rel="noopener" target="_blank">www.rics.org</a></li></ol>
+      <div class="next"><a href="../approach/"><small>How we work</small><b>How we work with AI</b></a><a href="../quantity-takeoff/"><small>The service</small><b>Quantity takeoff & BOQ</b></a></div>
+      </div>
+      <nav class="toc" aria-label="On this page"><b>On this page</b><ol><li><a href="#question">The question</a></li><li><a href="#research">What the research found</a></li><li><a href="#cases">Outside software</a></li><li><a href="#split">Agents vs estimator</a></li><li><a href="#team">A team of agents</a></li><li><a href="#oversight">Oversight that scales</a></li><li><a href="#software">Buy software?</a></li><li><a href="#takeaways">Takeaways</a></li><li><a href="#refs">References</a></li></ol></nav>
+    </div>
+  </section>
+  <section class="sec tint" id="faq">
+    <div class="wrap split top">
+      <div><h2 class="sec-title">Common questions</h2></div>
+      <div class="faq faq-card"><details><summary>Can AI do a construction takeoff on its own?</summary><div class="a">It can count, measure and flag conflicts very fast. It still misreads details, misses scope that isn’t drawn, and can’t decide what to carry when documents disagree. That’s why an estimator checks and decides on every Ladder takeoff.</div></details><details><summary>How accurate is AI estimating?</summary><div class="a">That depends on the set and on who checks the output, so we don’t quote one figure. Every quantity in our workbook links to the sheet and calculation behind it, so you can check any line yourself.</div></details><details><summary>Is my data used to train AI models?</summary><div class="a">No. We don’t train models on client documents or data. Your drawings are used only to deliver your project.</div></details><details><summary>What does it cost and how long does it take?</summary><div class="a">It depends on the trades in scope, project size, how complete the set is and the bid date. Send a link to the set and we come back with scope, fee and delivery date before any work starts.</div></details></div>
+    </div>
+  </section>
+  <section class="sec" id="start">
+    <div class="wrap">
+      <div class="lead">
+        <div>
+          <h2 class="sec-title">Try it on <span class="accent">your next bid.</span></h2>
+          <p class="sec-sub">Send a link to the drawings, specs and addenda, and the bid date. We’ll come back with scope, fee and delivery date.</p>
+          <p class="alt-cta">Prefer to talk? <a class="btn btn-outline btn-sm" href="https://calendar.app.google/ddxDKCrxcTo2gX5bA" target="_blank" rel="noopener">Book a call <span class="arr">→</span></a></p>
+          <p class="contact-alt">You can also email <a href="mailto:office@getladder.ai">office@getladder.ai</a> or call <a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a>.</p>
+        </div>
+        <div class="form">
+          <form id="projectForm" data-formspree="https://formspree.io/f/xgobzrwq" novalidate>
+            <input type="hidden" name="_subject" value="Quote request from getladder.ai" />
+            <input type="hidden" name="language" value="en" />
+            <input type="hidden" name="page" class="f-page" value="" />
+            <input type="hidden" name="need" id="f-need" value="" />
+            <input type="hidden" name="role" id="f-role" value="" />
+            <div class="row">
+              <div class="field"><label for="f-name">Full name <em>*</em></label><input id="f-name" name="name" autocomplete="name" required /></div>
+              <div class="field"><label for="f-email">Email <em>*</em></label><input id="f-email" type="email" name="email" autocomplete="email" required /></div>
+            </div>
+            <div class="field"><label for="f-phone">Phone <em>*</em></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" required /></div>
+            <div class="field"><label for="f-msg">Tell us about the project <em>*</em></label><textarea id="f-msg" name="message" required placeholder="Project type, what you need, bid date. Paste a link to the drawings if you have one."></textarea></div>
+            <button type="submit" class="btn btn-dark">Send <span class="arr">→</span></button>
+            <p class="note"><em>*</em> Required.</p>
+            <p class="err" role="alert">We couldn’t send your details. Try again or email <a href="mailto:office@getladder.ai">office@getladder.ai</a>.</p>
+          </form>
+          <div class="ok" role="status"><p class="ok-title" tabindex="-1">Thanks, we got it.</p><p>We’ll go through the details and come back with scope, fee and delivery date. If you added a link, we’ll look at the drawings first.</p></div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="panel">
+    <div class="foot-grid foot-he">
+      <div class="foot-brand">
+        <a class="brand" href="../" dir="ltr">Ladder<span class="accent">.</span></a>
+        <p>Preconstruction cost services, from design to bid.</p>
+        <p>United States · Israel</p>
+        <p><a href="mailto:office@getladder.ai">office@getladder.ai</a><br/><a href="tel:+18455700597" dir="ltr">+1 (845) 570-0597</a></p>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="../quantity-takeoff/">Quantity takeoff & BOQ</a></li><li><a href="../cost-estimates/">Cost estimates</a></li><li><a href="../bid-management/">Bid management & leveling</a></li><li><a href="../rebar-takeoff/">Rebar takeoff</a></li></ul></div><div><h4>Ladder</h4><ul><li><a href="../approach/">How we work with AI</a></li><li><a href="./">AI construction estimating</a></li><li><a href="../guides/">Guides</a></li><li><a href="../sample/">Sample estimate</a></li><li><a href="../#about">About</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../company/#careers">Careers</a></li><li><a href="https://www.linkedin.com/company/ladder-ai/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Ladder</span>
+      <span><a href="../privacy-policy/">Privacy Policy</a> · <a href="../terms-of-use/">Terms of Use</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/intake.js?v=2"></script>
+<script src="../assets/crew.js?v=3"></script>
+<script src="../assets/site.js?v=6"></script>
+</body>
+</html>

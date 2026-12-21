@@ -498,3 +498,22 @@ html[dir=rtl] .cr-panel{direction:rtl}html[dir=rtl] .cr-row{padding:.7rem .8rem 
 @media (max-width:560px){.dz-tabs{display:grid;grid-template-columns:1fr 1fr}.dz-art text{font-size:17px}.dz-art figcaption{padding:10px 14px}.dz-draw{padding:.6rem}}
 .hp-hero .for-line{margin:.2rem 0 1.4rem;font-size:.95rem;color:var(--ink-2,#4a5563);max-width:62ch}
 .about-links{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;margin:0}
+
+/* Comparison table (software vs service) */
+.cmp-wrap{overflow-x:auto;border:1px solid var(--line-strong);border-radius:var(--r-lg,14px);background:#fff}
+.cmp{width:100%;border-collapse:collapse;font-size:.95rem;min-width:520px}
+.cmp th,.cmp td{padding:.9rem 1.1rem;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp tbody tr:last-child>*{border-bottom:0}
+.cmp thead th{font-weight:600;color:var(--ink-2,#4a5563);font-size:.85rem}
+.cmp tbody th{font-weight:600;color:var(--ink)}
+.cmp td{color:var(--ink-2,#4a5563)}
+.cmp .us{background:#eef1fb;color:var(--ink)}
+.cmp thead .us{color:var(--navy)}
+.art .ph blockquote{margin:1.4rem 0;padding:.9rem 1.2rem;border-inline-start:3px solid var(--blue);background:#f3f5fc;font-size:1.05rem;color:var(--ink)}
+.art .ph .src{font-size:.85rem;color:var(--ink-2,#4a5563)}
+.art .ph .crew{margin:1.6rem 0}
+.art .ph sup.ref{font-size:.7em;line-height:0;margin-inline-start:2px}
+.art .ph sup.ref a{text-decoration:none;color:var(--accent,inherit)}
+.art .ph h3{margin:1.6rem 0 .4rem}
+.art .ph ol.refs{font-size:.88rem;line-height:1.5;padding-inline-start:1.4rem;text-align:left}
+.art .ph ol.refs li{margin:.4rem 0;overflow-wrap:anywhere}
